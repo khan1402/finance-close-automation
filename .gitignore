@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Generated data (rebuilt from code)
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+data/exports/
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+
+# OS / editor
+.DS_Store
+.vscode/
+~$*
