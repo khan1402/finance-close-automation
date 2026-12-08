@@ -1,0 +1,79 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Calendar, one row per day.
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+
+  - name: dim_entity
+    description: Legal entities (Aurora Demo Oy and OÜ).
+    columns:
+      - name: entity_code
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["FI01", "EE01"]
+
+  - name: dim_account
+    description: Chart of accounts with P&L grouping.
+    columns:
+      - name: account_code
+        data_tests: [unique, not_null]
+
+  - name: dim_cost_center
+    description: Cost centers, plus NONE for balance-sheet and revenue lines.
+    columns:
+      - name: cost_center_code
+        data_tests: [unique, not_null]
+
+  - name: dim_customer
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+
+  - name: fct_gl_actuals
+    description: GL journal lines with natural-sign P&L amounts.
+    columns:
+      - name: entry_id
+        data_tests: [not_null]
+      - name: account_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_account')
+                field: account_code
+      - name: cost_center_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_cost_center')
+                field: cost_center_code
+      - name: entity_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_entity')
+                field: entity_code
+
+  - name: fct_budget
+    description: Budget by month, entity, account and cost center.
+    columns:
+      - name: account_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_account')
+                field: account_code
+
+  - name: fct_budget_vs_actual
+    description: Monthly P&L actual vs budget with variance and favourable flag.
+    columns:
+      - name: variance
+        data_tests: [not_null]
+
+  - name: fct_usage
+    description: Monthly usage per customer.

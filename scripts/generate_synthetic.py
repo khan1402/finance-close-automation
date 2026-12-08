@@ -420,12 +420,18 @@ def plant_errors(books: Books, cfg: dict, months: list[str],
 
     # 2. Timing: GL payment late in the month, bank books it in the next month.
     last_month = months[-1]
+    # The bank date lands 1-5 days after the GL date and always in the next month.
+    def days_to_month_end(d: date) -> int:
+        return (month_end(d.strftime("%Y-%m")) - d).days
+
     timing_pool = [p for p in books.ap_payments
-                   if p["date"].day >= 26 and p["date"].strftime("%Y-%m") < last_month
+                   if days_to_month_end(p["date"]) <= 3
+                   and p["date"].strftime("%Y-%m") < last_month
                    and p["reference"] not in used_refs]
     for i in rng.choice(len(timing_pool), counts["timing"], replace=False):
         p = timing_pool[i]
-        new_day = month_end(p["date"].strftime("%Y-%m")) + timedelta(days=int(rng.integers(1, 5)))
+        shift = int(rng.integers(days_to_month_end(p["date"]) + 1, 6))
+        new_day = p["date"] + timedelta(days=shift)
         books.bank[p["bank_txn"]]["booking_date"] = new_day
         used_refs.add(p["reference"])
         record("timing", "bank", p["bank_txn"], p["reference"], p["amount"],

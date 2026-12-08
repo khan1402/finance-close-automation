@@ -1,0 +1,25 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Exact copies of the source-system exports, loaded as text by pipeline/ingest.py.
+    schema: raw
+    tables:
+      - name: gl
+        description: General ledger journal lines (ERP export).
+      - name: bank
+        description: Bank statement transactions.
+      - name: payroll
+        description: Payroll system, one row per employee per month.
+      - name: ar_invoices
+        description: Customer invoices (billing system).
+      - name: usage
+        description: Monthly platform usage per customer.
+      - name: budget
+        description: FY plan by entity, account, cost center and month.
+      - name: accounts
+      - name: cost_centers
+      - name: entities
+      - name: customers
+      - name: vendors
+      - name: employees

@@ -133,6 +133,6 @@ business_variances:
 # Data errors the reconciliation engine must catch (answer key: errors_manifest.csv).
 planted_errors:
   duplicate: 6          # vendor invoice posted twice in the GL
-  timing: 7             # bank booking date in the next month vs GL payment date
+  timing: 7             # bank books a GL payment 1-5 days later, in the next month
   rounding: 5           # payroll employer social costs vs GL differ by 0.01–0.10
   missing: 7            # 4 bank items with no GL entry, 3 GL payments with no bank item
