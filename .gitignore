@@ -23,4 +23,6 @@ logs/
 # OS / editor
 .DS_Store
 .vscode/
-~$*dbt/.user.yml
+~$*
+dbt/.user.yml
+
