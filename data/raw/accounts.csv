@@ -1,0 +1,19 @@
+account,name,type
+1700,Accounts receivable,asset
+1910,Bank account,asset
+2870,Accounts payable,liability
+2930,Withholding tax payable,liability
+2940,Employer social costs payable,liability
+2960,Net salaries payable,liability
+3000,Subscription revenue,revenue
+3010,Usage revenue,revenue
+4000,Cloud and GPU compute,expense
+5000,Salaries,expense
+5100,Employer social costs,expense
+6000,Rent,expense
+6100,Software subscriptions,expense
+6200,Travel,expense
+6300,Professional services,expense
+6400,Marketing,expense
+6500,Office and equipment,expense
+6900,Bank fees,expense

@@ -1,0 +1,26 @@
+error_id,error_type,source_table,record_id,reference,amount,description
+ERR-001,duplicate,gl,JE-002088,BTR-00066,595.47,Invoice BTR-00066 from Baltic Trips posted twice
+ERR-002,duplicate,gl,JE-002089,OBS-00005,1850.0,Invoice OBS-00005 from Observa Monitoring posted twice
+ERR-003,duplicate,gl,JE-002090,SKY-00020,504.81,Invoice SKY-00020 from SkyRoute Travel posted twice
+ERR-004,duplicate,gl,JE-002091,OFN-00012,622.55,Invoice OFN-00012 from Office Nord posted twice
+ERR-005,duplicate,gl,JE-002092,SKY-00109,850.95,Invoice SKY-00109 from SkyRoute Travel posted twice
+ERR-006,duplicate,gl,JE-002093,NHT-00044,181.03,Invoice NHT-00044 from Northstay Hotels posted twice
+ERR-007,timing,bank,BT-000344,NIM-00002,116430.36,"GL paid 2026-02-27, bank booked 2026-03-04 (next month)"
+ERR-008,timing,bank,BT-000789,OBS-00009,1850.0,"GL paid 2026-08-31, bank booked 2026-09-01 (next month)"
+ERR-009,timing,bank,BT-000325,NHT-00008,371.35,"GL paid 2025-12-31, bank booked 2026-01-04 (next month)"
+ERR-010,timing,bank,BT-000918,LFL-00011,1480.0,"GL paid 2026-10-31, bank booked 2026-11-04 (next month)"
+ERR-011,timing,bank,BT-000898,OFN-00052,896.79,"GL paid 2026-09-26, bank booked 2026-10-03 (next month)"
+ERR-012,timing,bank,BT-000329,OFN-00001,446.63,"GL paid 2025-12-30, bank booked 2026-01-04 (next month)"
+ERR-013,timing,bank,BT-000848,SKY-00131,505.67,"GL paid 2026-09-30, bank booked 2026-10-03 (next month)"
+ERR-014,missing,bank,BT-000618,SKE-00041,788.26,Bank payment with no matching GL entry
+ERR-015,missing,bank,BT-000945,SKE-00090,501.56,Bank payment with no matching GL entry
+ERR-016,missing,bank,BT-000322,NHT-00005,285.65,Bank payment with no matching GL entry
+ERR-017,missing,bank,BT-000973,ITH-00030,1973.35,Bank payment with no matching GL entry
+ERR-018,missing,gl,JE-001588,THO-00009,6200.0,GL payment with no matching bank transaction
+ERR-019,missing,gl,JE-001048,NHT-00034,360.43,GL payment with no matching bank transaction
+ERR-020,missing,gl,JE-000860,SKY-00028,719.37,GL payment with no matching bank transaction
+ERR-021,rounding,gl,JE-000034,PR-2026-05-EE01/OPS,-0.04,Employer social costs for OPS differ from payroll by -0.04
+ERR-022,rounding,gl,JE-000025,PR-2026-04-FI01/OPS,0.05,Employer social costs for OPS differ from payroll by +0.05
+ERR-023,rounding,gl,JE-000067,PR-2026-11-FI01/SAL,-0.05,Employer social costs for SAL differ from payroll by -0.05
+ERR-024,rounding,gl,JE-000010,PR-2026-01-EE01/OPS,-0.05,Employer social costs for OPS differ from payroll by -0.05
+ERR-025,rounding,gl,JE-000049,PR-2026-08-FI01/SAL,-0.04,Employer social costs for SAL differ from payroll by -0.04

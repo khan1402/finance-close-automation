@@ -1,0 +1,1027 @@
+txn_id,booking_date,entity,amount,counterparty,reference,description
+BT-000283,2025-12-15,FI01,-28500.0,Kivikatu Properties,KIV-00001,Vendor payment
+BT-000284,2025-12-15,EE01,-6200.0,Harbourside Offices,THO-00001,Vendor payment
+BT-000302,2025-12-15,FI01,-471.21,SkyRoute Travel,SKY-00012,Vendor payment
+BT-000305,2025-12-15,FI01,-684.78,SkyRoute Travel,SKE-00001,Vendor payment
+BT-000313,2025-12-15,EE01,-68.95,Baltic Trips,BTR-00003,Vendor payment
+BT-000299,2025-12-16,FI01,-228.92,SkyRoute Travel,SKY-00009,Vendor payment
+BT-000301,2025-12-19,FI01,-662.67,SkyRoute Travel,SKY-00011,Vendor payment
+BT-000307,2025-12-19,FI01,-398.22,SkyRoute Travel,SKE-00003,Vendor payment
+BT-000315,2025-12-19,EE01,-159.63,Baltic Trips,BTR-00005,Vendor payment
+BT-000322,2025-12-19,FI01,-285.65,Northstay Hotels,NHT-00005,Vendor payment
+BT-000291,2025-12-20,FI01,-698.29,SkyRoute Travel,SKY-00001,Vendor payment
+BT-000300,2025-12-20,FI01,-636.43,SkyRoute Travel,SKY-00010,Vendor payment
+BT-000295,2025-12-21,FI01,-130.87,SkyRoute Travel,SKY-00005,Vendor payment
+BT-000297,2025-12-21,FI01,-593.47,SkyRoute Travel,SKY-00007,Vendor payment
+BT-000309,2025-12-22,FI01,-414.16,SkyRoute Travel,SKE-00005,Vendor payment
+BT-000327,2025-12-22,FI01,-10867.18,TalentBridge Recruiting,TBR-00001,Vendor payment
+BT-000308,2025-12-23,FI01,-283.51,SkyRoute Travel,SKE-00004,Vendor payment
+BT-000316,2025-12-23,EE01,-692.73,Baltic Trips,BTR-00006,Vendor payment
+BT-000296,2025-12-24,FI01,-280.05,SkyRoute Travel,SKY-00006,Vendor payment
+BT-000334,2025-12-25,FI01,-701.96,Office Nord,OFN-00006,Vendor payment
+BT-000330,2025-12-26,FI01,-695.87,Office Nord,OFN-00002,Vendor payment
+BT-000331,2025-12-26,FI01,-431.58,Office Nord,OFN-00003,Vendor payment
+BT-000333,2025-12-26,FI01,-693.23,Office Nord,OFN-00005,Vendor payment
+BT-000338,2025-12-26,FI01,-1571.64,Byteshop Hardware,ITH-00003,Vendor payment
+BT-000306,2025-12-27,FI01,-875.47,SkyRoute Travel,SKE-00002,Vendor payment
+BT-000324,2025-12-27,FI01,-220.47,Northstay Hotels,NHT-00007,Vendor payment
+BT-000326,2025-12-27,FI01,-3183.93,Arctic Legal,ALG-00001,Vendor payment
+BT-000342,2025-12-27,EE01,-2156.49,Byteshop Hardware,ITE-00004,Vendor payment
+BT-000292,2025-12-28,FI01,-428.75,SkyRoute Travel,SKY-00002,Vendor payment
+BT-000298,2025-12-28,FI01,-719.5,SkyRoute Travel,SKY-00008,Vendor payment
+BT-000339,2025-12-29,EE01,-1072.12,Byteshop Hardware,ITE-00001,Vendor payment
+BT-000318,2025-12-30,FI01,-300.43,Northstay Hotels,NHT-00001,Vendor payment
+BT-000001,2025-12-31,FI01,-378381.65,Salaries FI01,PR-2025-12-FI01,Salary payments 2025-12
+BT-000003,2025-12-31,EE01,-67119.0,Salaries EE01,PR-2025-12-EE01,Salary payments 2025-12
+BT-000285,2025-12-31,FI01,-4200.0,CodeVault,CVT-00001,Vendor payment
+BT-000286,2025-12-31,FI01,-2150.0,TeamDesk,TDK-00001,Vendor payment
+BT-000287,2025-12-31,FI01,-1480.0,LedgerFlow,LFL-00001,Vendor payment
+BT-000288,2025-12-31,FI01,-960.0,DesignHub,DHB-00001,Vendor payment
+BT-000289,2025-12-31,FI01,-3250.0,PipelineCRM,CRM-00001,Vendor payment
+BT-000290,2025-12-31,EE01,-1850.0,Observa Monitoring,OBS-00001,Vendor payment
+BT-000294,2025-12-31,FI01,-813.28,SkyRoute Travel,SKY-00004,Vendor payment
+BT-000311,2025-12-31,EE01,-523.2,Baltic Trips,BTR-00001,Vendor payment
+BT-000320,2025-12-31,FI01,-311.37,Northstay Hotels,NHT-00003,Vendor payment
+BT-001006,2025-12-31,FI01,-62.15,Bank service fee,FEE-2025-12-FI01,Account fees 2025-12
+BT-001007,2025-12-31,EE01,-34.18,Bank service fee,FEE-2025-12-EE01,Account fees 2025-12
+BT-000323,2026-01-01,FI01,-291.87,Northstay Hotels,NHT-00006,Vendor payment
+BT-000332,2026-01-02,FI01,-713.44,Office Nord,OFN-00004,Vendor payment
+BT-000314,2026-01-03,EE01,-405.05,Baltic Trips,BTR-00004,Vendor payment
+BT-000317,2026-01-04,EE01,-634.66,Baltic Trips,BTR-00007,Vendor payment
+BT-000325,2026-01-04,FI01,-371.35,Northstay Hotels,NHT-00008,Vendor payment
+BT-000329,2026-01-04,FI01,-446.63,Office Nord,OFN-00001,Vendor payment
+BT-000337,2026-01-04,FI01,-1570.38,Byteshop Hardware,ITH-00002,Vendor payment
+BT-000343,2026-01-04,FI01,-1199.61,Fika Supply,CAF-00001,Vendor payment
+BT-000328,2026-01-05,FI01,-9542.34,Northlight Media,NLM-00001,Vendor payment
+BT-000304,2026-01-06,FI01,-722.22,SkyRoute Travel,SKY-00014,Vendor payment
+BT-000341,2026-01-06,EE01,-1104.24,Byteshop Hardware,ITE-00003,Vendor payment
+BT-000293,2026-01-07,FI01,-494.99,SkyRoute Travel,SKY-00003,Vendor payment
+BT-000312,2026-01-08,EE01,-504.64,Baltic Trips,BTR-00002,Vendor payment
+BT-000336,2026-01-08,FI01,-68.34,Byteshop Hardware,ITH-00001,Vendor payment
+BT-000340,2026-01-08,EE01,-848.26,Byteshop Hardware,ITE-00002,Vendor payment
+BT-000303,2026-01-09,FI01,-561.11,SkyRoute Travel,SKY-00013,Vendor payment
+BT-000321,2026-01-09,FI01,-315.31,Northstay Hotels,NHT-00004,Vendor payment
+BT-000281,2026-01-10,EE01,-22573.76,Nimbus Compute,NIE-00001,Vendor payment
+BT-000335,2026-01-10,FI01,-475.63,Office Nord,OFN-00007,Vendor payment
+BT-000310,2026-01-11,FI01,-256.69,SkyRoute Travel,SKE-00006,Vendor payment
+BT-000319,2026-01-11,FI01,-417.31,Northstay Hotels,NHT-00002,Vendor payment
+BT-000002,2026-01-12,FI01,-239498.35,Finnish Tax Administration,TAX-2025-12-FI01,Withholding and social costs 2025-12
+BT-000004,2026-01-12,EE01,-48015.9,Estonian Tax and Customs Board,TAX-2025-12-EE01,Withholding and social costs 2025-12
+BT-000282,2026-01-12,FI01,-33072.12,Stratus GPU Cloud,STR-00001,Vendor payment
+BT-000347,2026-01-15,FI01,-28500.0,Kivikatu Properties,KIV-00002,Vendor payment
+BT-000348,2026-01-15,EE01,-6200.0,Harbourside Offices,THO-00002,Vendor payment
+BT-000391,2026-01-15,FI01,-413.92,Northstay Hotels,NHT-00017,Vendor payment
+BT-000392,2026-01-15,FI01,-335.39,Northstay Hotels,NHT-00018,Vendor payment
+BT-000280,2026-01-17,FI01,-98815.12,Nimbus Compute,NIM-00001,Vendor payment
+BT-000366,2026-01-17,FI01,-257.95,SkyRoute Travel,SKY-00026,Vendor payment
+BT-000374,2026-01-17,FI01,-411.42,SkyRoute Travel,SKE-00013,Vendor payment
+BT-000379,2026-01-17,EE01,-402.59,Baltic Trips,BTR-00009,Vendor payment
+BT-000386,2026-01-17,FI01,-363.8,Northstay Hotels,NHT-00012,Vendor payment
+BT-000406,2026-01-17,EE01,-449.89,Byteshop Hardware,ITE-00007,Vendor payment
+BT-000385,2026-01-18,FI01,-310.72,Northstay Hotels,NHT-00011,Vendor payment
+BT-000403,2026-01-18,FI01,-1352.04,Byteshop Hardware,ITH-00005,Vendor payment
+BT-000373,2026-01-19,FI01,-488.49,SkyRoute Travel,SKE-00012,Vendor payment
+BT-000363,2026-01-20,FI01,-414.19,SkyRoute Travel,SKY-00023,Vendor payment
+BT-000381,2026-01-20,EE01,-461.47,Baltic Trips,BTR-00011,Vendor payment
+BT-000382,2026-01-20,EE01,-490.0,Baltic Trips,BTR-00012,Vendor payment
+BT-000399,2026-01-20,FI01,-659.31,Office Nord,OFN-00009,Vendor payment
+BT-000359,2026-01-21,FI01,-145.0,SkyRoute Travel,SKY-00019,Vendor payment
+BT-000383,2026-01-21,FI01,-359.66,Northstay Hotels,NHT-00009,Vendor payment
+BT-000365,2026-01-22,FI01,-592.5,SkyRoute Travel,SKY-00025,Vendor payment
+BT-000356,2026-01-23,FI01,-607.51,SkyRoute Travel,SKY-00016,Vendor payment
+BT-000369,2026-01-23,FI01,-385.11,SkyRoute Travel,SKE-00008,Vendor payment
+BT-000377,2026-01-23,FI01,-142.16,SkyRoute Travel,SKE-00016,Vendor payment
+BT-000400,2026-01-23,FI01,-319.3,Office Nord,OFN-00010,Vendor payment
+BT-000393,2026-01-24,FI01,-368.89,Northstay Hotels,NHT-00019,Vendor payment
+BT-000384,2026-01-25,FI01,-282.13,Northstay Hotels,NHT-00010,Vendor payment
+BT-000388,2026-01-25,FI01,-347.15,Northstay Hotels,NHT-00014,Vendor payment
+BT-000396,2026-01-25,FI01,-1124.93,Arctic Legal,ALG-00002,Vendor payment
+BT-000355,2026-01-26,FI01,-523.64,SkyRoute Travel,SKY-00015,Vendor payment
+BT-000395,2026-01-26,FI01,-267.32,Northstay Hotels,NHT-00021,Vendor payment
+BT-000062,2026-01-27,FI01,59642.24,Taskinen,INV-FI01-00014,Customer payment
+BT-000364,2026-01-27,FI01,-367.93,SkyRoute Travel,SKY-00024,Vendor payment
+BT-000405,2026-01-27,EE01,-1052.6,Byteshop Hardware,ITE-00006,Vendor payment
+BT-000067,2026-01-28,FI01,55588.1,Liimatainen Nyman Oy,INV-FI01-00018,Customer payment
+BT-000387,2026-01-28,FI01,-507.69,Northstay Hotels,NHT-00013,Vendor payment
+BT-000407,2026-01-28,FI01,-1319.51,Fika Supply,CAF-00002,Vendor payment
+BT-000372,2026-01-29,FI01,-357.3,SkyRoute Travel,SKE-00011,Vendor payment
+BT-000063,2026-01-30,EE01,35377.81,Kivi-Viks,INV-EE01-00003,Customer payment
+BT-000389,2026-01-30,FI01,-171.9,Northstay Hotels,NHT-00015,Vendor payment
+BT-000005,2026-01-31,FI01,-378381.65,Salaries FI01,PR-2026-01-FI01,Salary payments 2026-01
+BT-000007,2026-01-31,EE01,-67119.0,Salaries EE01,PR-2026-01-EE01,Salary payments 2026-01
+BT-000057,2026-01-31,FI01,38399.92,Turunen Heikkilä Oy,INV-FI01-00010,Customer payment
+BT-000349,2026-01-31,FI01,-4200.0,CodeVault,CVT-00002,Vendor payment
+BT-000350,2026-01-31,FI01,-2150.0,TeamDesk,TDK-00002,Vendor payment
+BT-000351,2026-01-31,FI01,-1480.0,LedgerFlow,LFL-00002,Vendor payment
+BT-000352,2026-01-31,FI01,-960.0,DesignHub,DHB-00002,Vendor payment
+BT-000353,2026-01-31,FI01,-3250.0,PipelineCRM,CRM-00002,Vendor payment
+BT-000354,2026-01-31,EE01,-1850.0,Observa Monitoring,OBS-00002,Vendor payment
+BT-000360,2026-01-31,FI01,-504.81,SkyRoute Travel,SKY-00020,Vendor payment
+BT-001008,2026-01-31,FI01,-62.17,Bank service fee,FEE-2026-01-FI01,Account fees 2026-01
+BT-001009,2026-01-31,EE01,-77.18,Bank service fee,FEE-2026-01-EE01,Account fees 2026-01
+BT-000050,2026-02-01,FI01,51822.46,Karhunen Riikonen As Oy,INV-FI01-00003,Customer payment
+BT-000051,2026-02-01,FI01,68390.08,Simonen,INV-FI01-00004,Customer payment
+BT-000053,2026-02-01,FI01,60018.32,Konttinen,INV-FI01-00006,Customer payment
+BT-000380,2026-02-01,EE01,-196.28,Baltic Trips,BTR-00010,Vendor payment
+BT-000401,2026-02-01,FI01,-609.32,Office Nord,OFN-00011,Vendor payment
+BT-000048,2026-02-02,FI01,43133.15,Rautio Laakso Osk,INV-FI01-00002,Customer payment
+BT-000052,2026-02-02,FI01,53068.28,Järvinen,INV-FI01-00005,Customer payment
+BT-000049,2026-02-03,EE01,56805.26,"Poom, Järve and Mõttus",INV-EE01-00001,Customer payment
+BT-000058,2026-02-03,FI01,35711.56,Matikainen Virtanen As Oy,INV-FI01-00011,Customer payment
+BT-000357,2026-02-03,FI01,-50.0,SkyRoute Travel,SKY-00017,Vendor payment
+BT-000066,2026-02-04,FI01,70611.28,Niemelä Nykänen As Oy,INV-FI01-00017,Customer payment
+BT-000358,2026-02-04,FI01,-693.31,SkyRoute Travel,SKY-00018,Vendor payment
+BT-000376,2026-02-04,FI01,-290.29,SkyRoute Travel,SKE-00015,Vendor payment
+BT-000378,2026-02-04,EE01,-349.42,Baltic Trips,BTR-00008,Vendor payment
+BT-000404,2026-02-04,EE01,-675.05,Byteshop Hardware,ITE-00005,Vendor payment
+BT-000059,2026-02-05,FI01,26141.2,Mikkola Oy,INV-FI01-00012,Customer payment
+BT-000061,2026-02-05,EE01,48015.0,"Kiik, Juhanson and Madisson",INV-EE01-00002,Customer payment
+BT-000065,2026-02-05,FI01,41150.34,Korhonen Haataja Osk,INV-FI01-00016,Customer payment
+BT-000370,2026-02-06,FI01,-50.0,SkyRoute Travel,SKE-00009,Vendor payment
+BT-000402,2026-02-06,FI01,-2197.05,Byteshop Hardware,ITH-00004,Vendor payment
+BT-000054,2026-02-07,FI01,58920.2,Järvinen Nuutinen Oyj,INV-FI01-00007,Customer payment
+BT-000056,2026-02-07,FI01,43997.28,Koponen Lindberg Osk,INV-FI01-00009,Customer payment
+BT-000060,2026-02-07,FI01,45558.82,Laine Virtanen As Oy,INV-FI01-00013,Customer payment
+BT-000371,2026-02-07,FI01,-296.73,SkyRoute Travel,SKE-00010,Vendor payment
+BT-000375,2026-02-07,FI01,-331.28,SkyRoute Travel,SKE-00014,Vendor payment
+BT-000398,2026-02-07,FI01,-742.41,Office Nord,OFN-00008,Vendor payment
+BT-000361,2026-02-08,FI01,-339.69,SkyRoute Travel,SKY-00021,Vendor payment
+BT-000390,2026-02-08,FI01,-299.45,Northstay Hotels,NHT-00016,Vendor payment
+BT-000047,2026-02-10,FI01,76434.05,Alanen,INV-FI01-00001,Customer payment
+BT-000055,2026-02-10,FI01,37241.9,Kärkkäinen Haataja ry,INV-FI01-00008,Customer payment
+BT-000064,2026-02-10,FI01,45146.27,Kallio Pekkala As Oy,INV-FI01-00015,Customer payment
+BT-000068,2026-02-10,FI01,85367.68,Parkkinen,INV-FI01-00019,Customer payment
+BT-000345,2026-02-10,EE01,-23630.54,Nimbus Compute,NIE-00002,Vendor payment
+BT-000367,2026-02-10,FI01,-536.38,SkyRoute Travel,SKY-00027,Vendor payment
+BT-000368,2026-02-10,FI01,-543.56,SkyRoute Travel,SKE-00007,Vendor payment
+BT-000362,2026-02-11,FI01,-736.07,SkyRoute Travel,SKY-00022,Vendor payment
+BT-000394,2026-02-11,FI01,-454.04,Northstay Hotels,NHT-00020,Vendor payment
+BT-000006,2026-02-12,FI01,-239498.35,Finnish Tax Administration,TAX-2026-01-FI01,Withholding and social costs 2026-01
+BT-000008,2026-02-12,EE01,-48015.9,Estonian Tax and Customs Board,TAX-2026-01-EE01,Withholding and social costs 2026-01
+BT-000397,2026-02-13,FI01,-9374.6,TalentBridge Recruiting,TBR-00002,Vendor payment
+BT-000411,2026-02-15,FI01,-28500.0,Kivikatu Properties,KIV-00003,Vendor payment
+BT-000412,2026-02-15,EE01,-6200.0,Harbourside Offices,THO-00003,Vendor payment
+BT-000439,2026-02-15,EE01,-408.35,Baltic Trips,BTR-00013,Vendor payment
+BT-000454,2026-02-15,FI01,-337.21,Northstay Hotels,NHT-00029,Vendor payment
+BT-000460,2026-02-15,FI01,-423.18,Office Nord,OFN-00014,Vendor payment
+BT-000346,2026-02-17,FI01,-35720.1,Stratus GPU Cloud,STR-00002,Vendor payment
+BT-000425,2026-02-18,FI01,-608.45,SkyRoute Travel,SKY-00034,Vendor payment
+BT-000426,2026-02-18,FI01,-694.22,SkyRoute Travel,SKY-00035,Vendor payment
+BT-000462,2026-02-19,FI01,-2341.07,Byteshop Hardware,ITH-00006,Vendor payment
+BT-000466,2026-02-19,EE01,-1137.0,Byteshop Hardware,ITE-00009,Vendor payment
+BT-000441,2026-02-21,EE01,-293.22,Baltic Trips,BTR-00015,Vendor payment
+BT-000424,2026-02-22,FI01,-684.82,SkyRoute Travel,SKY-00033,Vendor payment
+BT-000435,2026-02-22,FI01,-478.98,SkyRoute Travel,SKE-00020,Vendor payment
+BT-000442,2026-02-23,EE01,-487.67,Baltic Trips,BTR-00016,Vendor payment
+BT-000458,2026-02-23,FI01,-622.55,Office Nord,OFN-00012,Vendor payment
+BT-000423,2026-02-24,FI01,-412.24,SkyRoute Travel,SKY-00032,Vendor payment
+BT-000429,2026-02-24,FI01,-895.0,SkyRoute Travel,SKY-00038,Vendor payment
+BT-000465,2026-02-24,EE01,-2192.44,Byteshop Hardware,ITE-00008,Vendor payment
+BT-000422,2026-02-26,FI01,-504.59,SkyRoute Travel,SKY-00031,Vendor payment
+BT-000455,2026-02-26,FI01,-647.11,Northstay Hotels,NHT-00030,Vendor payment
+BT-000463,2026-02-26,FI01,-1968.84,Byteshop Hardware,ITH-00007,Vendor payment
+BT-000076,2026-02-27,FI01,62635.8,Järvinen Nuutinen Oyj,INV-FI01-00026,Customer payment
+BT-000447,2026-02-27,FI01,-302.77,Northstay Hotels,NHT-00022,Vendor payment
+BT-000448,2026-02-27,FI01,-181.36,Northstay Hotels,NHT-00023,Vendor payment
+BT-000452,2026-02-27,FI01,-282.48,Northstay Hotels,NHT-00027,Vendor payment
+BT-000009,2026-02-28,FI01,-394377.93,Salaries FI01,PR-2026-02-FI01,Salary payments 2026-02
+BT-000011,2026-02-28,EE01,-67119.0,Salaries EE01,PR-2026-02-EE01,Salary payments 2026-02
+BT-000072,2026-02-28,FI01,47835.5,Karhunen Riikonen As Oy,INV-FI01-00022,Customer payment
+BT-000083,2026-02-28,EE01,50892.0,"Kiik, Juhanson and Madisson",INV-EE01-00005,Customer payment
+BT-000467,2026-02-28,EE01,-1155.74,Byteshop Hardware,ITE-00010,Vendor payment
+BT-001010,2026-02-28,FI01,-50.45,Bank service fee,FEE-2026-02-FI01,Account fees 2026-02
+BT-001011,2026-02-28,EE01,-62.35,Bank service fee,FEE-2026-02-EE01,Account fees 2026-02
+BT-000073,2026-03-02,FI01,65905.6,Simonen,INV-FI01-00023,Customer payment
+BT-000080,2026-03-02,FI01,35764.92,Matikainen Virtanen As Oy,INV-FI01-00030,Customer payment
+BT-000432,2026-03-02,FI01,-615.55,SkyRoute Travel,SKE-00017,Vendor payment
+BT-000438,2026-03-02,FI01,-369.92,SkyRoute Travel,SKE-00023,Vendor payment
+BT-000468,2026-03-02,EE01,-1361.22,Byteshop Hardware,ITE-00011,Vendor payment
+BT-000089,2026-03-03,FI01,57796.04,Liimatainen Nyman Oy,INV-FI01-00037,Customer payment
+BT-000090,2026-03-03,FI01,85624.0,Parkkinen,INV-FI01-00038,Customer payment
+BT-000413,2026-03-03,FI01,-4200.0,CodeVault,CVT-00003,Vendor payment
+BT-000414,2026-03-03,FI01,-2150.0,TeamDesk,TDK-00003,Vendor payment
+BT-000415,2026-03-03,FI01,-1480.0,LedgerFlow,LFL-00003,Vendor payment
+BT-000416,2026-03-03,FI01,-960.0,DesignHub,DHB-00003,Vendor payment
+BT-000417,2026-03-03,FI01,-3250.0,PipelineCRM,CRM-00003,Vendor payment
+BT-000418,2026-03-03,EE01,-1850.0,Observa Monitoring,OBS-00003,Vendor payment
+BT-000087,2026-03-04,FI01,40914.88,Korhonen Haataja Osk,INV-FI01-00035,Customer payment
+BT-000344,2026-03-04,FI01,-116430.36,Nimbus Compute,NIM-00002,Vendor payment
+BT-000446,2026-03-04,EE01,-830.12,Baltic Trips,BTR-00020,Vendor payment
+BT-000070,2026-03-05,FI01,44646.09,Rautio Laakso Osk,INV-FI01-00021,Customer payment
+BT-000085,2026-03-05,EE01,34448.2,Kivi-Viks,INV-EE01-00006,Customer payment
+BT-000427,2026-03-05,FI01,-716.62,SkyRoute Travel,SKY-00036,Vendor payment
+BT-000074,2026-03-06,FI01,52838.0,Järvinen,INV-FI01-00024,Customer payment
+BT-000433,2026-03-06,FI01,-399.82,SkyRoute Travel,SKE-00018,Vendor payment
+BT-000450,2026-03-06,FI01,-300.72,Northstay Hotels,NHT-00025,Vendor payment
+BT-000459,2026-03-06,FI01,-674.11,Office Nord,OFN-00013,Vendor payment
+BT-000077,2026-03-07,FI01,34338.3,Kärkkäinen Haataja ry,INV-FI01-00027,Customer payment
+BT-000081,2026-03-07,FI01,25409.56,Mikkola Oy,INV-FI01-00031,Customer payment
+BT-000409,2026-03-07,EE01,-22103.37,Nimbus Compute,NIE-00003,Vendor payment
+BT-000420,2026-03-07,FI01,-551.51,SkyRoute Travel,SKY-00029,Vendor payment
+BT-000434,2026-03-07,FI01,-50.0,SkyRoute Travel,SKE-00019,Vendor payment
+BT-000436,2026-03-07,FI01,-710.02,SkyRoute Travel,SKE-00021,Vendor payment
+BT-000075,2026-03-08,FI01,60573.96,Konttinen,INV-FI01-00025,Customer payment
+BT-000088,2026-03-08,FI01,68635.6,Niemelä Nykänen As Oy,INV-FI01-00036,Customer payment
+BT-000445,2026-03-08,EE01,-409.74,Baltic Trips,BTR-00019,Vendor payment
+BT-000451,2026-03-08,FI01,-176.25,Northstay Hotels,NHT-00026,Vendor payment
+BT-000464,2026-03-08,FI01,-1913.76,Byteshop Hardware,ITH-00008,Vendor payment
+BT-000078,2026-03-09,FI01,42407.34,Koponen Lindberg Osk,INV-FI01-00028,Customer payment
+BT-000084,2026-03-09,FI01,59310.72,Taskinen,INV-FI01-00033,Customer payment
+BT-000086,2026-03-09,FI01,45894.33,Kallio Pekkala As Oy,INV-FI01-00034,Customer payment
+BT-000440,2026-03-09,EE01,-252.78,Baltic Trips,BTR-00014,Vendor payment
+BT-000449,2026-03-09,FI01,-483.42,Northstay Hotels,NHT-00024,Vendor payment
+BT-000071,2026-03-10,EE01,54937.92,"Poom, Järve and Mõttus",INV-EE01-00004,Customer payment
+BT-000079,2026-03-10,FI01,38592.42,Turunen Heikkilä Oy,INV-FI01-00029,Customer payment
+BT-000082,2026-03-10,FI01,47475.25,Laine Virtanen As Oy,INV-FI01-00032,Customer payment
+BT-000443,2026-03-10,EE01,-468.75,Baltic Trips,BTR-00017,Vendor payment
+BT-000456,2026-03-10,FI01,-7806.76,TalentBridge Recruiting,TBR-00003,Vendor payment
+BT-000428,2026-03-11,FI01,-618.5,SkyRoute Travel,SKY-00037,Vendor payment
+BT-000431,2026-03-11,FI01,-248.29,SkyRoute Travel,SKY-00040,Vendor payment
+BT-000469,2026-03-11,FI01,-1420.05,Fika Supply,CAF-00003,Vendor payment
+BT-000010,2026-03-12,FI01,-250586.07,Finnish Tax Administration,TAX-2026-02-FI01,Withholding and social costs 2026-02
+BT-000012,2026-03-12,EE01,-48015.9,Estonian Tax and Customs Board,TAX-2026-02-EE01,Withholding and social costs 2026-02
+BT-000421,2026-03-12,FI01,-734.18,SkyRoute Travel,SKY-00030,Vendor payment
+BT-000069,2026-03-13,FI01,74952.25,Alanen,INV-FI01-00020,Customer payment
+BT-000430,2026-03-13,FI01,-389.81,SkyRoute Travel,SKY-00039,Vendor payment
+BT-000437,2026-03-14,FI01,-524.61,SkyRoute Travel,SKE-00022,Vendor payment
+BT-000444,2026-03-14,EE01,-166.48,Baltic Trips,BTR-00018,Vendor payment
+BT-000453,2026-03-14,FI01,-200.45,Northstay Hotels,NHT-00028,Vendor payment
+BT-000461,2026-03-14,FI01,-599.88,Office Nord,OFN-00015,Vendor payment
+BT-000473,2026-03-15,FI01,-28500.0,Kivikatu Properties,KIV-00004,Vendor payment
+BT-000474,2026-03-15,EE01,-6200.0,Harbourside Offices,THO-00004,Vendor payment
+BT-000481,2026-03-15,FI01,-341.68,SkyRoute Travel,SKY-00041,Vendor payment
+BT-000510,2026-03-15,FI01,-198.82,Northstay Hotels,NHT-00031,Vendor payment
+BT-000492,2026-03-16,FI01,-784.95,SkyRoute Travel,SKY-00052,Vendor payment
+BT-000517,2026-03-16,FI01,-583.8,Northstay Hotels,NHT-00038,Vendor payment
+BT-000491,2026-03-17,FI01,-420.1,SkyRoute Travel,SKY-00051,Vendor payment
+BT-000512,2026-03-17,FI01,-151.3,Northstay Hotels,NHT-00033,Vendor payment
+BT-000522,2026-03-17,FI01,-447.01,Office Nord,OFN-00017,Vendor payment
+BT-000408,2026-03-18,FI01,-95815.71,Nimbus Compute,NIM-00003,Vendor payment
+BT-000495,2026-03-18,FI01,-374.01,SkyRoute Travel,SKY-00055,Vendor payment
+BT-000521,2026-03-18,FI01,-838.61,Office Nord,OFN-00016,Vendor payment
+BT-000410,2026-03-19,FI01,-37123.16,Stratus GPU Cloud,STR-00003,Vendor payment
+BT-000504,2026-03-19,FI01,-312.37,SkyRoute Travel,SKE-00029,Vendor payment
+BT-000506,2026-03-19,FI01,-571.84,SkyRoute Travel,SKE-00031,Vendor payment
+BT-000489,2026-03-20,FI01,-523.78,SkyRoute Travel,SKY-00049,Vendor payment
+BT-000511,2026-03-20,FI01,-183.01,Northstay Hotels,NHT-00032,Vendor payment
+BT-000516,2026-03-21,FI01,-224.52,Northstay Hotels,NHT-00037,Vendor payment
+BT-000502,2026-03-22,FI01,-260.47,SkyRoute Travel,SKE-00027,Vendor payment
+BT-000507,2026-03-23,FI01,-668.03,SkyRoute Travel,SKE-00032,Vendor payment
+BT-000484,2026-03-24,FI01,-536.04,SkyRoute Travel,SKY-00044,Vendor payment
+BT-000457,2026-03-25,FI01,-12886.39,Northlight Media,NLM-00002,Vendor payment
+BT-000500,2026-03-25,FI01,-227.18,SkyRoute Travel,SKE-00025,Vendor payment
+BT-000505,2026-03-25,FI01,-560.57,SkyRoute Travel,SKE-00030,Vendor payment
+BT-000530,2026-03-25,EE01,-1340.79,Byteshop Hardware,ITE-00013,Vendor payment
+BT-000482,2026-03-26,FI01,-879.24,SkyRoute Travel,SKY-00042,Vendor payment
+BT-000483,2026-03-26,FI01,-855.0,SkyRoute Travel,SKY-00043,Vendor payment
+BT-000497,2026-03-26,FI01,-520.35,SkyRoute Travel,SKY-00057,Vendor payment
+BT-000527,2026-03-26,FI01,-1982.73,Byteshop Hardware,ITH-00009,Vendor payment
+BT-000098,2026-03-27,FI01,63495.4,Järvinen Nuutinen Oyj,INV-FI01-00045,Customer payment
+BT-000104,2026-03-28,FI01,46976.14,Laine Virtanen As Oy,INV-FI01-00051,Customer payment
+BT-000487,2026-03-28,FI01,-50.0,SkyRoute Travel,SKY-00047,Vendor payment
+BT-000501,2026-03-28,FI01,-454.29,SkyRoute Travel,SKE-00026,Vendor payment
+BT-000091,2026-03-29,FI01,77627.55,Alanen,INV-FI01-00039,Customer payment
+BT-000094,2026-03-29,FI01,52122.58,Karhunen Riikonen As Oy,INV-FI01-00041,Customer payment
+BT-000013,2026-03-31,FI01,-401829.72,Salaries FI01,PR-2026-03-FI01,Salary payments 2026-03
+BT-000015,2026-03-31,EE01,-73655.4,Salaries EE01,PR-2026-03-EE01,Salary payments 2026-03
+BT-000100,2026-03-31,FI01,43007.4,Koponen Lindberg Osk,INV-FI01-00047,Customer payment
+BT-000475,2026-03-31,FI01,-4200.0,CodeVault,CVT-00004,Vendor payment
+BT-000476,2026-03-31,FI01,-2150.0,TeamDesk,TDK-00004,Vendor payment
+BT-000477,2026-03-31,FI01,-1480.0,LedgerFlow,LFL-00004,Vendor payment
+BT-000478,2026-03-31,FI01,-960.0,DesignHub,DHB-00004,Vendor payment
+BT-000479,2026-03-31,FI01,-3250.0,PipelineCRM,CRM-00004,Vendor payment
+BT-000480,2026-03-31,EE01,-1850.0,Observa Monitoring,OBS-00004,Vendor payment
+BT-000508,2026-03-31,EE01,-142.25,Baltic Trips,BTR-00021,Vendor payment
+BT-000523,2026-03-31,FI01,-789.86,Office Nord,OFN-00018,Vendor payment
+BT-001012,2026-03-31,FI01,-54.62,Bank service fee,FEE-2026-03-FI01,Account fees 2026-03
+BT-001013,2026-03-31,EE01,-87.53,Bank service fee,FEE-2026-03-EE01,Account fees 2026-03
+BT-000110,2026-04-01,FI01,66518.8,Niemelä Nykänen As Oy,INV-FI01-00055,Customer payment
+BT-000488,2026-04-01,FI01,-50.0,SkyRoute Travel,SKY-00048,Vendor payment
+BT-000093,2026-04-02,EE01,56685.54,"Poom, Järve and Mõttus",INV-EE01-00007,Customer payment
+BT-000105,2026-04-02,EE01,47364.0,"Kiik, Juhanson and Madisson",INV-EE01-00008,Customer payment
+BT-000107,2026-04-02,EE01,34422.46,Kivi-Viks,INV-EE01-00009,Customer payment
+BT-000514,2026-04-02,FI01,-297.71,Northstay Hotels,NHT-00035,Vendor payment
+BT-000518,2026-04-02,FI01,-7996.17,Arctic Legal,ALG-00003,Vendor payment
+BT-000097,2026-04-03,FI01,61391.76,Konttinen,INV-FI01-00044,Customer payment
+BT-000102,2026-04-03,FI01,33737.24,Matikainen Virtanen As Oy,INV-FI01-00049,Customer payment
+BT-000108,2026-04-03,FI01,45789.24,Kallio Pekkala As Oy,INV-FI01-00053,Customer payment
+BT-000092,2026-04-04,FI01,44427.3,Rautio Laakso Osk,INV-FI01-00040,Customer payment
+BT-000095,2026-04-04,FI01,66680.0,Simonen,INV-FI01-00042,Customer payment
+BT-000103,2026-04-04,FI01,25607.8,Mikkola Oy,INV-FI01-00050,Customer payment
+BT-000486,2026-04-04,FI01,-520.99,SkyRoute Travel,SKY-00046,Vendor payment
+BT-000096,2026-04-05,FI01,54501.26,Järvinen,INV-FI01-00043,Customer payment
+BT-000485,2026-04-05,FI01,-496.91,SkyRoute Travel,SKY-00045,Vendor payment
+BT-000490,2026-04-05,FI01,-699.43,SkyRoute Travel,SKY-00050,Vendor payment
+BT-000503,2026-04-05,FI01,-127.95,SkyRoute Travel,SKE-00028,Vendor payment
+BT-000519,2026-04-05,FI01,-7676.97,Northlight Media,NLM-00003,Vendor payment
+BT-000099,2026-04-06,FI01,37974.6,Kärkkäinen Haataja ry,INV-FI01-00046,Customer payment
+BT-000472,2026-04-06,FI01,-37350.95,Stratus GPU Cloud,STR-00004,Vendor payment
+BT-000524,2026-04-06,FI01,-455.13,Office Nord,OFN-00019,Vendor payment
+BT-000526,2026-04-06,FI01,-645.95,Office Nord,OFN-00021,Vendor payment
+BT-000528,2026-04-06,FI01,-2636.32,Byteshop Hardware,ITH-00010,Vendor payment
+BT-000112,2026-04-07,FI01,85337.44,Parkkinen,INV-FI01-00057,Customer payment
+BT-000493,2026-04-07,FI01,-567.86,SkyRoute Travel,SKY-00053,Vendor payment
+BT-000494,2026-04-07,FI01,-770.29,SkyRoute Travel,SKY-00054,Vendor payment
+BT-000101,2026-04-08,FI01,38133.5,Turunen Heikkilä Oy,INV-FI01-00048,Customer payment
+BT-000470,2026-04-08,FI01,-102832.38,Nimbus Compute,NIM-00004,Vendor payment
+BT-000499,2026-04-08,FI01,-400.01,SkyRoute Travel,SKE-00024,Vendor payment
+BT-000515,2026-04-08,FI01,-229.09,Northstay Hotels,NHT-00036,Vendor payment
+BT-000529,2026-04-08,EE01,-1926.92,Byteshop Hardware,ITE-00012,Vendor payment
+BT-000109,2026-04-09,FI01,41101.54,Korhonen Haataja Osk,INV-FI01-00054,Customer payment
+BT-000496,2026-04-09,FI01,-701.43,SkyRoute Travel,SKY-00056,Vendor payment
+BT-000509,2026-04-09,EE01,-455.77,Baltic Trips,BTR-00022,Vendor payment
+BT-000531,2026-04-09,FI01,-978.85,Fika Supply,CAF-00004,Vendor payment
+BT-000106,2026-04-10,FI01,58154.84,Taskinen,INV-FI01-00052,Customer payment
+BT-000111,2026-04-10,FI01,60577.28,Liimatainen Nyman Oy,INV-FI01-00056,Customer payment
+BT-000498,2026-04-10,FI01,-902.97,SkyRoute Travel,SKY-00058,Vendor payment
+BT-000520,2026-04-11,FI01,-8251.08,Expo North Events,EXN-00001,Vendor payment
+BT-000525,2026-04-11,FI01,-264.76,Office Nord,OFN-00020,Vendor payment
+BT-000014,2026-04-12,FI01,-254450.28,Finnish Tax Administration,TAX-2026-03-FI01,Withholding and social costs 2026-03
+BT-000016,2026-04-12,EE01,-52691.94,Estonian Tax and Customs Board,TAX-2026-03-EE01,Withholding and social costs 2026-03
+BT-000471,2026-04-14,EE01,-19517.06,Nimbus Compute,NIE-00004,Vendor payment
+BT-000535,2026-04-15,FI01,-28500.0,Kivikatu Properties,KIV-00005,Vendor payment
+BT-000536,2026-04-15,EE01,-6200.0,Harbourside Offices,THO-00005,Vendor payment
+BT-000564,2026-04-18,EE01,-50.0,Baltic Trips,BTR-00027,Vendor payment
+BT-000559,2026-04-19,FI01,-393.19,SkyRoute Travel,SKE-00036,Vendor payment
+BT-000583,2026-04-19,EE01,-1073.32,Byteshop Hardware,ITE-00014,Vendor payment
+BT-000584,2026-04-19,EE01,-1849.79,Byteshop Hardware,ITE-00015,Vendor payment
+BT-000546,2026-04-20,FI01,-692.14,SkyRoute Travel,SKY-00062,Vendor payment
+BT-000573,2026-04-20,FI01,-84.64,Northstay Hotels,NHT-00043,Vendor payment
+BT-000566,2026-04-21,EE01,-534.82,Baltic Trips,BTR-00029,Vendor payment
+BT-000545,2026-04-22,FI01,-302.63,SkyRoute Travel,SKY-00061,Vendor payment
+BT-000579,2026-04-23,FI01,-587.26,Office Nord,OFN-00023,Vendor payment
+BT-000580,2026-04-23,FI01,-544.14,Office Nord,OFN-00024,Vendor payment
+BT-000554,2026-04-24,FI01,-463.31,SkyRoute Travel,SKY-00070,Vendor payment
+BT-000557,2026-04-25,FI01,-661.32,SkyRoute Travel,SKE-00034,Vendor payment
+BT-000565,2026-04-26,EE01,-177.6,Baltic Trips,BTR-00028,Vendor payment
+BT-000121,2026-04-27,FI01,37137.35,Kärkkäinen Haataja ry,INV-FI01-00065,Customer payment
+BT-000543,2026-04-27,FI01,-403.74,SkyRoute Travel,SKY-00059,Vendor payment
+BT-000115,2026-04-28,EE01,57961.58,"Poom, Järve and Mõttus",INV-EE01-00010,Customer payment
+BT-000134,2026-04-28,FI01,86025.76,Parkkinen,INV-FI01-00076,Customer payment
+BT-000561,2026-04-28,EE01,-344.8,Baltic Trips,BTR-00024,Vendor payment
+BT-000119,2026-04-29,FI01,61191.08,Konttinen,INV-FI01-00063,Customer payment
+BT-000544,2026-04-29,FI01,-507.11,SkyRoute Travel,SKY-00060,Vendor payment
+BT-000560,2026-04-29,EE01,-500.57,Baltic Trips,BTR-00023,Vendor payment
+BT-000571,2026-04-29,FI01,-119.33,Northstay Hotels,NHT-00041,Vendor payment
+BT-000574,2026-04-29,FI01,-181.03,Northstay Hotels,NHT-00044,Vendor payment
+BT-000586,2026-04-29,FI01,-1193.05,Fika Supply,CAF-00005,Vendor payment
+BT-000017,2026-04-30,FI01,-401829.72,Salaries FI01,PR-2026-04-FI01,Salary payments 2026-04
+BT-000019,2026-04-30,EE01,-73655.4,Salaries EE01,PR-2026-04-EE01,Salary payments 2026-04
+BT-000116,2026-04-30,FI01,50930.64,Karhunen Riikonen As Oy,INV-FI01-00060,Customer payment
+BT-000117,2026-04-30,FI01,67808.96,Simonen,INV-FI01-00061,Customer payment
+BT-000578,2026-04-30,FI01,-400.31,Office Nord,OFN-00022,Vendor payment
+BT-001014,2026-04-30,FI01,-76.24,Bank service fee,FEE-2026-04-FI01,Account fees 2026-04
+BT-001015,2026-04-30,EE01,-74.77,Bank service fee,FEE-2026-04-EE01,Account fees 2026-04
+BT-000124,2026-05-01,FI01,34156.76,Matikainen Virtanen As Oy,INV-FI01-00068,Customer payment
+BT-000537,2026-05-01,FI01,-4200.0,CodeVault,CVT-00005,Vendor payment
+BT-000538,2026-05-01,FI01,-2150.0,TeamDesk,TDK-00005,Vendor payment
+BT-000539,2026-05-01,FI01,-1480.0,LedgerFlow,LFL-00005,Vendor payment
+BT-000540,2026-05-01,FI01,-960.0,DesignHub,DHB-00005,Vendor payment
+BT-000541,2026-05-01,FI01,-3250.0,PipelineCRM,CRM-00005,Vendor payment
+BT-000542,2026-05-01,EE01,-1850.0,Observa Monitoring,OBS-00005,Vendor payment
+BT-000547,2026-05-01,FI01,-674.32,SkyRoute Travel,SKY-00063,Vendor payment
+BT-000551,2026-05-01,FI01,-526.07,SkyRoute Travel,SKY-00067,Vendor payment
+BT-000572,2026-05-01,FI01,-295.14,Northstay Hotels,NHT-00042,Vendor payment
+BT-000563,2026-05-02,EE01,-611.92,Baltic Trips,BTR-00026,Vendor payment
+BT-000548,2026-05-03,FI01,-919.61,SkyRoute Travel,SKY-00064,Vendor payment
+BT-000558,2026-05-03,FI01,-517.34,SkyRoute Travel,SKE-00035,Vendor payment
+BT-000553,2026-05-04,FI01,-614.56,SkyRoute Travel,SKY-00069,Vendor payment
+BT-000130,2026-05-05,FI01,46501.14,Kallio Pekkala As Oy,INV-FI01-00072,Customer payment
+BT-000555,2026-05-05,FI01,-50.0,SkyRoute Travel,SKY-00071,Vendor payment
+BT-000562,2026-05-05,EE01,-50.0,Baltic Trips,BTR-00025,Vendor payment
+BT-000568,2026-05-05,EE01,-491.78,Baltic Trips,BTR-00031,Vendor payment
+BT-000114,2026-05-06,FI01,43941.1,Rautio Laakso Osk,INV-FI01-00059,Customer payment
+BT-000123,2026-05-06,FI01,37135.58,Turunen Heikkilä Oy,INV-FI01-00067,Customer payment
+BT-000131,2026-05-06,FI01,40392.72,Korhonen Haataja Osk,INV-FI01-00073,Customer payment
+BT-000133,2026-05-08,FI01,58680.98,Liimatainen Nyman Oy,INV-FI01-00075,Customer payment
+BT-000567,2026-05-08,EE01,-462.71,Baltic Trips,BTR-00030,Vendor payment
+BT-000113,2026-05-09,FI01,78917.15,Alanen,INV-FI01-00058,Customer payment
+BT-000118,2026-05-09,FI01,54809.06,Järvinen,INV-FI01-00062,Customer payment
+BT-000122,2026-05-09,FI01,43652.72,Koponen Lindberg Osk,INV-FI01-00066,Customer payment
+BT-000125,2026-05-09,FI01,25590.16,Mikkola Oy,INV-FI01-00069,Customer payment
+BT-000128,2026-05-09,FI01,60235.72,Taskinen,INV-FI01-00071,Customer payment
+BT-000129,2026-05-09,EE01,35179.81,Kivi-Viks,INV-EE01-00012,Customer payment
+BT-000132,2026-05-09,FI01,67998.04,Niemelä Nykänen As Oy,INV-FI01-00074,Customer payment
+BT-000569,2026-05-09,FI01,-337.45,Northstay Hotels,NHT-00039,Vendor payment
+BT-000120,2026-05-10,FI01,62151.4,Järvinen Nuutinen Oyj,INV-FI01-00064,Customer payment
+BT-000127,2026-05-10,EE01,49831.5,"Kiik, Juhanson and Madisson",INV-EE01-00011,Customer payment
+BT-000533,2026-05-10,EE01,-22450.95,Nimbus Compute,NIE-00005,Vendor payment
+BT-000550,2026-05-10,FI01,-616.99,SkyRoute Travel,SKY-00066,Vendor payment
+BT-000126,2026-05-11,FI01,48501.41,Laine Virtanen As Oy,INV-FI01-00070,Customer payment
+BT-000534,2026-05-11,FI01,-40550.38,Stratus GPU Cloud,STR-00005,Vendor payment
+BT-000549,2026-05-11,FI01,-422.51,SkyRoute Travel,SKY-00065,Vendor payment
+BT-000552,2026-05-11,FI01,-364.07,SkyRoute Travel,SKY-00068,Vendor payment
+BT-000570,2026-05-11,FI01,-426.1,Northstay Hotels,NHT-00040,Vendor payment
+BT-000575,2026-05-11,FI01,-342.41,Northstay Hotels,NHT-00045,Vendor payment
+BT-000581,2026-05-11,FI01,-232.44,Office Nord,OFN-00025,Vendor payment
+BT-000582,2026-05-11,FI01,-2889.07,Byteshop Hardware,ITH-00011,Vendor payment
+BT-000018,2026-05-12,FI01,-254450.28,Finnish Tax Administration,TAX-2026-04-FI01,Withholding and social costs 2026-04
+BT-000020,2026-05-12,EE01,-52691.94,Estonian Tax and Customs Board,TAX-2026-04-EE01,Withholding and social costs 2026-04
+BT-000556,2026-05-12,FI01,-474.89,SkyRoute Travel,SKE-00033,Vendor payment
+BT-000585,2026-05-12,EE01,-1817.2,Byteshop Hardware,ITE-00016,Vendor payment
+BT-000590,2026-05-15,FI01,-28500.0,Kivikatu Properties,KIV-00006,Vendor payment
+BT-000591,2026-05-15,EE01,-6200.0,Harbourside Offices,THO-00006,Vendor payment
+BT-000605,2026-05-15,FI01,-640.18,SkyRoute Travel,SKY-00079,Vendor payment
+BT-000611,2026-05-16,FI01,-466.94,SkyRoute Travel,SKY-00085,Vendor payment
+BT-000627,2026-05-16,EE01,-139.68,Baltic Trips,BTR-00035,Vendor payment
+BT-000601,2026-05-17,FI01,-237.49,SkyRoute Travel,SKY-00075,Vendor payment
+BT-000604,2026-05-17,FI01,-904.12,SkyRoute Travel,SKY-00078,Vendor payment
+BT-000624,2026-05-17,EE01,-50.0,Baltic Trips,BTR-00032,Vendor payment
+BT-000600,2026-05-18,FI01,-544.49,SkyRoute Travel,SKY-00074,Vendor payment
+BT-000616,2026-05-18,FI01,-432.21,SkyRoute Travel,SKE-00039,Vendor payment
+BT-000576,2026-05-19,FI01,-9910.51,TalentBridge Recruiting,TBR-00004,Vendor payment
+BT-000612,2026-05-19,FI01,-392.17,SkyRoute Travel,SKY-00086,Vendor payment
+BT-000642,2026-05-19,FI01,-718.98,Office Nord,OFN-00029,Vendor payment
+BT-000613,2026-05-20,FI01,-700.61,SkyRoute Travel,SKY-00087,Vendor payment
+BT-000618,2026-05-20,FI01,-788.26,SkyRoute Travel,SKE-00041,Vendor payment
+BT-000648,2026-05-20,FI01,-1356.8,Fika Supply,CAF-00006,Vendor payment
+BT-000621,2026-05-21,FI01,-624.03,SkyRoute Travel,SKE-00044,Vendor payment
+BT-000644,2026-05-21,FI01,-1675.12,Byteshop Hardware,ITH-00012,Vendor payment
+BT-000646,2026-05-21,EE01,-637.61,Byteshop Hardware,ITE-00017,Vendor payment
+BT-000532,2026-05-22,FI01,-103970.61,Nimbus Compute,NIM-00005,Vendor payment
+BT-000606,2026-05-22,FI01,-50.0,SkyRoute Travel,SKY-00080,Vendor payment
+BT-000632,2026-05-23,FI01,-320.89,Northstay Hotels,NHT-00050,Vendor payment
+BT-000645,2026-05-23,FI01,-1534.12,Byteshop Hardware,ITH-00013,Vendor payment
+BT-000633,2026-05-24,FI01,-352.88,Northstay Hotels,NHT-00051,Vendor payment
+BT-000640,2026-05-24,FI01,-754.99,Office Nord,OFN-00027,Vendor payment
+BT-000577,2026-05-25,FI01,-9707.41,Northlight Media,NLM-00004,Vendor payment
+BT-000599,2026-05-25,FI01,-64.45,SkyRoute Travel,SKY-00073,Vendor payment
+BT-000137,2026-05-27,EE01,55453.3,"Poom, Järve and Mõttus",INV-EE01-00013,Customer payment
+BT-000603,2026-05-27,FI01,-345.3,SkyRoute Travel,SKY-00077,Vendor payment
+BT-000630,2026-05-27,FI01,-486.06,Northstay Hotels,NHT-00048,Vendor payment
+BT-000141,2026-05-28,FI01,61242.12,Konttinen,INV-FI01-00082,Customer payment
+BT-000152,2026-05-28,FI01,47025.46,Kallio Pekkala As Oy,INV-FI01-00091,Customer payment
+BT-000153,2026-05-28,FI01,41252.82,Korhonen Haataja Osk,INV-FI01-00092,Customer payment
+BT-000154,2026-05-28,FI01,69414.28,Niemelä Nykänen As Oy,INV-FI01-00093,Customer payment
+BT-000625,2026-05-28,EE01,-591.75,Baltic Trips,BTR-00033,Vendor payment
+BT-000641,2026-05-29,FI01,-654.38,Office Nord,OFN-00028,Vendor payment
+BT-000138,2026-05-30,FI01,51174.64,Karhunen Riikonen As Oy,INV-FI01-00079,Customer payment
+BT-000148,2026-05-30,FI01,49464.07,Laine Virtanen As Oy,INV-FI01-00089,Customer payment
+BT-000610,2026-05-30,FI01,-827.46,SkyRoute Travel,SKY-00084,Vendor payment
+BT-000617,2026-05-30,FI01,-565.92,SkyRoute Travel,SKE-00040,Vendor payment
+BT-000021,2026-05-31,FI01,-422037.76,Salaries FI01,PR-2026-05-FI01,Salary payments 2026-05
+BT-000023,2026-05-31,EE01,-73655.4,Salaries EE01,PR-2026-05-EE01,Salary payments 2026-05
+BT-000147,2026-05-31,FI01,25208.8,Mikkola Oy,INV-FI01-00088,Customer payment
+BT-000155,2026-05-31,FI01,59273.39,Liimatainen Nyman Oy,INV-FI01-00094,Customer payment
+BT-000592,2026-05-31,FI01,-4200.0,CodeVault,CVT-00006,Vendor payment
+BT-000593,2026-05-31,FI01,-2150.0,TeamDesk,TDK-00006,Vendor payment
+BT-000594,2026-05-31,FI01,-1480.0,LedgerFlow,LFL-00006,Vendor payment
+BT-000595,2026-05-31,FI01,-960.0,DesignHub,DHB-00006,Vendor payment
+BT-000596,2026-05-31,FI01,-3250.0,PipelineCRM,CRM-00006,Vendor payment
+BT-000597,2026-05-31,EE01,-1850.0,Observa Monitoring,OBS-00006,Vendor payment
+BT-001016,2026-05-31,FI01,-74.32,Bank service fee,FEE-2026-05-FI01,Account fees 2026-05
+BT-001017,2026-05-31,EE01,-64.44,Bank service fee,FEE-2026-05-EE01,Account fees 2026-05
+BT-000140,2026-06-01,FI01,56302.46,Järvinen,INV-FI01-00081,Customer payment
+BT-000614,2026-06-01,FI01,-699.01,SkyRoute Travel,SKE-00037,Vendor payment
+BT-000631,2026-06-01,FI01,-585.95,Northstay Hotels,NHT-00049,Vendor payment
+BT-000639,2026-06-01,FI01,-1131.76,Office Nord,OFN-00026,Vendor payment
+BT-000143,2026-06-02,FI01,37973.75,Kärkkäinen Haataja ry,INV-FI01-00084,Customer payment
+BT-000150,2026-06-02,FI01,59822.8,Taskinen,INV-FI01-00090,Customer payment
+BT-000156,2026-06-02,FI01,88041.76,Parkkinen,INV-FI01-00095,Customer payment
+BT-000608,2026-06-02,FI01,-472.55,SkyRoute Travel,SKY-00082,Vendor payment
+BT-000619,2026-06-02,FI01,-279.48,SkyRoute Travel,SKE-00042,Vendor payment
+BT-000629,2026-06-02,FI01,-262.57,Northstay Hotels,NHT-00047,Vendor payment
+BT-000136,2026-06-03,FI01,42942.96,Rautio Laakso Osk,INV-FI01-00078,Customer payment
+BT-000151,2026-06-03,EE01,35696.59,Kivi-Viks,INV-EE01-00015,Customer payment
+BT-000643,2026-06-03,FI01,-377.15,Office Nord,OFN-00030,Vendor payment
+BT-000142,2026-06-04,FI01,58979.0,Järvinen Nuutinen Oyj,INV-FI01-00083,Customer payment
+BT-000145,2026-06-04,FI01,39211.5,Turunen Heikkilä Oy,INV-FI01-00086,Customer payment
+BT-000146,2026-06-04,FI01,35976.52,Matikainen Virtanen As Oy,INV-FI01-00087,Customer payment
+BT-000602,2026-06-04,FI01,-607.46,SkyRoute Travel,SKY-00076,Vendor payment
+BT-000622,2026-06-04,FI01,-644.01,SkyRoute Travel,SKE-00045,Vendor payment
+BT-000628,2026-06-04,FI01,-371.19,Northstay Hotels,NHT-00046,Vendor payment
+BT-000636,2026-06-04,FI01,-4855.38,TalentBridge Recruiting,TBR-00005,Vendor payment
+BT-000149,2026-06-05,EE01,51240.6,"Kiik, Juhanson and Madisson",INV-EE01-00014,Customer payment
+BT-000157,2026-06-05,FI01,54131.04,Hyvärinen Nylund Oyj,INV-FI01-00096,Customer payment
+BT-000647,2026-06-05,EE01,-609.95,Byteshop Hardware,ITE-00018,Vendor payment
+BT-000135,2026-06-06,FI01,81986.15,Alanen,INV-FI01-00077,Customer payment
+BT-000620,2026-06-06,FI01,-661.37,SkyRoute Travel,SKE-00043,Vendor payment
+BT-000587,2026-06-08,FI01,-98238.07,Nimbus Compute,NIM-00006,Vendor payment
+BT-000598,2026-06-08,FI01,-437.47,SkyRoute Travel,SKY-00072,Vendor payment
+BT-000139,2026-06-09,FI01,65807.04,Simonen,INV-FI01-00080,Customer payment
+BT-000144,2026-06-09,FI01,42547.5,Koponen Lindberg Osk,INV-FI01-00085,Customer payment
+BT-000609,2026-06-10,FI01,-153.45,SkyRoute Travel,SKY-00083,Vendor payment
+BT-000615,2026-06-10,FI01,-486.16,SkyRoute Travel,SKE-00038,Vendor payment
+BT-000623,2026-06-10,FI01,-275.62,SkyRoute Travel,SKE-00046,Vendor payment
+BT-000634,2026-06-10,FI01,-425.56,Northstay Hotels,NHT-00052,Vendor payment
+BT-000638,2026-06-10,FI01,-25125.22,Expo North Events,EXN-00002,Vendor payment
+BT-000607,2026-06-11,FI01,-676.69,SkyRoute Travel,SKY-00081,Vendor payment
+BT-000626,2026-06-11,EE01,-270.37,Baltic Trips,BTR-00034,Vendor payment
+BT-000022,2026-06-12,FI01,-267122.24,Finnish Tax Administration,TAX-2026-05-FI01,Withholding and social costs 2026-05
+BT-000024,2026-06-12,EE01,-52691.94,Estonian Tax and Customs Board,TAX-2026-05-EE01,Withholding and social costs 2026-05
+BT-000637,2026-06-12,FI01,-6313.32,Northlight Media,NLM-00005,Vendor payment
+BT-000652,2026-06-15,FI01,-28500.0,Kivikatu Properties,KIV-00007,Vendor payment
+BT-000653,2026-06-15,EE01,-6200.0,Harbourside Offices,THO-00007,Vendor payment
+BT-000669,2026-06-15,FI01,-50.0,SkyRoute Travel,SKY-00097,Vendor payment
+BT-000684,2026-06-15,EE01,-419.17,Baltic Trips,BTR-00037,Vendor payment
+BT-000700,2026-06-15,FI01,-1605.02,Byteshop Hardware,ITH-00014,Vendor payment
+BT-000677,2026-06-16,FI01,-352.02,SkyRoute Travel,SKE-00052,Vendor payment
+BT-000678,2026-06-16,FI01,-399.6,SkyRoute Travel,SKE-00053,Vendor payment
+BT-000635,2026-06-17,FI01,-7227.47,Arctic Legal,ALG-00004,Vendor payment
+BT-000588,2026-06-18,EE01,-22992.95,Nimbus Compute,NIE-00006,Vendor payment
+BT-000681,2026-06-19,FI01,-658.01,SkyRoute Travel,SKE-00056,Vendor payment
+BT-000692,2026-06-19,FI01,-423.13,Northstay Hotels,NHT-00058,Vendor payment
+BT-000696,2026-06-19,FI01,-193.47,Office Nord,OFN-00031,Vendor payment
+BT-000693,2026-06-20,FI01,-255.34,Northstay Hotels,NHT-00059,Vendor payment
+BT-000697,2026-06-20,FI01,-1027.44,Office Nord,OFN-00032,Vendor payment
+BT-000698,2026-06-20,FI01,-772.42,Office Nord,OFN-00033,Vendor payment
+BT-000675,2026-06-23,FI01,-567.01,SkyRoute Travel,SKE-00050,Vendor payment
+BT-000589,2026-06-24,FI01,-38878.77,Stratus GPU Cloud,STR-00006,Vendor payment
+BT-000690,2026-06-24,FI01,-295.68,Northstay Hotels,NHT-00056,Vendor payment
+BT-000671,2026-06-26,FI01,-600.44,SkyRoute Travel,SKY-00099,Vendor payment
+BT-000702,2026-06-26,FI01,-3589.97,Byteshop Hardware,ITH-00016,Vendor payment
+BT-000161,2026-06-27,FI01,50238.9,Karhunen Riikonen As Oy,INV-FI01-00099,Customer payment
+BT-000685,2026-06-27,EE01,-104.32,Baltic Trips,BTR-00038,Vendor payment
+BT-000704,2026-06-27,FI01,-1256.98,Fika Supply,CAF-00007,Vendor payment
+BT-000172,2026-06-28,EE01,50203.2,"Kiik, Juhanson and Madisson",INV-EE01-00017,Customer payment
+BT-000664,2026-06-28,FI01,-190.32,SkyRoute Travel,SKY-00092,Vendor payment
+BT-000670,2026-06-28,FI01,-680.49,SkyRoute Travel,SKY-00098,Vendor payment
+BT-000162,2026-06-29,FI01,71296.96,Simonen,INV-FI01-00100,Customer payment
+BT-000168,2026-06-29,FI01,40243.3,Turunen Heikkilä Oy,INV-FI01-00106,Customer payment
+BT-000666,2026-06-29,FI01,-471.02,SkyRoute Travel,SKY-00094,Vendor payment
+BT-000025,2026-06-30,FI01,-431073.58,Salaries FI01,PR-2026-06-FI01,Salary payments 2026-06
+BT-000027,2026-06-30,EE01,-81900.0,Salaries EE01,PR-2026-06-EE01,Salary payments 2026-06
+BT-000159,2026-06-30,FI01,42554.0,Rautio Laakso Osk,INV-FI01-00098,Customer payment
+BT-000163,2026-06-30,FI01,53574.44,Järvinen,INV-FI01-00101,Customer payment
+BT-000660,2026-06-30,FI01,-82.6,SkyRoute Travel,SKY-00088,Vendor payment
+BT-001018,2026-06-30,FI01,-67.96,Bank service fee,FEE-2026-06-FI01,Account fees 2026-06
+BT-001019,2026-06-30,EE01,-47.22,Bank service fee,FEE-2026-06-EE01,Account fees 2026-06
+BT-000167,2026-07-01,FI01,42610.28,Koponen Lindberg Osk,INV-FI01-00105,Customer payment
+BT-000174,2026-07-01,EE01,35426.32,Kivi-Viks,INV-EE01-00018,Customer payment
+BT-000654,2026-07-01,FI01,-4200.0,CodeVault,CVT-00007,Vendor payment
+BT-000655,2026-07-01,FI01,-2150.0,TeamDesk,TDK-00007,Vendor payment
+BT-000656,2026-07-01,FI01,-1480.0,LedgerFlow,LFL-00007,Vendor payment
+BT-000657,2026-07-01,FI01,-960.0,DesignHub,DHB-00007,Vendor payment
+BT-000658,2026-07-01,FI01,-3250.0,PipelineCRM,CRM-00007,Vendor payment
+BT-000659,2026-07-01,EE01,-1850.0,Observa Monitoring,OBS-00007,Vendor payment
+BT-000176,2026-07-02,FI01,40678.2,Korhonen Haataja Osk,INV-FI01-00112,Customer payment
+BT-000662,2026-07-02,FI01,-861.13,SkyRoute Travel,SKY-00090,Vendor payment
+BT-000665,2026-07-02,FI01,-459.13,SkyRoute Travel,SKY-00093,Vendor payment
+BT-000672,2026-07-02,FI01,-780.05,SkyRoute Travel,SKE-00047,Vendor payment
+BT-000674,2026-07-02,FI01,-303.29,SkyRoute Travel,SKE-00049,Vendor payment
+BT-000169,2026-07-03,FI01,35296.64,Matikainen Virtanen As Oy,INV-FI01-00107,Customer payment
+BT-000663,2026-07-03,FI01,-50.0,SkyRoute Travel,SKY-00091,Vendor payment
+BT-000171,2026-07-04,FI01,50534.68,Laine Virtanen As Oy,INV-FI01-00109,Customer payment
+BT-000177,2026-07-04,FI01,70402.96,Niemelä Nykänen As Oy,INV-FI01-00113,Customer payment
+BT-000668,2026-07-04,FI01,-831.62,SkyRoute Travel,SKY-00096,Vendor payment
+BT-000164,2026-07-05,FI01,62309.32,Konttinen,INV-FI01-00102,Customer payment
+BT-000180,2026-07-05,FI01,53736.28,Hyvärinen Nylund Oyj,INV-FI01-00116,Customer payment
+BT-000676,2026-07-05,FI01,-135.25,SkyRoute Travel,SKE-00051,Vendor payment
+BT-000680,2026-07-05,FI01,-319.71,SkyRoute Travel,SKE-00055,Vendor payment
+BT-000688,2026-07-05,FI01,-291.64,Northstay Hotels,NHT-00054,Vendor payment
+BT-000691,2026-07-05,FI01,-50.0,Northstay Hotels,NHT-00057,Vendor payment
+BT-000166,2026-07-06,FI01,37927.85,Kärkkäinen Haataja ry,INV-FI01-00104,Customer payment
+BT-000661,2026-07-06,FI01,-334.13,SkyRoute Travel,SKY-00089,Vendor payment
+BT-000686,2026-07-06,EE01,-394.52,Baltic Trips,BTR-00039,Vendor payment
+BT-000687,2026-07-06,FI01,-452.75,Northstay Hotels,NHT-00053,Vendor payment
+BT-000694,2026-07-06,FI01,-3862.05,Arctic Legal,ALG-00005,Vendor payment
+BT-000165,2026-07-07,FI01,61224.6,Järvinen Nuutinen Oyj,INV-FI01-00103,Customer payment
+BT-000667,2026-07-07,FI01,-800.51,SkyRoute Travel,SKY-00095,Vendor payment
+BT-000689,2026-07-07,FI01,-225.63,Northstay Hotels,NHT-00055,Vendor payment
+BT-000699,2026-07-07,FI01,-554.69,Office Nord,OFN-00034,Vendor payment
+BT-000175,2026-07-08,FI01,46175.7,Kallio Pekkala As Oy,INV-FI01-00111,Customer payment
+BT-000679,2026-07-08,FI01,-341.76,SkyRoute Travel,SKE-00054,Vendor payment
+BT-000703,2026-07-08,EE01,-1646.44,Byteshop Hardware,ITE-00019,Vendor payment
+BT-000158,2026-07-09,FI01,76060.5,Alanen,INV-FI01-00097,Customer payment
+BT-000179,2026-07-09,FI01,88584.64,Parkkinen,INV-FI01-00115,Customer payment
+BT-000160,2026-07-10,EE01,55710.26,"Poom, Järve and Mõttus",INV-EE01-00016,Customer payment
+BT-000173,2026-07-10,FI01,59621.52,Taskinen,INV-FI01-00110,Customer payment
+BT-000178,2026-07-10,FI01,63703.97,Liimatainen Nyman Oy,INV-FI01-00114,Customer payment
+BT-000650,2026-07-10,EE01,-20063.09,Nimbus Compute,NIE-00007,Vendor payment
+BT-000682,2026-07-10,FI01,-447.92,SkyRoute Travel,SKE-00057,Vendor payment
+BT-000683,2026-07-10,EE01,-180.57,Baltic Trips,BTR-00036,Vendor payment
+BT-000170,2026-07-11,FI01,27904.36,Mikkola Oy,INV-FI01-00108,Customer payment
+BT-000651,2026-07-11,FI01,-36990.87,Stratus GPU Cloud,STR-00007,Vendor payment
+BT-000673,2026-07-11,FI01,-88.24,SkyRoute Travel,SKE-00048,Vendor payment
+BT-000701,2026-07-11,FI01,-1922.49,Byteshop Hardware,ITH-00015,Vendor payment
+BT-000026,2026-07-12,FI01,-272522.42,Finnish Tax Administration,TAX-2026-06-FI01,Withholding and social costs 2026-06
+BT-000028,2026-07-12,EE01,-58590.0,Estonian Tax and Customs Board,TAX-2026-06-EE01,Withholding and social costs 2026-06
+BT-000649,2026-07-13,FI01,-101602.23,Nimbus Compute,NIM-00007,Vendor payment
+BT-000708,2026-07-15,FI01,-28500.0,Kivikatu Properties,KIV-00008,Vendor payment
+BT-000709,2026-07-15,EE01,-6200.0,Harbourside Offices,THO-00008,Vendor payment
+BT-000716,2026-07-16,FI01,-773.19,SkyRoute Travel,SKY-00100,Vendor payment
+BT-000718,2026-07-16,FI01,-137.51,SkyRoute Travel,SKY-00102,Vendor payment
+BT-000754,2026-07-16,FI01,-230.48,Northstay Hotels,NHT-00062,Vendor payment
+BT-000758,2026-07-16,FI01,-318.79,Northstay Hotels,NHT-00066,Vendor payment
+BT-000735,2026-07-17,FI01,-578.23,SkyRoute Travel,SKY-00119,Vendor payment
+BT-000736,2026-07-17,FI01,-520.52,SkyRoute Travel,SKY-00120,Vendor payment
+BT-000753,2026-07-17,FI01,-142.28,Northstay Hotels,NHT-00061,Vendor payment
+BT-000695,2026-07-18,FI01,-13622.97,Northlight Media,NLM-00006,Vendor payment
+BT-000752,2026-07-18,FI01,-149.39,Northstay Hotels,NHT-00060,Vendor payment
+BT-000771,2026-07-18,FI01,-267.14,Office Nord,OFN-00038,Vendor payment
+BT-000721,2026-07-21,FI01,-533.9,SkyRoute Travel,SKY-00105,Vendor payment
+BT-000734,2026-07-21,FI01,-829.76,SkyRoute Travel,SKY-00118,Vendor payment
+BT-000746,2026-07-21,FI01,-175.97,SkyRoute Travel,SKE-00067,Vendor payment
+BT-000737,2026-07-22,FI01,-149.85,SkyRoute Travel,SKE-00058,Vendor payment
+BT-000768,2026-07-22,FI01,-808.64,Office Nord,OFN-00035,Vendor payment
+BT-000726,2026-07-23,FI01,-659.44,SkyRoute Travel,SKY-00110,Vendor payment
+BT-000738,2026-07-23,FI01,-254.41,SkyRoute Travel,SKE-00059,Vendor payment
+BT-000728,2026-07-24,FI01,-112.53,SkyRoute Travel,SKY-00112,Vendor payment
+BT-000732,2026-07-24,FI01,-233.96,SkyRoute Travel,SKY-00116,Vendor payment
+BT-000741,2026-07-24,FI01,-361.57,SkyRoute Travel,SKE-00062,Vendor payment
+BT-000763,2026-07-24,FI01,-145.8,Northstay Hotels,NHT-00071,Vendor payment
+BT-000774,2026-07-24,FI01,-2139.49,Byteshop Hardware,ITH-00017,Vendor payment
+BT-000744,2026-07-25,FI01,-362.34,SkyRoute Travel,SKE-00065,Vendor payment
+BT-000743,2026-07-26,FI01,-672.07,SkyRoute Travel,SKE-00064,Vendor payment
+BT-000182,2026-07-27,FI01,45015.03,Rautio Laakso Osk,INV-FI01-00118,Customer payment
+BT-000740,2026-07-27,FI01,-339.31,SkyRoute Travel,SKE-00061,Vendor payment
+BT-000748,2026-07-27,EE01,-186.97,Baltic Trips,BTR-00041,Vendor payment
+BT-000760,2026-07-27,FI01,-306.3,Northstay Hotels,NHT-00068,Vendor payment
+BT-000775,2026-07-27,FI01,-3516.7,Byteshop Hardware,ITH-00018,Vendor payment
+BT-000203,2026-07-28,FI01,54349.72,Hyvärinen Nylund Oyj,INV-FI01-00136,Customer payment
+BT-000777,2026-07-28,EE01,-2323.66,Byteshop Hardware,ITE-00021,Vendor payment
+BT-000197,2026-07-29,EE01,36514.33,Kivi-Viks,INV-EE01-00021,Customer payment
+BT-000201,2026-07-29,FI01,66194.15,Liimatainen Nyman Oy,INV-FI01-00134,Customer payment
+BT-000722,2026-07-29,FI01,-489.02,SkyRoute Travel,SKY-00106,Vendor payment
+BT-000751,2026-07-29,EE01,-732.52,Baltic Trips,BTR-00044,Vendor payment
+BT-000756,2026-07-29,FI01,-321.71,Northstay Hotels,NHT-00064,Vendor payment
+BT-000761,2026-07-29,FI01,-136.96,Northstay Hotels,NHT-00069,Vendor payment
+BT-000765,2026-07-29,FI01,-15193.48,Ledgerwise Audit,AUD-00001,Vendor payment
+BT-000186,2026-07-30,FI01,56929.46,Järvinen,INV-FI01-00121,Customer payment
+BT-000195,2026-07-30,EE01,50787.0,"Kiik, Juhanson and Madisson",INV-EE01-00020,Customer payment
+BT-000739,2026-07-30,FI01,-750.25,SkyRoute Travel,SKE-00060,Vendor payment
+BT-000772,2026-07-30,FI01,-386.72,Office Nord,OFN-00039,Vendor payment
+BT-000029,2026-07-31,FI01,-431073.58,Salaries FI01,PR-2026-07-FI01,Salary payments 2026-07
+BT-000031,2026-07-31,EE01,-81900.0,Salaries EE01,PR-2026-07-EE01,Salary payments 2026-07
+BT-000191,2026-07-31,FI01,39795.16,Turunen Heikkilä Oy,INV-FI01-00126,Customer payment
+BT-000202,2026-07-31,FI01,87167.68,Parkkinen,INV-FI01-00135,Customer payment
+BT-000710,2026-07-31,FI01,-4200.0,CodeVault,CVT-00008,Vendor payment
+BT-000711,2026-07-31,FI01,-2150.0,TeamDesk,TDK-00008,Vendor payment
+BT-000712,2026-07-31,FI01,-1480.0,LedgerFlow,LFL-00008,Vendor payment
+BT-000713,2026-07-31,FI01,-960.0,DesignHub,DHB-00008,Vendor payment
+BT-000714,2026-07-31,FI01,-3250.0,PipelineCRM,CRM-00008,Vendor payment
+BT-000715,2026-07-31,EE01,-1850.0,Observa Monitoring,OBS-00008,Vendor payment
+BT-000723,2026-07-31,FI01,-473.55,SkyRoute Travel,SKY-00107,Vendor payment
+BT-001020,2026-07-31,FI01,-32.2,Bank service fee,FEE-2026-07-FI01,Account fees 2026-07
+BT-001021,2026-07-31,EE01,-67.25,Bank service fee,FEE-2026-07-EE01,Account fees 2026-07
+BT-000181,2026-08-01,FI01,77889.5,Alanen,INV-FI01-00117,Customer payment
+BT-000193,2026-08-01,FI01,26449.48,Mikkola Oy,INV-FI01-00128,Customer payment
+BT-000733,2026-08-01,FI01,-987.55,SkyRoute Travel,SKY-00117,Vendor payment
+BT-000759,2026-08-01,FI01,-299.1,Northstay Hotels,NHT-00067,Vendor payment
+BT-000769,2026-08-01,FI01,-1300.29,Office Nord,OFN-00036,Vendor payment
+BT-000190,2026-08-02,FI01,43960.78,Koponen Lindberg Osk,INV-FI01-00125,Customer payment
+BT-000727,2026-08-02,FI01,-458.52,SkyRoute Travel,SKY-00111,Vendor payment
+BT-000188,2026-08-03,FI01,55400.6,Järvinen Nuutinen Oyj,INV-FI01-00123,Customer payment
+BT-000749,2026-08-03,EE01,-415.46,Baltic Trips,BTR-00042,Vendor payment
+BT-000762,2026-08-03,FI01,-248.02,Northstay Hotels,NHT-00070,Vendor payment
+BT-000773,2026-08-03,FI01,-302.85,Office Nord,OFN-00040,Vendor payment
+BT-000199,2026-08-04,FI01,40800.2,Korhonen Haataja Osk,INV-FI01-00132,Customer payment
+BT-000745,2026-08-04,FI01,-445.85,SkyRoute Travel,SKE-00066,Vendor payment
+BT-000747,2026-08-04,EE01,-426.65,Baltic Trips,BTR-00040,Vendor payment
+BT-000778,2026-08-04,FI01,-1417.93,Fika Supply,CAF-00008,Vendor payment
+BT-000187,2026-08-05,FI01,60650.52,Konttinen,INV-FI01-00122,Customer payment
+BT-000200,2026-08-05,FI01,71827.6,Niemelä Nykänen As Oy,INV-FI01-00133,Customer payment
+BT-000184,2026-08-06,FI01,47717.16,Karhunen Riikonen As Oy,INV-FI01-00119,Customer payment
+BT-000194,2026-08-06,FI01,48081.04,Laine Virtanen As Oy,INV-FI01-00129,Customer payment
+BT-000196,2026-08-06,FI01,60408.88,Taskinen,INV-FI01-00130,Customer payment
+BT-000719,2026-08-06,FI01,-50.0,SkyRoute Travel,SKY-00103,Vendor payment
+BT-000729,2026-08-06,FI01,-62.45,SkyRoute Travel,SKY-00113,Vendor payment
+BT-000730,2026-08-06,FI01,-715.47,SkyRoute Travel,SKY-00114,Vendor payment
+BT-000183,2026-08-07,EE01,58031.66,"Poom, Järve and Mõttus",INV-EE01-00019,Customer payment
+BT-000192,2026-08-07,FI01,34441.04,Matikainen Virtanen As Oy,INV-FI01-00127,Customer payment
+BT-000742,2026-08-07,FI01,-534.55,SkyRoute Travel,SKE-00063,Vendor payment
+BT-000757,2026-08-07,FI01,-246.49,Northstay Hotels,NHT-00065,Vendor payment
+BT-000185,2026-08-08,FI01,70800.32,Simonen,INV-FI01-00120,Customer payment
+BT-000717,2026-08-08,FI01,-467.02,SkyRoute Travel,SKY-00101,Vendor payment
+BT-000725,2026-08-09,FI01,-850.95,SkyRoute Travel,SKY-00109,Vendor payment
+BT-000731,2026-08-09,FI01,-1140.61,SkyRoute Travel,SKY-00115,Vendor payment
+BT-000750,2026-08-09,EE01,-50.0,Baltic Trips,BTR-00043,Vendor payment
+BT-000770,2026-08-09,FI01,-310.78,Office Nord,OFN-00037,Vendor payment
+BT-000189,2026-08-10,FI01,40739.65,Kärkkäinen Haataja ry,INV-FI01-00124,Customer payment
+BT-000198,2026-08-10,FI01,47103.43,Kallio Pekkala As Oy,INV-FI01-00131,Customer payment
+BT-000724,2026-08-10,FI01,-339.52,SkyRoute Travel,SKY-00108,Vendor payment
+BT-000776,2026-08-10,EE01,-1343.21,Byteshop Hardware,ITE-00020,Vendor payment
+BT-000720,2026-08-11,FI01,-688.58,SkyRoute Travel,SKY-00104,Vendor payment
+BT-000755,2026-08-11,FI01,-445.28,Northstay Hotels,NHT-00063,Vendor payment
+BT-000030,2026-08-12,FI01,-272522.42,Finnish Tax Administration,TAX-2026-07-FI01,Withholding and social costs 2026-07
+BT-000032,2026-08-12,EE01,-58590.0,Estonian Tax and Customs Board,TAX-2026-07-EE01,Withholding and social costs 2026-07
+BT-000764,2026-08-12,FI01,-4924.44,Arctic Legal,ALG-00006,Vendor payment
+BT-000782,2026-08-15,FI01,-28500.0,Kivikatu Properties,KIV-00009,Vendor payment
+BT-000791,2026-08-15,FI01,-591.2,SkyRoute Travel,SKY-00122,Vendor payment
+BT-000816,2026-08-15,FI01,-390.65,Northstay Hotels,NHT-00072,Vendor payment
+BT-000818,2026-08-15,FI01,-289.76,Northstay Hotels,NHT-00074,Vendor payment
+BT-000814,2026-08-16,EE01,-154.15,Baltic Trips,BTR-00050,Vendor payment
+BT-000817,2026-08-16,FI01,-226.97,Northstay Hotels,NHT-00073,Vendor payment
+BT-000706,2026-08-17,EE01,-21288.63,Nimbus Compute,NIE-00008,Vendor payment
+BT-000826,2026-08-17,FI01,-837.46,Office Nord,OFN-00044,Vendor payment
+BT-000766,2026-08-18,FI01,-14849.3,Northlight Media,NLM-00007,Vendor payment
+BT-000795,2026-08-19,FI01,-373.5,SkyRoute Travel,SKY-00126,Vendor payment
+BT-000805,2026-08-20,FI01,-621.8,SkyRoute Travel,SKE-00073,Vendor payment
+BT-000813,2026-08-20,EE01,-120.47,Baltic Trips,BTR-00049,Vendor payment
+BT-000705,2026-08-21,FI01,-112053.04,Nimbus Compute,NIM-00008,Vendor payment
+BT-000806,2026-08-21,FI01,-286.48,SkyRoute Travel,SKE-00074,Vendor payment
+BT-000815,2026-08-21,EE01,-395.89,Baltic Trips,BTR-00051,Vendor payment
+BT-000820,2026-08-21,FI01,-142.36,Northstay Hotels,NHT-00076,Vendor payment
+BT-000831,2026-08-21,FI01,-1363.51,Byteshop Hardware,ITH-00021,Vendor payment
+BT-000707,2026-08-23,FI01,-28967.11,Stratus GPU Cloud,STR-00008,Vendor payment
+BT-000767,2026-08-23,FI01,-21069.1,Expo North Events,EXN-00003,Vendor payment
+BT-000798,2026-08-23,FI01,-440.85,SkyRoute Travel,SKY-00129,Vendor payment
+BT-000807,2026-08-23,FI01,-669.32,SkyRoute Travel,SKE-00075,Vendor payment
+BT-000802,2026-08-24,FI01,-586.48,SkyRoute Travel,SKE-00070,Vendor payment
+BT-000804,2026-08-24,FI01,-649.23,SkyRoute Travel,SKE-00072,Vendor payment
+BT-000811,2026-08-24,EE01,-284.28,Baltic Trips,BTR-00047,Vendor payment
+BT-000827,2026-08-24,FI01,-482.96,Office Nord,OFN-00045,Vendor payment
+BT-000828,2026-08-24,FI01,-650.43,Office Nord,OFN-00046,Vendor payment
+BT-000825,2026-08-25,FI01,-132.17,Office Nord,OFN-00043,Vendor payment
+BT-000796,2026-08-26,FI01,-404.82,SkyRoute Travel,SKY-00127,Vendor payment
+BT-000799,2026-08-26,FI01,-544.01,SkyRoute Travel,SKY-00130,Vendor payment
+BT-000226,2026-08-27,FI01,53516.18,Hyvärinen Nylund Oyj,INV-FI01-00156,Customer payment
+BT-000808,2026-08-27,FI01,-822.94,SkyRoute Travel,SKE-00076,Vendor payment
+BT-000812,2026-08-27,EE01,-391.98,Baltic Trips,BTR-00048,Vendor payment
+BT-000829,2026-08-27,FI01,-1001.77,Byteshop Hardware,ITH-00019,Vendor payment
+BT-000833,2026-08-27,FI01,-1867.11,Byteshop Hardware,ITH-00023,Vendor payment
+BT-000208,2026-08-29,FI01,66928.32,Simonen,INV-FI01-00140,Customer payment
+BT-000836,2026-08-29,FI01,-1342.87,Fika Supply,CAF-00009,Vendor payment
+BT-000206,2026-08-30,EE01,57030.1,"Poom, Järve and Mõttus",INV-EE01-00022,Customer payment
+BT-000792,2026-08-30,FI01,-441.8,SkyRoute Travel,SKY-00123,Vendor payment
+BT-000033,2026-08-31,FI01,-449985.52,Salaries FI01,PR-2026-08-FI01,Salary payments 2026-08
+BT-000035,2026-08-31,EE01,-81900.0,Salaries EE01,PR-2026-08-EE01,Salary payments 2026-08
+BT-000209,2026-08-31,FI01,54893.42,Järvinen,INV-FI01-00141,Customer payment
+BT-000222,2026-08-31,FI01,41424.84,Korhonen Haataja Osk,INV-FI01-00152,Customer payment
+BT-000784,2026-08-31,FI01,-4200.0,CodeVault,CVT-00009,Vendor payment
+BT-000785,2026-08-31,FI01,-2150.0,TeamDesk,TDK-00009,Vendor payment
+BT-000786,2026-08-31,FI01,-1480.0,LedgerFlow,LFL-00009,Vendor payment
+BT-000787,2026-08-31,FI01,-960.0,DesignHub,DHB-00009,Vendor payment
+BT-000788,2026-08-31,FI01,-3250.0,PipelineCRM,CRM-00009,Vendor payment
+BT-000790,2026-08-31,FI01,-88.83,SkyRoute Travel,SKY-00121,Vendor payment
+BT-000832,2026-08-31,FI01,-1142.88,Byteshop Hardware,ITH-00022,Vendor payment
+BT-001022,2026-08-31,FI01,-69.86,Bank service fee,FEE-2026-08-FI01,Account fees 2026-08
+BT-001023,2026-08-31,EE01,-83.14,Bank service fee,FEE-2026-08-EE01,Account fees 2026-08
+BT-000217,2026-09-01,FI01,49964.45,Laine Virtanen As Oy,INV-FI01-00149,Customer payment
+BT-000227,2026-09-01,FI01,69847.11,Myllymäki Keränen Ky,INV-FI01-00157,Customer payment
+BT-000789,2026-09-01,EE01,-1850.0,Observa Monitoring,OBS-00009,Vendor payment
+BT-000797,2026-09-01,FI01,-635.04,SkyRoute Travel,SKY-00128,Vendor payment
+BT-000803,2026-09-01,FI01,-50.0,SkyRoute Travel,SKE-00071,Vendor payment
+BT-000834,2026-09-01,EE01,-1942.78,Byteshop Hardware,ITE-00022,Vendor payment
+BT-000214,2026-09-02,FI01,39279.26,Turunen Heikkilä Oy,INV-FI01-00146,Customer payment
+BT-000204,2026-09-03,FI01,79865.75,Alanen,INV-FI01-00137,Customer payment
+BT-000205,2026-09-03,FI01,44162.75,Rautio Laakso Osk,INV-FI01-00138,Customer payment
+BT-000211,2026-09-03,FI01,60950.2,Järvinen Nuutinen Oyj,INV-FI01-00143,Customer payment
+BT-000225,2026-09-03,FI01,87452.8,Parkkinen,INV-FI01-00155,Customer payment
+BT-000821,2026-09-03,FI01,-8942.52,Arctic Legal,ALG-00007,Vendor payment
+BT-000830,2026-09-03,FI01,-754.15,Byteshop Hardware,ITH-00020,Vendor payment
+BT-000223,2026-09-04,FI01,68481.04,Niemelä Nykänen As Oy,INV-FI01-00153,Customer payment
+BT-000224,2026-09-04,FI01,59693.81,Liimatainen Nyman Oy,INV-FI01-00154,Customer payment
+BT-000793,2026-09-04,FI01,-435.32,SkyRoute Travel,SKY-00124,Vendor payment
+BT-000800,2026-09-05,FI01,-378.33,SkyRoute Travel,SKE-00068,Vendor payment
+BT-000824,2026-09-05,FI01,-1162.67,Office Nord,OFN-00042,Vendor payment
+BT-000210,2026-09-06,FI01,63531.96,Konttinen,INV-FI01-00142,Customer payment
+BT-000215,2026-09-06,FI01,35440.16,Matikainen Virtanen As Oy,INV-FI01-00147,Customer payment
+BT-000216,2026-09-06,FI01,26645.2,Mikkola Oy,INV-FI01-00148,Customer payment
+BT-000220,2026-09-06,EE01,36171.79,Kivi-Viks,INV-EE01-00024,Customer payment
+BT-000810,2026-09-06,EE01,-656.09,Baltic Trips,BTR-00046,Vendor payment
+BT-000819,2026-09-07,FI01,-357.21,Northstay Hotels,NHT-00075,Vendor payment
+BT-000212,2026-09-08,FI01,36204.9,Kärkkäinen Haataja ry,INV-FI01-00144,Customer payment
+BT-000213,2026-09-08,FI01,43982.68,Koponen Lindberg Osk,INV-FI01-00145,Customer payment
+BT-000219,2026-09-08,FI01,60490.28,Taskinen,INV-FI01-00150,Customer payment
+BT-000221,2026-09-08,FI01,46098.86,Kallio Pekkala As Oy,INV-FI01-00151,Customer payment
+BT-000207,2026-09-09,FI01,52159.18,Karhunen Riikonen As Oy,INV-FI01-00139,Customer payment
+BT-000218,2026-09-09,EE01,51467.4,"Kiik, Juhanson and Madisson",INV-EE01-00023,Customer payment
+BT-000823,2026-09-09,FI01,-838.95,Office Nord,OFN-00041,Vendor payment
+BT-000835,2026-09-10,EE01,-1221.98,Byteshop Hardware,ITE-00023,Vendor payment
+BT-000794,2026-09-11,FI01,-434.9,SkyRoute Travel,SKY-00125,Vendor payment
+BT-000801,2026-09-11,FI01,-685.18,SkyRoute Travel,SKE-00069,Vendor payment
+BT-000809,2026-09-11,EE01,-343.43,Baltic Trips,BTR-00045,Vendor payment
+BT-000034,2026-09-12,FI01,-284318.48,Finnish Tax Administration,TAX-2026-08-FI01,Withholding and social costs 2026-08
+BT-000036,2026-09-12,EE01,-58590.0,Estonian Tax and Customs Board,TAX-2026-08-EE01,Withholding and social costs 2026-08
+BT-000840,2026-09-15,FI01,-28500.0,Kivikatu Properties,KIV-00010,Vendor payment
+BT-000841,2026-09-15,EE01,-6200.0,Harbourside Offices,THO-00010,Vendor payment
+BT-000850,2026-09-15,FI01,-255.52,SkyRoute Travel,SKY-00133,Vendor payment
+BT-000781,2026-09-16,FI01,-40387.07,Stratus GPU Cloud,STR-00009,Vendor payment
+BT-000822,2026-09-16,FI01,-11768.39,Northlight Media,NLM-00008,Vendor payment
+BT-000890,2026-09-16,FI01,-306.63,Northstay Hotels,NHT-00085,Vendor payment
+BT-000901,2026-09-16,FI01,-692.71,Byteshop Hardware,ITH-00026,Vendor payment
+BT-000780,2026-09-17,EE01,-21316.0,Nimbus Compute,NIE-00009,Vendor payment
+BT-000854,2026-09-17,FI01,-856.31,SkyRoute Travel,SKY-00137,Vendor payment
+BT-000882,2026-09-17,FI01,-141.43,Northstay Hotels,NHT-00077,Vendor payment
+BT-000884,2026-09-17,FI01,-176.69,Northstay Hotels,NHT-00079,Vendor payment
+BT-000891,2026-09-17,FI01,-379.82,Northstay Hotels,NHT-00086,Vendor payment
+BT-000869,2026-09-18,FI01,-385.3,SkyRoute Travel,SKE-00080,Vendor payment
+BT-000875,2026-09-18,FI01,-527.8,SkyRoute Travel,SKE-00086,Vendor payment
+BT-000904,2026-09-18,EE01,-1463.72,Byteshop Hardware,ITE-00024,Vendor payment
+BT-000886,2026-09-19,FI01,-158.25,Northstay Hotels,NHT-00081,Vendor payment
+BT-000856,2026-09-20,FI01,-511.34,SkyRoute Travel,SKY-00139,Vendor payment
+BT-000866,2026-09-20,FI01,-428.05,SkyRoute Travel,SKE-00077,Vendor payment
+BT-000895,2026-09-20,FI01,-481.23,Office Nord,OFN-00049,Vendor payment
+BT-000855,2026-09-21,FI01,-937.1,SkyRoute Travel,SKY-00138,Vendor payment
+BT-000903,2026-09-21,FI01,-1806.52,Byteshop Hardware,ITH-00028,Vendor payment
+BT-000909,2026-09-22,EE01,-1094.71,Byteshop Hardware,ITE-00029,Vendor payment
+BT-000849,2026-09-23,FI01,-368.39,SkyRoute Travel,SKY-00132,Vendor payment
+BT-000876,2026-09-24,FI01,-826.52,SkyRoute Travel,SKE-00087,Vendor payment
+BT-000899,2026-09-24,FI01,-1621.58,Byteshop Hardware,ITH-00024,Vendor payment
+BT-000779,2026-09-25,FI01,-96919.18,Nimbus Compute,NIM-00009,Vendor payment
+BT-000851,2026-09-25,FI01,-710.43,SkyRoute Travel,SKY-00134,Vendor payment
+BT-000864,2026-09-26,FI01,-293.48,SkyRoute Travel,SKY-00147,Vendor payment
+BT-000879,2026-09-26,EE01,-145.16,Baltic Trips,BTR-00054,Vendor payment
+BT-000231,2026-09-27,FI01,50609.78,Karhunen Riikonen As Oy,INV-FI01-00160,Customer payment
+BT-000251,2026-09-27,FI01,68654.05,Myllymäki Keränen Ky,INV-FI01-00178,Customer payment
+BT-000853,2026-09-27,FI01,-295.57,SkyRoute Travel,SKY-00136,Vendor payment
+BT-000868,2026-09-27,FI01,-532.45,SkyRoute Travel,SKE-00079,Vendor payment
+BT-000877,2026-09-27,EE01,-425.71,Baltic Trips,BTR-00052,Vendor payment
+BT-000906,2026-09-27,EE01,-1196.28,Byteshop Hardware,ITE-00026,Vendor payment
+BT-000242,2026-09-28,EE01,49443.0,"Kiik, Juhanson and Madisson",INV-EE01-00026,Customer payment
+BT-000243,2026-09-28,FI01,61930.32,Taskinen,INV-FI01-00171,Customer payment
+BT-000246,2026-09-28,FI01,43165.78,Korhonen Haataja Osk,INV-FI01-00173,Customer payment
+BT-000858,2026-09-28,FI01,-311.58,SkyRoute Travel,SKY-00141,Vendor payment
+BT-000865,2026-09-28,FI01,-534.67,SkyRoute Travel,SKY-00148,Vendor payment
+BT-000229,2026-09-29,FI01,45315.33,Rautio Laakso Osk,INV-FI01-00159,Customer payment
+BT-000871,2026-09-29,FI01,-412.53,SkyRoute Travel,SKE-00082,Vendor payment
+BT-000896,2026-09-29,FI01,-918.97,Office Nord,OFN-00050,Vendor payment
+BT-000905,2026-09-29,EE01,-1114.59,Byteshop Hardware,ITE-00025,Vendor payment
+BT-000037,2026-09-30,FI01,-458231.0,Salaries FI01,PR-2026-09-FI01,Salary payments 2026-09
+BT-000039,2026-09-30,EE01,-84458.4,Salaries EE01,PR-2026-09-EE01,Salary payments 2026-09
+BT-000230,2026-09-30,EE01,61623.26,"Poom, Järve and Mõttus",INV-EE01-00025,Customer payment
+BT-000870,2026-09-30,FI01,-655.24,SkyRoute Travel,SKE-00081,Vendor payment
+BT-000894,2026-09-30,FI01,-654.12,Office Nord,OFN-00048,Vendor payment
+BT-001024,2026-09-30,FI01,-88.57,Bank service fee,FEE-2026-09-FI01,Account fees 2026-09
+BT-001025,2026-09-30,EE01,-88.55,Bank service fee,FEE-2026-09-EE01,Account fees 2026-09
+BT-000233,2026-10-01,FI01,53685.02,Järvinen,INV-FI01-00162,Customer payment
+BT-000235,2026-10-01,FI01,61130.8,Järvinen Nuutinen Oyj,INV-FI01-00164,Customer payment
+BT-000240,2026-10-01,FI01,25060.96,Mikkola Oy,INV-FI01-00169,Customer payment
+BT-000250,2026-10-01,FI01,52924.04,Hyvärinen Nylund Oyj,INV-FI01-00177,Customer payment
+BT-000842,2026-10-01,FI01,-4200.0,CodeVault,CVT-00010,Vendor payment
+BT-000843,2026-10-01,FI01,-2150.0,TeamDesk,TDK-00010,Vendor payment
+BT-000844,2026-10-01,FI01,-1480.0,LedgerFlow,LFL-00010,Vendor payment
+BT-000845,2026-10-01,FI01,-960.0,DesignHub,DHB-00010,Vendor payment
+BT-000846,2026-10-01,FI01,-3250.0,PipelineCRM,CRM-00010,Vendor payment
+BT-000847,2026-10-01,EE01,-1850.0,Observa Monitoring,OBS-00010,Vendor payment
+BT-000908,2026-10-01,EE01,-1618.42,Byteshop Hardware,ITE-00028,Vendor payment
+BT-000228,2026-10-02,FI01,79850.25,Alanen,INV-FI01-00158,Customer payment
+BT-000873,2026-10-02,FI01,-185.12,SkyRoute Travel,SKE-00084,Vendor payment
+BT-000907,2026-10-02,EE01,-1280.6,Byteshop Hardware,ITE-00027,Vendor payment
+BT-000232,2026-10-03,FI01,70237.12,Simonen,INV-FI01-00161,Customer payment
+BT-000234,2026-10-03,FI01,62497.24,Konttinen,INV-FI01-00163,Customer payment
+BT-000848,2026-10-03,FI01,-505.67,SkyRoute Travel,SKY-00131,Vendor payment
+BT-000860,2026-10-03,FI01,-200.74,SkyRoute Travel,SKY-00143,Vendor payment
+BT-000862,2026-10-03,FI01,-51.26,SkyRoute Travel,SKY-00145,Vendor payment
+BT-000863,2026-10-03,FI01,-283.63,SkyRoute Travel,SKY-00146,Vendor payment
+BT-000897,2026-10-03,FI01,-708.38,Office Nord,OFN-00051,Vendor payment
+BT-000898,2026-10-03,FI01,-896.79,Office Nord,OFN-00052,Vendor payment
+BT-000867,2026-10-04,FI01,-586.72,SkyRoute Travel,SKE-00078,Vendor payment
+BT-000872,2026-10-04,FI01,-503.03,SkyRoute Travel,SKE-00083,Vendor payment
+BT-000245,2026-10-05,FI01,46451.42,Kallio Pekkala As Oy,INV-FI01-00172,Customer payment
+BT-000852,2026-10-05,FI01,-73.02,SkyRoute Travel,SKY-00135,Vendor payment
+BT-000888,2026-10-05,FI01,-308.78,Northstay Hotels,NHT-00083,Vendor payment
+BT-000900,2026-10-05,FI01,-763.93,Byteshop Hardware,ITH-00025,Vendor payment
+BT-000244,2026-10-06,EE01,35051.11,Kivi-Viks,INV-EE01-00027,Customer payment
+BT-000874,2026-10-06,FI01,-649.37,SkyRoute Travel,SKE-00085,Vendor payment
+BT-000910,2026-10-06,FI01,-1038.96,Fika Supply,CAF-00010,Vendor payment
+BT-000236,2026-10-07,FI01,38634.2,Kärkkäinen Haataja ry,INV-FI01-00165,Customer payment
+BT-000239,2026-10-08,FI01,35900.16,Matikainen Virtanen As Oy,INV-FI01-00168,Customer payment
+BT-000249,2026-10-08,FI01,88125.28,Parkkinen,INV-FI01-00176,Customer payment
+BT-000857,2026-10-08,FI01,-343.91,SkyRoute Travel,SKY-00140,Vendor payment
+BT-000878,2026-10-08,EE01,-251.9,Baltic Trips,BTR-00053,Vendor payment
+BT-000880,2026-10-08,EE01,-460.33,Baltic Trips,BTR-00055,Vendor payment
+BT-000885,2026-10-08,FI01,-385.08,Northstay Hotels,NHT-00080,Vendor payment
+BT-000893,2026-10-09,FI01,-500.93,Office Nord,OFN-00047,Vendor payment
+BT-000859,2026-10-10,FI01,-544.65,SkyRoute Travel,SKY-00142,Vendor payment
+BT-000237,2026-10-11,FI01,45823.74,Koponen Lindberg Osk,INV-FI01-00166,Customer payment
+BT-000238,2026-10-11,FI01,41199.64,Turunen Heikkilä Oy,INV-FI01-00167,Customer payment
+BT-000241,2026-10-11,FI01,48434.1,Laine Virtanen As Oy,INV-FI01-00170,Customer payment
+BT-000247,2026-10-11,FI01,70786.0,Niemelä Nykänen As Oy,INV-FI01-00174,Customer payment
+BT-000248,2026-10-11,FI01,68475.59,Liimatainen Nyman Oy,INV-FI01-00175,Customer payment
+BT-000881,2026-10-11,EE01,-431.7,Baltic Trips,BTR-00056,Vendor payment
+BT-000889,2026-10-11,FI01,-329.12,Northstay Hotels,NHT-00084,Vendor payment
+BT-000902,2026-10-11,FI01,-2361.26,Byteshop Hardware,ITH-00027,Vendor payment
+BT-000038,2026-10-12,FI01,-289129.0,Finnish Tax Administration,TAX-2026-09-FI01,Withholding and social costs 2026-09
+BT-000040,2026-10-12,EE01,-60420.24,Estonian Tax and Customs Board,TAX-2026-09-EE01,Withholding and social costs 2026-09
+BT-000861,2026-10-12,FI01,-421.28,SkyRoute Travel,SKY-00144,Vendor payment
+BT-000883,2026-10-12,FI01,-298.7,Northstay Hotels,NHT-00078,Vendor payment
+BT-000887,2026-10-12,FI01,-389.06,Northstay Hotels,NHT-00082,Vendor payment
+BT-000914,2026-10-15,FI01,-28500.0,Kivikatu Properties,KIV-00011,Vendor payment
+BT-000915,2026-10-15,EE01,-6200.0,Harbourside Offices,THO-00011,Vendor payment
+BT-000933,2026-10-15,FI01,-447.28,SkyRoute Travel,SKY-00160,Vendor payment
+BT-000946,2026-10-15,FI01,-994.33,SkyRoute Travel,SKE-00091,Vendor payment
+BT-000972,2026-10-15,FI01,-1426.2,Byteshop Hardware,ITH-00029,Vendor payment
+BT-000928,2026-10-16,FI01,-746.41,SkyRoute Travel,SKY-00155,Vendor payment
+BT-000967,2026-10-17,FI01,-837.83,Office Nord,OFN-00053,Vendor payment
+BT-000926,2026-10-18,FI01,-732.88,SkyRoute Travel,SKY-00153,Vendor payment
+BT-000932,2026-10-18,FI01,-334.41,SkyRoute Travel,SKY-00159,Vendor payment
+BT-000949,2026-10-18,FI01,-534.77,SkyRoute Travel,SKE-00094,Vendor payment
+BT-000959,2026-10-18,FI01,-104.89,Northstay Hotels,NHT-00091,Vendor payment
+BT-000948,2026-10-19,FI01,-304.26,SkyRoute Travel,SKE-00093,Vendor payment
+BT-000952,2026-10-20,EE01,-220.32,Baltic Trips,BTR-00059,Vendor payment
+BT-000970,2026-10-20,FI01,-671.9,Office Nord,OFN-00056,Vendor payment
+BT-000971,2026-10-20,FI01,-565.91,Office Nord,OFN-00057,Vendor payment
+BT-000838,2026-10-21,EE01,-21220.98,Nimbus Compute,NIE-00010,Vendor payment
+BT-000892,2026-10-21,FI01,-12255.7,Northlight Media,NLM-00009,Vendor payment
+BT-000937,2026-10-22,FI01,-621.52,SkyRoute Travel,SKY-00164,Vendor payment
+BT-000955,2026-10-22,FI01,-196.73,Northstay Hotels,NHT-00087,Vendor payment
+BT-000956,2026-10-22,FI01,-466.14,Northstay Hotels,NHT-00088,Vendor payment
+BT-000923,2026-10-23,FI01,-641.63,SkyRoute Travel,SKY-00150,Vendor payment
+BT-000954,2026-10-23,EE01,-412.93,Baltic Trips,BTR-00061,Vendor payment
+BT-000961,2026-10-23,FI01,-207.9,Northstay Hotels,NHT-00093,Vendor payment
+BT-000965,2026-10-23,FI01,-7229.14,TalentBridge Recruiting,TBR-00006,Vendor payment
+BT-000974,2026-10-23,FI01,-2306.6,Byteshop Hardware,ITH-00031,Vendor payment
+BT-000960,2026-10-24,FI01,-221.39,Northstay Hotels,NHT-00092,Vendor payment
+BT-000950,2026-10-25,EE01,-460.96,Baltic Trips,BTR-00057,Vendor payment
+BT-000969,2026-10-25,FI01,-631.04,Office Nord,OFN-00055,Vendor payment
+BT-000973,2026-10-25,FI01,-1973.35,Byteshop Hardware,ITH-00030,Vendor payment
+BT-000941,2026-10-26,FI01,-536.3,SkyRoute Travel,SKY-00168,Vendor payment
+BT-000963,2026-10-26,FI01,-164.01,Northstay Hotels,NHT-00095,Vendor payment
+BT-000261,2026-10-27,FI01,42705.18,Koponen Lindberg Osk,INV-FI01-00187,Customer payment
+BT-000269,2026-10-27,FI01,46611.88,Kallio Pekkala As Oy,INV-FI01-00193,Customer payment
+BT-000271,2026-10-27,FI01,69860.32,Niemelä Nykänen As Oy,INV-FI01-00195,Customer payment
+BT-000837,2026-10-27,FI01,-152531.62,Nimbus Compute,NIM-00010,Vendor payment
+BT-000930,2026-10-27,FI01,-921.31,SkyRoute Travel,SKY-00157,Vendor payment
+BT-000939,2026-10-27,FI01,-571.63,SkyRoute Travel,SKY-00166,Vendor payment
+BT-000839,2026-10-28,FI01,-37306.38,Stratus GPU Cloud,STR-00010,Vendor payment
+BT-000944,2026-10-28,FI01,-572.9,SkyRoute Travel,SKE-00089,Vendor payment
+BT-000957,2026-10-28,FI01,-382.6,Northstay Hotels,NHT-00089,Vendor payment
+BT-000968,2026-10-28,FI01,-340.68,Office Nord,OFN-00054,Vendor payment
+BT-000975,2026-10-29,EE01,-1039.48,Byteshop Hardware,ITE-00030,Vendor payment
+BT-000254,2026-10-30,EE01,55876.7,"Poom, Järve and Mõttus",INV-EE01-00028,Customer payment
+BT-000256,2026-10-30,FI01,71595.2,Simonen,INV-FI01-00182,Customer payment
+BT-000267,2026-10-30,FI01,61641.72,Taskinen,INV-FI01-00192,Customer payment
+BT-000976,2026-10-30,EE01,-1774.24,Byteshop Hardware,ITE-00031,Vendor payment
+BT-000041,2026-10-31,FI01,-493164.48,Salaries FI01,PR-2026-10-FI01,Salary payments 2026-10
+BT-000043,2026-10-31,EE01,-84458.4,Salaries EE01,PR-2026-10-EE01,Salary payments 2026-10
+BT-000916,2026-10-31,FI01,-4200.0,CodeVault,CVT-00011,Vendor payment
+BT-000917,2026-10-31,FI01,-2150.0,TeamDesk,TDK-00011,Vendor payment
+BT-000919,2026-10-31,FI01,-960.0,DesignHub,DHB-00011,Vendor payment
+BT-000920,2026-10-31,FI01,-3250.0,PipelineCRM,CRM-00011,Vendor payment
+BT-000921,2026-10-31,EE01,-1850.0,Observa Monitoring,OBS-00011,Vendor payment
+BT-000935,2026-10-31,FI01,-247.71,SkyRoute Travel,SKY-00162,Vendor payment
+BT-001026,2026-10-31,FI01,-50.03,Bank service fee,FEE-2026-10-FI01,Account fees 2026-10
+BT-001027,2026-10-31,EE01,-59.72,Bank service fee,FEE-2026-10-EE01,Account fees 2026-10
+BT-000275,2026-11-01,FI01,75528.06,Myllymäki Keränen Ky,INV-FI01-00199,Customer payment
+BT-000255,2026-11-02,FI01,51070.94,Karhunen Riikonen As Oy,INV-FI01-00181,Customer payment
+BT-000258,2026-11-02,FI01,81274.16,Konttinen,INV-FI01-00184,Customer payment
+BT-000268,2026-11-02,EE01,35870.83,Kivi-Viks,INV-EE01-00030,Customer payment
+BT-000938,2026-11-02,FI01,-649.05,SkyRoute Travel,SKY-00165,Vendor payment
+BT-000270,2026-11-03,FI01,41485.84,Korhonen Haataja Osk,INV-FI01-00194,Customer payment
+BT-000274,2026-11-03,FI01,52319.12,Hyvärinen Nylund Oyj,INV-FI01-00198,Customer payment
+BT-000257,2026-11-04,FI01,55373.36,Järvinen,INV-FI01-00183,Customer payment
+BT-000918,2026-11-04,FI01,-1480.0,LedgerFlow,LFL-00011,Vendor payment
+BT-000924,2026-11-04,FI01,-570.73,SkyRoute Travel,SKY-00151,Vendor payment
+BT-000951,2026-11-04,EE01,-265.03,Baltic Trips,BTR-00058,Vendor payment
+BT-000962,2026-11-04,FI01,-180.69,Northstay Hotels,NHT-00094,Vendor payment
+BT-000272,2026-11-05,FI01,62966.03,Liimatainen Nyman Oy,INV-FI01-00196,Customer payment
+BT-000913,2026-11-05,FI01,-35896.58,Stratus GPU Cloud,STR-00011,Vendor payment
+BT-000927,2026-11-05,FI01,-724.02,SkyRoute Travel,SKY-00154,Vendor payment
+BT-000931,2026-11-05,FI01,-74.23,SkyRoute Travel,SKY-00158,Vendor payment
+BT-000936,2026-11-05,FI01,-312.48,SkyRoute Travel,SKY-00163,Vendor payment
+BT-000947,2026-11-05,FI01,-551.3,SkyRoute Travel,SKE-00092,Vendor payment
+BT-000263,2026-11-06,FI01,36085.08,Matikainen Virtanen As Oy,INV-FI01-00189,Customer payment
+BT-000273,2026-11-06,FI01,87100.0,Parkkinen,INV-FI01-00197,Customer payment
+BT-000911,2026-11-06,FI01,-149974.41,Nimbus Compute,NIM-00011,Vendor payment
+BT-000934,2026-11-06,FI01,-386.86,SkyRoute Travel,SKY-00161,Vendor payment
+BT-000953,2026-11-06,EE01,-324.41,Baltic Trips,BTR-00060,Vendor payment
+BT-000262,2026-11-07,FI01,40240.22,Turunen Heikkilä Oy,INV-FI01-00188,Customer payment
+BT-000264,2026-11-07,FI01,26238.64,Mikkola Oy,INV-FI01-00190,Customer payment
+BT-000265,2026-11-07,FI01,50775.98,Laine Virtanen As Oy,INV-FI01-00191,Customer payment
+BT-000912,2026-11-07,EE01,-21084.75,Nimbus Compute,NIE-00011,Vendor payment
+BT-000925,2026-11-07,FI01,-554.29,SkyRoute Travel,SKY-00152,Vendor payment
+BT-000940,2026-11-07,FI01,-647.24,SkyRoute Travel,SKY-00167,Vendor payment
+BT-000945,2026-11-07,FI01,-501.56,SkyRoute Travel,SKE-00090,Vendor payment
+BT-000259,2026-11-08,FI01,64857.6,Järvinen Nuutinen Oyj,INV-FI01-00185,Customer payment
+BT-000942,2026-11-08,FI01,-547.96,SkyRoute Travel,SKY-00169,Vendor payment
+BT-000964,2026-11-08,FI01,-12702.57,Ledgerwise Audit,AUD-00002,Vendor payment
+BT-000252,2026-11-09,FI01,78856.7,Alanen,INV-FI01-00179,Customer payment
+BT-000266,2026-11-09,EE01,51450.6,"Kiik, Juhanson and Madisson",INV-EE01-00029,Customer payment
+BT-000943,2026-11-09,FI01,-364.77,SkyRoute Travel,SKE-00088,Vendor payment
+BT-000958,2026-11-09,FI01,-459.67,Northstay Hotels,NHT-00090,Vendor payment
+BT-000253,2026-11-10,FI01,44954.97,Rautio Laakso Osk,INV-FI01-00180,Customer payment
+BT-000260,2026-11-10,FI01,36628.2,Kärkkäinen Haataja ry,INV-FI01-00186,Customer payment
+BT-000922,2026-11-10,FI01,-398.33,SkyRoute Travel,SKY-00149,Vendor payment
+BT-000929,2026-11-10,FI01,-50.0,SkyRoute Travel,SKY-00156,Vendor payment
+BT-000977,2026-11-11,FI01,-1443.75,Fika Supply,CAF-00011,Vendor payment
+BT-000042,2026-11-12,FI01,-310847.52,Finnish Tax Administration,TAX-2026-10-FI01,Withholding and social costs 2026-10
+BT-000044,2026-11-12,EE01,-60420.24,Estonian Tax and Customs Board,TAX-2026-10-EE01,Withholding and social costs 2026-10
+BT-000966,2026-11-12,FI01,-13320.51,Northlight Media,NLM-00010,Vendor payment
+BT-000978,2026-11-15,FI01,-28500.0,Kivikatu Properties,KIV-00012,Vendor payment
+BT-000979,2026-11-15,EE01,-6200.0,Harbourside Offices,THO-00012,Vendor payment
+BT-000987,2026-11-15,FI01,-823.07,SkyRoute Travel,SKY-00184,Vendor payment
+BT-000988,2026-11-15,FI01,-510.41,SkyRoute Travel,SKE-00095,Vendor payment
+BT-000992,2026-11-15,FI01,-240.1,SkyRoute Travel,SKE-00101,Vendor payment
+BT-001001,2026-11-15,FI01,-542.25,Northstay Hotels,NHT-00100,Vendor payment
+BT-000986,2026-11-16,FI01,-108.64,SkyRoute Travel,SKY-00182,Vendor payment
+BT-000995,2026-11-18,FI01,-894.96,SkyRoute Travel,SKE-00105,Vendor payment
+BT-000991,2026-11-19,FI01,-432.86,SkyRoute Travel,SKE-00098,Vendor payment
+BT-000998,2026-11-19,EE01,-595.47,Baltic Trips,BTR-00066,Vendor payment
+BT-000989,2026-11-20,FI01,-585.07,SkyRoute Travel,SKE-00096,Vendor payment
+BT-000984,2026-11-22,FI01,-285.35,SkyRoute Travel,SKY-00177,Vendor payment
+BT-000990,2026-11-22,FI01,-653.66,SkyRoute Travel,SKE-00097,Vendor payment
+BT-000985,2026-11-23,FI01,-839.64,SkyRoute Travel,SKY-00178,Vendor payment
+BT-001005,2026-11-23,FI01,-1205.92,Byteshop Hardware,ITH-00033,Vendor payment
+BT-000997,2026-11-24,EE01,-105.54,Baltic Trips,BTR-00065,Vendor payment
+BT-000996,2026-11-25,EE01,-564.78,Baltic Trips,BTR-00064,Vendor payment
+BT-000982,2026-11-26,FI01,-239.83,SkyRoute Travel,SKY-00172,Vendor payment
+BT-000993,2026-11-26,FI01,-679.85,SkyRoute Travel,SKE-00102,Vendor payment
+BT-000994,2026-11-26,FI01,-507.91,SkyRoute Travel,SKE-00103,Vendor payment
+BT-001000,2026-11-26,FI01,-250.81,Northstay Hotels,NHT-00099,Vendor payment
+BT-001003,2026-11-26,FI01,-50.0,Office Nord,OFN-00058,Vendor payment
+BT-000277,2026-11-27,FI01,38101.16,Turunen Heikkilä Oy,INV-FI01-00209,Customer payment
+BT-001004,2026-11-27,FI01,-670.84,Office Nord,OFN-00061,Vendor payment
+BT-000981,2026-11-28,FI01,-592.1,SkyRoute Travel,SKY-00171,Vendor payment
+BT-000983,2026-11-28,FI01,-248.57,SkyRoute Travel,SKY-00175,Vendor payment
+BT-000276,2026-11-29,FI01,45390.12,Koponen Lindberg Osk,INV-FI01-00208,Customer payment
+BT-000278,2026-11-29,FI01,53064.52,Laine Virtanen As Oy,INV-FI01-00212,Customer payment
+BT-000980,2026-11-29,FI01,-1088.32,SkyRoute Travel,SKY-00170,Vendor payment
+BT-001002,2026-11-29,FI01,-464.92,Northstay Hotels,NHT-00101,Vendor payment
+BT-000045,2026-11-30,FI01,-496926.42,Salaries FI01,PR-2026-11-FI01,Salary payments 2026-11
+BT-000046,2026-11-30,EE01,-84458.4,Salaries EE01,PR-2026-11-EE01,Salary payments 2026-11
+BT-000279,2026-11-30,FI01,60820.32,Taskinen,INV-FI01-00213,Customer payment
+BT-000999,2026-11-30,FI01,-251.17,Northstay Hotels,NHT-00096,Vendor payment
+BT-001028,2026-11-30,FI01,-72.21,Bank service fee,FEE-2026-11-FI01,Account fees 2026-11
+BT-001029,2026-11-30,EE01,-102.98,Bank service fee,FEE-2026-11-EE01,Account fees 2026-11

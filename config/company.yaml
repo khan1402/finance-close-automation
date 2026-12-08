@@ -1,0 +1,138 @@
+# Aurora Demo: fictional two-entity European AI software company.
+# All names and figures are synthetic. Edit this file to change the company.
+
+seed: 42
+
+period:
+  first_month: "2025-12"
+  last_month: "2026-11"      # the month being closed
+
+entities:
+  - {code: FI01, name: Aurora Demo Oy, country: FI, currency: EUR, locale: fi_FI}
+  - {code: EE01, name: Aurora Demo OÜ, country: EE, currency: EUR, locale: et_EE}
+
+cost_centers:
+  - {code: ENG, name: Engineering}
+  - {code: PRD, name: Product}
+  - {code: SAL, name: Sales and Marketing}
+  - {code: GA, name: General and Administration}
+  - {code: OPS, name: Operations}
+
+accounts:
+  - {account: "1700", name: Accounts receivable, type: asset}
+  - {account: "1910", name: Bank account, type: asset}
+  - {account: "2870", name: Accounts payable, type: liability}
+  - {account: "2930", name: Withholding tax payable, type: liability}
+  - {account: "2940", name: Employer social costs payable, type: liability}
+  - {account: "2960", name: Net salaries payable, type: liability}
+  - {account: "3000", name: Subscription revenue, type: revenue}
+  - {account: "3010", name: Usage revenue, type: revenue}
+  - {account: "4000", name: Cloud and GPU compute, type: expense}
+  - {account: "5000", name: Salaries, type: expense}
+  - {account: "5100", name: Employer social costs, type: expense}
+  - {account: "6000", name: Rent, type: expense}
+  - {account: "6100", name: Software subscriptions, type: expense}
+  - {account: "6200", name: Travel, type: expense}
+  - {account: "6300", name: Professional services, type: expense}
+  - {account: "6400", name: Marketing, type: expense}
+  - {account: "6500", name: Office and equipment, type: expense}
+  - {account: "6900", name: Bank fees, type: expense}
+
+payroll:
+  pay_day: last                  # salaries paid on the last day of the month
+  tax_payment_day: 12            # withholding and social costs paid on the 12th of next month
+  employer_social_rate: {FI01: 0.20, EE01: 0.338}
+  withholding_rate: {FI01: [0.20, 0.32], EE01: [0.22, 0.22]}   # min/max by salary level
+  monthly_salary:                # FI01 ranges; EE01 = 70 % of these
+    ENG: [5500, 8200]
+    PRD: [5000, 7600]
+    SAL: [4500, 7200]
+    GA: [4000, 6600]
+    OPS: [3800, 5600]
+  ee_salary_factor: 0.70
+  opening_headcount:
+    FI01: {ENG: 45, PRD: 12, SAL: 10, GA: 8, OPS: 6}
+    EE01: {ENG: 15, OPS: 4}
+  hires_plan:                    # planned hires (budget = actual unless a variance says otherwise)
+    - {entity: FI01, cost_center: ENG, month: "2026-02", count: 3}
+    - {entity: FI01, cost_center: SAL, month: "2026-03", count: 2}
+    - {entity: EE01, cost_center: ENG, month: "2026-03", count: 2}
+    - {entity: FI01, cost_center: ENG, month: "2026-05", count: 4}
+    - {entity: FI01, cost_center: PRD, month: "2026-06", count: 2}
+    - {entity: EE01, cost_center: ENG, month: "2026-06", count: 2}
+    - {entity: FI01, cost_center: ENG, month: "2026-08", count: 3}
+    - {entity: FI01, cost_center: GA, month: "2026-08", count: 1}
+    - {entity: FI01, cost_center: SAL, month: "2026-09", count: 2}
+    - {entity: EE01, cost_center: OPS, month: "2026-09", count: 1}
+    - {entity: FI01, cost_center: ENG, month: "2026-10", count: 3}
+    - {entity: FI01, cost_center: OPS, month: "2026-11", count: 1}
+
+revenue:
+  customers: 25
+  ee_customers: 3
+  subscription_fee: [15000, 50000]   # per month
+  unit_price: [0.80, 1.60]            # EUR per compute unit
+  base_units: [8000, 30000]           # compute units per month
+  monthly_usage_growth: 0.012
+  usage_noise: 0.06
+  payment_terms_days: 30
+  payment_delay_days: [-3, 12]        # customers pay around the due date
+  new_customers:                      # go-live month for customers signed during the year
+    C023: "2026-04"
+    C024: "2026-07"
+
+vendors:   # fictional names; frequency: monthly | poisson | probability
+  - {code: NIM, name: Nimbus Compute, entity: FI01, account: "4000", cost_center: ENG, frequency: monthly, mean: 105000, sd: 6000, terms: 30}
+  - {code: NIE, name: Nimbus Compute, entity: EE01, account: "4000", cost_center: ENG, frequency: monthly, mean: 21000, sd: 1500, terms: 30}
+  - {code: STR, name: Stratus GPU Cloud, entity: FI01, account: "4000", cost_center: ENG, frequency: monthly, mean: 36000, sd: 3000, terms: 30}
+  - {code: KIV, name: Kivikatu Properties, entity: FI01, account: "6000", cost_center: GA, frequency: monthly, mean: 28500, sd: 0, terms: 14}
+  - {code: THO, name: Harbourside Offices, entity: EE01, account: "6000", cost_center: GA, frequency: monthly, mean: 6200, sd: 0, terms: 14}
+  - {code: CVT, name: CodeVault, entity: FI01, account: "6100", cost_center: ENG, frequency: monthly, mean: 4200, sd: 0, terms: 30}
+  - {code: TDK, name: TeamDesk, entity: FI01, account: "6100", cost_center: GA, frequency: monthly, mean: 2150, sd: 0, terms: 30}
+  - {code: LFL, name: LedgerFlow, entity: FI01, account: "6100", cost_center: GA, frequency: monthly, mean: 1480, sd: 0, terms: 30}
+  - {code: DHB, name: DesignHub, entity: FI01, account: "6100", cost_center: PRD, frequency: monthly, mean: 960, sd: 0, terms: 30}
+  - {code: CRM, name: PipelineCRM, entity: FI01, account: "6100", cost_center: SAL, frequency: monthly, mean: 3250, sd: 0, terms: 30}
+  - {code: OBS, name: Observa Monitoring, entity: EE01, account: "6100", cost_center: ENG, frequency: monthly, mean: 1850, sd: 0, terms: 30}
+  - {code: SKY, name: SkyRoute Travel, entity: FI01, account: "6200", cost_center: SAL, frequency: poisson, count: 14, mean: 520, sd: 260, terms: 14}
+  - {code: SKE, name: SkyRoute Travel, entity: FI01, account: "6200", cost_center: ENG, frequency: poisson, count: 8, mean: 480, sd: 220, terms: 14}
+  - {code: BTR, name: Baltic Trips, entity: EE01, account: "6200", cost_center: ENG, frequency: poisson, count: 5, mean: 390, sd: 180, terms: 14}
+  - {code: NHT, name: Northstay Hotels, entity: FI01, account: "6200", cost_center: SAL, frequency: poisson, count: 9, mean: 310, sd: 120, terms: 14}
+  - {code: ALG, name: Arctic Legal, entity: FI01, account: "6300", cost_center: GA, frequency: probability, probability: 0.75, mean: 6400, sd: 1800, terms: 21}
+  - {code: AUD, name: Ledgerwise Audit, entity: FI01, account: "6300", cost_center: GA, frequency: probability, probability: 0.30, mean: 11500, sd: 2500, terms: 21}
+  - {code: TBR, name: TalentBridge Recruiting, entity: FI01, account: "6300", cost_center: GA, frequency: probability, probability: 0.55, mean: 8200, sd: 2600, terms: 21}
+  - {code: NLM, name: Northlight Media, entity: FI01, account: "6400", cost_center: SAL, frequency: probability, probability: 0.85, mean: 12500, sd: 3500, terms: 30}
+  - {code: EXN, name: Expo North Events, entity: FI01, account: "6400", cost_center: SAL, frequency: probability, probability: 0.25, mean: 19500, sd: 5000, terms: 30}
+  - {code: OFN, name: Office Nord, entity: FI01, account: "6500", cost_center: GA, frequency: poisson, count: 5, mean: 620, sd: 300, terms: 14}
+  - {code: ITH, name: Byteshop Hardware, entity: FI01, account: "6500", cost_center: OPS, frequency: poisson, count: 3, mean: 1550, sd: 700, terms: 14}
+  - {code: ITE, name: Byteshop Hardware, entity: EE01, account: "6500", cost_center: OPS, frequency: poisson, count: 2, mean: 1300, sd: 600, terms: 14}
+  - {code: CAF, name: Fika Supply, entity: FI01, account: "6500", cost_center: GA, frequency: monthly, mean: 1250, sd: 150, terms: 14}
+
+bank_fee: {mean: 65, sd: 15}          # one fee per entity per month
+
+# Real business stories the variance agent should explain (not errors).
+business_variances:
+  early_hires:          # 4 engineers planned for Jan 2027 actually started in Oct 2026
+    entity: FI01
+    cost_center: ENG
+    count: 4
+    planned_month: "2027-01"
+    actual_month: "2026-10"
+  gpu_spike:            # model-training run: FI01 cloud costs up 45 % from Sep
+    vendor: NIM
+    from_month: "2026-09"
+    factor: 1.45
+  usage_surge:          # one customer's usage doubles from Sep
+    customer: C007
+    from_month: "2026-09"
+    factor: 2.0
+  delayed_go_live:      # signed customer planned to go live in Sep, slipped to Jan 2027
+    customer: C025
+    planned_month: "2026-09"
+    actual_month: "2027-01"
+
+# Data errors the reconciliation engine must catch (answer key: errors_manifest.csv).
+planted_errors:
+  duplicate: 6          # vendor invoice posted twice in the GL
+  timing: 7             # bank booking date in the next month vs GL payment date
+  rounding: 5           # payroll employer social costs vs GL differ by 0.01–0.10
+  missing: 7            # 4 bank items with no GL entry, 3 GL payments with no bank item

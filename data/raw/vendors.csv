@@ -1,0 +1,25 @@
+vendor_code,name,entity,account,cost_center,payment_terms_days
+NIM,Nimbus Compute,FI01,4000,ENG,30
+NIE,Nimbus Compute,EE01,4000,ENG,30
+STR,Stratus GPU Cloud,FI01,4000,ENG,30
+KIV,Kivikatu Properties,FI01,6000,GA,14
+THO,Harbourside Offices,EE01,6000,GA,14
+CVT,CodeVault,FI01,6100,ENG,30
+TDK,TeamDesk,FI01,6100,GA,30
+LFL,LedgerFlow,FI01,6100,GA,30
+DHB,DesignHub,FI01,6100,PRD,30
+CRM,PipelineCRM,FI01,6100,SAL,30
+OBS,Observa Monitoring,EE01,6100,ENG,30
+SKY,SkyRoute Travel,FI01,6200,SAL,14
+SKE,SkyRoute Travel,FI01,6200,ENG,14
+BTR,Baltic Trips,EE01,6200,ENG,14
+NHT,Northstay Hotels,FI01,6200,SAL,14
+ALG,Arctic Legal,FI01,6300,GA,21
+AUD,Ledgerwise Audit,FI01,6300,GA,21
+TBR,TalentBridge Recruiting,FI01,6300,GA,21
+NLM,Northlight Media,FI01,6400,SAL,30
+EXN,Expo North Events,FI01,6400,SAL,30
+OFN,Office Nord,FI01,6500,GA,14
+ITH,Byteshop Hardware,FI01,6500,OPS,14
+ITE,Byteshop Hardware,EE01,6500,OPS,14
+CAF,Fika Supply,FI01,6500,GA,14
