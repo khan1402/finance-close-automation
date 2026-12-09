@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 
+import pandas as pd
 import streamlit as st
 
 from components.ui import eur, kpi, query, section, setup_page
@@ -45,16 +46,33 @@ if item:
 table = view[["event_time", "item_id", "action", "from_status", "to_status", "actor",
               "reason"]].copy()
 table["from_status"] = table.from_status.fillna("–")
-picked = st.dataframe(table, hide_index=True, width="stretch", height=320,
-                      on_select="rerun", selection_mode="single-row",
-                      column_config={"reason": st.column_config.TextColumn("Reason / note",
-                                                                           width="large")})
+# Stored in UTC (audit standard); shown in the close team's local time.
+table["event_time"] = (pd.to_datetime(table.event_time, utc=True)
+                       .dt.tz_convert("Europe/Helsinki").dt.strftime("%Y-%m-%d %H:%M:%S"))
+for col in ("from_status", "to_status"):
+    table[col] = table[col].str.replace("_", " ")
+picked = st.dataframe(
+    table, hide_index=True, width="stretch", height=320, on_select="rerun",
+    selection_mode="single-row",
+    column_config={
+        "event_time": st.column_config.TextColumn("Time (Helsinki)", width="medium"),
+        "item_id": st.column_config.TextColumn("Item", width="medium"),
+        "action": st.column_config.TextColumn("Action", width="small"),
+        "from_status": st.column_config.TextColumn("From", width="small"),
+        "to_status": st.column_config.TextColumn("To", width="small"),
+        "actor": st.column_config.TextColumn("Actor", width="small"),
+        "reason": st.column_config.TextColumn("Reason / note", width="large"),
+    })
+st.caption("Select a row to see the full reason and the evidence recorded with it.")
 st.download_button("Download event log (CSV)", log.to_csv(index=False), "audit_log.csv",
                    "text/csv")
 
 if picked.selection.rows:
     event = view.iloc[picked.selection.rows[0]]
     section(f"Event {event.event_id} details")
+    st.markdown(f"**{event.action.title()}** of `{event.item_id}` by **{event.actor}**")
+    if event.reason:
+        st.info(event.reason)
     st.json(json.loads(event.details_json), expanded=1)
 
 # ---------------------------------------------------------------- posted journals
