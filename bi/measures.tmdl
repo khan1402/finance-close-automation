@@ -1,0 +1,90 @@
+createOrReplace
+
+	ref table _Measures
+
+		measure 'Actual' = SUM ( fct_budget_vs_actual[actual] )
+			formatString: #,0
+
+		measure 'Budget' = SUM ( fct_budget_vs_actual[budget] )
+			formatString: #,0
+
+		measure 'Variance' = [Actual] - [Budget]
+			formatString: +#,0;-#,0;0
+
+		measure 'Variance %' = DIVIDE ( [Variance], ABS ( [Budget] ) )
+			formatString: 0.0%
+
+		measure 'Variance (fav +)' = SUMX ( VALUES ( dim_account[account_type] ), IF ( dim_account[account_type] = "revenue", [Variance], - [Variance] ) )
+			formatString: +#,0;-#,0;0
+
+		measure 'Variance colour' = IF ( [Variance (fav +)] >= 0, "#2E8B57", "#C0392B" )
+
+		measure 'Revenue' = CALCULATE ( [Actual], dim_account[pl_group] = "Revenue" )
+			formatString: #,0
+
+		measure 'Revenue budget' = CALCULATE ( [Budget], dim_account[pl_group] = "Revenue" )
+			formatString: #,0
+
+		measure 'Costs' = CALCULATE ( [Actual], dim_account[statement] = "PL", dim_account[account_type] = "expense" )
+			formatString: #,0
+
+		measure 'Costs budget' = CALCULATE ( [Budget], dim_account[statement] = "PL", dim_account[account_type] = "expense" )
+			formatString: #,0
+
+		measure 'Operating result' = [Revenue] - [Costs]
+			formatString: #,0
+
+		measure 'Operating result budget' = [Revenue budget] - [Costs budget]
+			formatString: #,0
+
+		measure 'Operating result variance' = [Operating result] - [Operating result budget]
+			formatString: +#,0;-#,0;0
+
+		measure 'Operating margin %' = DIVIDE ( [Operating result], [Revenue] )
+			formatString: 0.0%
+
+		measure 'Latest period' = MAX ( dim_date[period] )
+
+		measure 'Headcount' = VAR m = [Latest period] RETURN CALCULATE ( SUM ( fct_headcount[actual_headcount] ), dim_date[period] = m )
+			formatString: #,0
+
+		measure 'Planned headcount' = VAR m = [Latest period] RETURN CALCULATE ( SUM ( fct_headcount[planned_headcount] ), dim_date[period] = m )
+			formatString: #,0
+
+		measure 'Headcount vs plan' = [Headcount] - [Planned headcount]
+			formatString: +#,0;-#,0;0
+
+		measure 'Starters' = SUM ( fct_headcount[starters] )
+			formatString: #,0
+
+		measure 'Early starters' = SUM ( fct_headcount[early_starters] )
+			formatString: #,0
+
+		measure 'Personnel cost' = SUM ( fct_headcount[salary_cost] ) + SUM ( fct_headcount[employer_social_cost] )
+			formatString: #,0
+
+		measure 'Personnel cost budget' = SUM ( fct_headcount[budget_salary_cost] ) + SUM ( fct_headcount[budget_employer_social_cost] )
+			formatString: #,0
+
+		measure 'Personnel cost variance' = [Personnel cost] - [Personnel cost budget]
+			formatString: +#,0;-#,0;0
+
+		measure 'Cost per head (month)' = VAR m = [Latest period] RETURN DIVIDE ( CALCULATE ( [Personnel cost], dim_date[period] = m ), [Headcount] )
+			formatString: #,0
+
+		measure 'Bank match rate' = CALCULATE ( MAX ( close_recon_summary[match_rate] ), close_recon_summary[check_name] = "bank_vs_gl" )
+			formatString: 0.0%
+
+		measure 'Exceptions found' = COUNTROWS ( close_exceptions )
+			formatString: #,0
+
+		measure 'Open exceptions' = CALCULATE ( COUNTROWS ( close_exceptions ), close_exceptions[review_status] = "pending_review" )
+			formatString: #,0
+
+		measure 'Explanations approved' = CALCULATE ( COUNTROWS ( close_explanations ), close_explanations[review_status] = "approved" )
+			formatString: #,0
+
+		measure 'Journals posted' = DISTINCTCOUNT ( close_posted_journals[item_id] )
+			formatString: #,0
+
+		measure 'Posted journals balance' = IF ( ROUND ( SUM ( close_posted_journals[debit] ) - SUM ( close_posted_journals[credit] ), 2 ) = 0, "Yes", "No" )
