@@ -1,6 +1,7 @@
 """Run the whole month-end close with one command.
 
     ingest -> dbt build -> reconciliation -> variance agent -> review queue
+    -> Parquet export for Power BI
 
 The agent step uses cached explanations by default, so the close (and the
 public demo) runs without an API key. Use --live to call Claude for any
@@ -81,6 +82,11 @@ def run_close(live: bool = False, reset_reviews: bool = False, quiet: bool = Fal
 
         _step("Build the review queue")
         added = build_review_queue(con)
+
+    _step("Export reporting tables for Power BI")
+    from pipeline.export_parquet import export
+
+    export(quiet=True)
 
     print(f"Close complete in {time.perf_counter() - start:.1f}s: {len(exceptions)} exceptions, "
           f"{done} explanations ({missing} without cache), "

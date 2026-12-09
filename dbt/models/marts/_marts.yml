@@ -88,3 +88,15 @@ models:
               arguments:
                 to: ref('dim_customer')
                 field: customer_id
+
+  - name: fct_headcount
+    description: Monthly headcount and personnel cost, actual vs plan, by entity and cost center.
+    columns:
+      - name: actual_headcount
+        data_tests: [not_null]
+      - name: cost_center_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_cost_center')
+                field: cost_center_code

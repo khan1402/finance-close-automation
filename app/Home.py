@@ -2,10 +2,22 @@
 
 from __future__ import annotations
 
+import json
+
 import plotly.graph_objects as go
 import streamlit as st
 
-from components.ui import PERIOD, PERIOD_LABEL, eur, kpi, query, scalar, section, setup_page
+from components.ui import (
+    PERIOD,
+    PERIOD_LABEL,
+    ROOT,
+    eur,
+    kpi,
+    query,
+    scalar,
+    section,
+    setup_page,
+)
 
 setup_page(f"{PERIOD_LABEL} close", "Month-end close status for Aurora Demo Oy (FI) and "
            "Aurora Demo OÜ (EE). All amounts in EUR.")
@@ -64,11 +76,25 @@ with k4:
 
 # ---------------------------------------------------------------- checklist and P&L
 
+def _dbt_result() -> tuple[int, bool]:
+    """Number of dbt models and tests in the last build, and whether all passed."""
+    path = ROOT / "dbt" / "target" / "run_results.json"
+    try:
+        results = json.loads(path.read_text())["results"]
+    except (OSError, KeyError, ValueError):
+        return 0, False
+    return len(results), all(r["status"] in ("success", "pass") for r in results)
+
+
+dbt_nodes, dbt_ok = _dbt_result()
+
 left, right = st.columns([1, 1.35], gap="large")
 with left:
     section("Close checklist")
     steps = [
-        ("Data loaded and tested", "46 dbt models and data tests passed", True),
+        ("Data loaded and tested",
+         f"{dbt_nodes} dbt models and data tests passed" if dbt_ok
+         else "dbt build has not passed; run the close again", dbt_ok),
         ("Reconciliation run", f"{int(recon.exceptions.sum())} exceptions found across "
                                "bank, invoices and payroll", True),
         ("Variances explained", f"{validated} of {explained} explanations passed validation",

@@ -1,0 +1,69 @@
+{
+  "name": "Finance Close Automation",
+  "dataColors": ["#1F4E79", "#D4882B", "#2E8B57", "#C0392B", "#5B6472", "#7FA7CF", "#E3B77A", "#9AA5B4"],
+  "good": "#2E8B57",
+  "neutral": "#D4882B",
+  "bad": "#C0392B",
+  "maximum": "#1F4E79",
+  "center": "#E8F0F8",
+  "minimum": "#C0392B",
+  "foreground": "#1A2230",
+  "foregroundNeutralSecondary": "#5B6472",
+  "foregroundNeutralTertiary": "#9AA5B4",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F6F9",
+  "backgroundNeutral": "#EEF0F3",
+  "tableAccent": "#1F4E79",
+  "hyperlink": "#1F4E79",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1A2230"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1A2230"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#5B6472"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1A2230"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#EEF0F3"}}, "radius": 8}],
+        "dropShadow": [{"show": false}],
+        "title": [{"show": true, "fontColor": {"solid": {"color": "#1A2230"}},
+                   "fontSize": 11, "fontFamily": "Segoe UI Semibold"}],
+        "padding": [{"top": 12, "bottom": 12, "left": 14, "right": 14}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F4F6F9"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#F4F6F9"}}}]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{"color": {"solid": {"color": "#1A2230"}}, "fontSize": 24}],
+        "categoryLabels": [{"color": {"solid": {"color": "#5B6472"}}, "fontSize": 9}]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [{"gridHorizontal": true, "gridHorizontalColor": {"solid": {"color": "#EEF0F3"}},
+                  "gridVertical": false, "rowPadding": 4}],
+        "columnHeaders": [{"fontColor": {"solid": {"color": "#5B6472"}},
+                           "backColor": {"solid": {"color": "#F4F6F9"}}, "fontFamily": "Segoe UI Semibold"}]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [{"fontColor": {"solid": {"color": "#5B6472"}},
+                           "backColor": {"solid": {"color": "#F4F6F9"}}, "fontFamily": "Segoe UI Semibold"}],
+        "rowHeaders": [{"fontColor": {"solid": {"color": "#1A2230"}}}],
+        "grid": [{"gridHorizontalColor": {"solid": {"color": "#EEF0F3"}}, "rowPadding": 4}]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{"fontColor": {"solid": {"color": "#5B6472"}}, "fontFamily": "Segoe UI Semibold"}]
+      }
+    }
+  }
+}
