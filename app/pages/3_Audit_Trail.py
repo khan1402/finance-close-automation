@@ -58,7 +58,7 @@ picked = st.dataframe(
         "event_time": st.column_config.TextColumn("Time (Helsinki)", width="medium"),
         "item_id": st.column_config.TextColumn("Item", width="medium"),
         "action": st.column_config.TextColumn("Action", width="small"),
-        "from_status": st.column_config.TextColumn("From", width="small"),
+        "from_status": st.column_config.TextColumn("From", width="medium"),
         "to_status": st.column_config.TextColumn("To", width="small"),
         "actor": st.column_config.TextColumn("Actor", width="small"),
         "reason": st.column_config.TextColumn("Reason / note", width="large"),
@@ -86,7 +86,18 @@ else:
                 "cost_center_code", "debit", "credit", "description", "approved_by",
                 "posted_by"]],
         hide_index=True, width="stretch",
-        column_config={"debit": st.column_config.NumberColumn(format="%,.2f"),
-                       "credit": st.column_config.NumberColumn(format="%,.2f")})
+        column_config={
+            "item_id": st.column_config.TextColumn("Item"),
+            "line_no": st.column_config.NumberColumn("Line", width="small"),
+            "posting_date": st.column_config.TextColumn("Posting date"),
+            "entity_code": st.column_config.TextColumn("Entity", width="small"),
+            "account_code": st.column_config.TextColumn("Account", width="small"),
+            "cost_center_code": st.column_config.TextColumn("Cost center", width="small"),
+            "debit": st.column_config.NumberColumn("Debit", format="%,.2f"),
+            "credit": st.column_config.NumberColumn("Credit", format="%,.2f"),
+            "description": st.column_config.TextColumn("Description", width="large"),
+            "approved_by": st.column_config.TextColumn("Approved by"),
+            "posted_by": st.column_config.TextColumn("Posted by"),
+        })
     st.download_button("Download posted journals (CSV)", posted.to_csv(index=False),
                        "posted_journals.csv", "text/csv")
