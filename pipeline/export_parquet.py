@@ -1,8 +1,10 @@
 """Export the reporting tables to Parquet for Power BI.
 
-Power BI reads these files (Get data > Parquet) instead of connecting to DuckDB,
-so the report needs no database driver. Each file is one table of the star
-schema or one control table from the close run.
+Power BI reads these files instead of connecting to DuckDB, so the report needs
+no database driver. Each Parquet file is one table of the star schema or one
+control table from the close run. The same tables are also written as sheets of
+one Excel workbook (finance_close.xlsx), so Power BI can load all of them in one
+step: Get data > Excel workbook > tick every sheet > Load.
 
 Run after the close:  python -m pipeline.export_parquet
 """
@@ -12,8 +14,11 @@ from __future__ import annotations
 import argparse
 
 import duckdb
+import pandas as pd
 
 from pipeline.paths import EXPORT_DIR, WAREHOUSE
+
+WORKBOOK = EXPORT_DIR / "finance_close.xlsx"
 
 # Power BI table name -> SQL. Dimensions first, then facts, then close controls.
 EXPORTS: dict[str, str] = {
@@ -58,19 +63,35 @@ def export(con: duckdb.DuckDBPyConnection | None = None, quiet: bool = False) ->
     if own:
         con = duckdb.connect(str(WAREHOUSE), read_only=True)
     counts: dict[str, int] = {}
+    sheets: dict[str, pd.DataFrame] = {}
     try:
         for name, sql in EXPORTS.items():
             path = EXPORT_DIR / f"{name}.parquet"
             con.execute(f"COPY ({sql}) TO '{path.as_posix()}' (FORMAT parquet)").fetchall()
-            counts[name] = con.execute(f"SELECT count(*) FROM ({sql})").fetchone()[0]
+            df = con.execute(sql).df()
+            counts[name] = len(df)
+            sheets[name] = df
             if not quiet:
                 print(f"  {name:<26} {counts[name]:>6,} rows")
     finally:
         if own:
             con.close()
+    _write_workbook(sheets)
     if not quiet:
-        print(f"Exported {len(counts)} tables to {EXPORT_DIR}")
+        print(f"Exported {len(counts)} tables to {EXPORT_DIR} (Parquet + {WORKBOOK.name})")
     return counts
+
+
+def _write_workbook(sheets: dict[str, pd.DataFrame]) -> None:
+    """One sheet per table. Decimals become floats so Excel stores them as numbers."""
+    with pd.ExcelWriter(WORKBOOK, engine="openpyxl") as writer:
+        for name, df in sheets.items():
+            df = df.copy()
+            for col in df.columns:
+                if df[col].dtype == object and df[col].map(type).astype(str).str.contains(
+                        "Decimal").any():
+                    df[col] = df[col].astype(float)
+            df.to_excel(writer, sheet_name=name, index=False)
 
 
 if __name__ == "__main__":

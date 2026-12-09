@@ -3,9 +3,10 @@
 from __future__ import annotations
 
 import duckdb
+import pandas as pd
 
 from controls.approval import build_review_queue
-from pipeline.export_parquet import EXPORTS, export
+from pipeline.export_parquet import EXPORTS, WORKBOOK, export
 from pipeline.paths import EXPORT_DIR
 from pipeline.run_close import run_agent
 from recon.exceptions import run_reconciliation, write_results
@@ -32,4 +33,7 @@ def test_export_writes_every_table_with_matching_totals(warehouse):
     assert variance == expected
     assert counts["close_exceptions"] == 25
     assert counts["close_explanations"] == 5
+    sheets = pd.read_excel(WORKBOOK, sheet_name=None)
+    assert set(sheets) == set(EXPORTS)
+    assert round(sheets["fct_budget_vs_actual"].variance.sum(), 2) == float(expected)
     cur.close()

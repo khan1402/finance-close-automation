@@ -10,3 +10,4 @@ anthropic>=0.40
 streamlit>=1.38
 plotly>=5.22
 python-dotenv>=1.0
+openpyxl>=3.1
