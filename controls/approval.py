@@ -142,7 +142,11 @@ def build_review_queue(con: duckdb.DuckDBPyConnection) -> dict[str, int]:
                     [o.output_id, "variance_explanation", o.variance_id, o.period, o.entity_code,
                      title, o.summary, float(o.variance), "Publish explanation in close pack",
                      False, status, "agent", now])
+        note = ("AI explanation drafted; every source ID and figure validated"
+                if status == "pending_review"
+                else "AI explanation failed validation, so it is blocked from approval")
         log_event(con, o.output_id, "variance_explanation", "create", None, status, "agent",
+                  note,
                   details={"variance_id": o.variance_id, "model": o.model,
                            "prompt_version": o.prompt_version,
                            "sources": json.loads(o.drivers_json)})
@@ -164,6 +168,7 @@ def build_review_queue(con: duckdb.DuckDBPyConnection) -> dict[str, int]:
             con.execute("INSERT INTO controls.journal_proposals VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
                         [item_id, n, *line])
         log_event(con, item_id, "exception", "create", None, "pending_review", "recon-engine",
+                  f"{e['detail'].rstrip('.')}. Proposed: {action}",
                   details={"exception_id": e["exception_id"], "record_id": e["record_id"],
                            "proposed_action": action, "journal_lines": len(lines)})
         added["exception"] += 1
@@ -209,6 +214,7 @@ def act(con: duckdb.DuckDBPyConnection, item_id: str, action: str, actor: str,
         raise ApprovalError(f"{item_id} has no journal to post")
 
     now = datetime.now(UTC).isoformat(timespec="seconds")
+    reason = reason.strip()
     details: dict = {}
     if action == "edit":
         details = {"old_summary": item["summary"], "new_summary": new_summary}
@@ -219,15 +225,28 @@ def act(con: duckdb.DuckDBPyConnection, item_id: str, action: str, actor: str,
                     "decided_at = ?, decision_reason = ? WHERE item_id = ?",
                     [new_status, actor, now, reason, item_id])
     elif action == "post":
-        details = {"lines": _post(con, item_id, item, actor, now)}
+        details = _post(con, item_id, item, actor, now)
         con.execute("UPDATE controls.review_items SET status = ? WHERE item_id = ?",
                     [new_status, item_id])
+
+    # Every event carries a readable reason. Rejections need the reviewer's own words;
+    # for the other actions the reviewer's note is kept if given, otherwise a factual default.
+    if not reason:
+        if action == "approve":
+            reason = ("Approved as proposed" if item["item_type"] == "exception"
+                      else "Explanation approved for the close pack")
+        elif action == "edit":
+            reason = "Wording changed by reviewer; original AI text kept in event details"
+        elif action == "post":
+            reason = (f"Journal posted on {details['posting_date']}: {details['lines']} lines, "
+                      f"debits = credits = {details['total']:,.2f} EUR")
 
     log_event(con, item_id, item["item_type"], action, status, new_status, actor, reason, details)
     return new_status
 
 
-def _post(con: duckdb.DuckDBPyConnection, item_id: str, item: dict, actor: str, now: str) -> int:
+def _post(con: duckdb.DuckDBPyConnection, item_id: str, item: dict, actor: str,
+          now: str) -> dict:
     lines = con.execute("SELECT * FROM controls.journal_proposals WHERE item_id = ? "
                         "ORDER BY line_no", [item_id]).df()
     if round(lines.debit.sum() - lines.credit.sum(), 2) != 0:
@@ -241,7 +260,8 @@ def _post(con: duckdb.DuckDBPyConnection, item_id: str, item: dict, actor: str, 
                     [item_id, line.line_no, posting_date, line.entity_code, line.account_code,
                      line.cost_center_code, line.debit, line.credit, line.reference,
                      line.description, actor, now, item["decided_by"]])
-    return len(lines)
+    return {"lines": len(lines), "posting_date": posting_date,
+            "total": round(float(lines.debit.sum()), 2)}
 
 
 def queue(con: duckdb.DuckDBPyConnection, status: str | None = None) -> pd.DataFrame:

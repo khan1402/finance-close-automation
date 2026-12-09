@@ -136,6 +136,20 @@ def test_every_action_is_in_the_audit_trail(con):
     assert "old_summary" in trail.iloc[1].details_json
 
 
+def test_every_audit_event_has_a_reason(con):
+    act(con, "FIX|EXC-0001", "approve", REVIEWER)
+    act(con, "FIX|EXC-0001", "post", REVIEWER)
+    act(con, "FIX|EXC-0002", "reject", REVIEWER, reason="Payment belongs to another entity")
+    act(con, "AGT|OK", "edit", REVIEWER, new_summary="Cloud up 45 % from the GPU training run.",
+        reason="Added the size of the increase")
+    trail = audit_trail(con)
+    assert (trail.reason.str.strip() != "").all()
+    by_action = dict(zip(trail.item_id + "/" + trail.action, trail.reason, strict=False))
+    assert by_action["FIX|EXC-0002/reject"] == "Payment belongs to another entity"
+    assert by_action["AGT|OK/edit"] == "Added the size of the increase"
+    assert "debits = credits = 500.00" in by_action["FIX|EXC-0001/post"]
+
+
 def test_queue_rebuild_keeps_decisions(con):
     act(con, "FIX|EXC-0003", "approve", REVIEWER)
     build_review_queue(con)  # running the close again must not reset approvals

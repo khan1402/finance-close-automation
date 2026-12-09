@@ -46,7 +46,9 @@ table = view[["event_time", "item_id", "action", "from_status", "to_status", "ac
               "reason"]].copy()
 table["from_status"] = table.from_status.fillna("–")
 picked = st.dataframe(table, hide_index=True, width="stretch", height=320,
-                      on_select="rerun", selection_mode="single-row")
+                      on_select="rerun", selection_mode="single-row",
+                      column_config={"reason": st.column_config.TextColumn("Reason / note",
+                                                                           width="large")})
 st.download_button("Download event log (CSV)", log.to_csv(index=False), "audit_log.csv",
                    "text/csv")
 

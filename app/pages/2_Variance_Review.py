@@ -175,10 +175,11 @@ with detail:
             run_action(row.item_id, "approve")
         with a2.popover("Edit wording", width="stretch"):
             text = st.text_area("Explanation text", value=row.reviewed_summary, height=160)
+            why = st.text_input("Why are you changing it? (optional)")
             st.caption("Change the words above, then save. The original AI text stays in "
                        "the audit trail.")
             if st.button("Save edit", width="stretch"):
-                run_action(row.item_id, "edit", new_summary=text)
+                run_action(row.item_id, "edit", reason=why, new_summary=text)
         with a3.popover("Reject", width="stretch"):
             reason = st.text_input("Reason (required)")
             if st.button("Confirm rejection", width="stretch"):
