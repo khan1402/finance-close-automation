@@ -6,7 +6,8 @@ Flow for one variance line:
   2. Claude investigates with the four read-only tools.
   3. Claude submits a structured explanation (summary, drivers, source IDs).
   4. The validator checks every ID and amount against what the tools returned.
-     Anything unverifiable is rejected before a human sees it.
+     If it finds problems, Claude gets them back once to correct the answer;
+     anything still unverifiable is blocked before a human sees it.
   5. The result is cached as JSON (for the free demo) and stored in the
      warehouse with status pending_review for the approval gate.
 
@@ -34,9 +35,10 @@ load_dotenv(ROOT / ".env")
 
 PROMPT_PATH = Path(__file__).parent / "prompts" / "variance.md"
 CACHE_DIR = Path(__file__).parent / "cache"
-PROMPT_VERSION = "variance-v1"
+PROMPT_VERSION = "variance-v2"
 DEFAULT_MODEL = "claude-sonnet-5-5"
 MAX_TURNS = 8
+MAX_REPAIRS = 1  # one chance to fix what the validator found
 MIN_ABS_VARIANCE = 5000.0
 MIN_PCT_VARIANCE = 0.025
 
@@ -122,7 +124,16 @@ def explain_variance(con: duckdb.DuckDBPyConnection, line: dict, client: Any = N
     system = PROMPT_PATH.read_text(encoding="utf-8")
     messages: list[dict] = [{"role": "user", "content": _user_message(line)}]
     submitted: dict | None = None
+    issues: list[str] = []
+    repairs: list[list[str]] = []  # validator findings that Claude was asked to fix
     tokens = {"input": 0, "output": 0}
+
+    # The variance line itself is a legitimate source: its ID and numbers came from code.
+    def check(explanation: dict) -> list[str]:
+        ids = runner.seen_ids | {line["variance_id"]}
+        numbers = runner.seen_numbers | {round(float(line[k]), 2)
+                                         for k in ("actual", "budget", "variance")}
+        return validate(explanation, ids, numbers)
 
     for _ in range(MAX_TURNS):
         response = client.messages.create(
@@ -134,28 +145,32 @@ def explain_variance(con: duckdb.DuckDBPyConnection, line: dict, client: Any = N
         messages.append({"role": "assistant", "content": response.content})
 
         results = []
+        done = False
         for block in response.content:
             if block.type != "tool_use":
                 continue
             if block.name == "submit_explanation":
                 submitted = dict(block.input)
-                content = "Explanation received."
+                issues = check(submitted)
+                if issues and len(repairs) < MAX_REPAIRS:
+                    repairs.append(issues)
+                    content = ("The validator rejected this explanation:\n- "
+                               + "\n- ".join(issues)
+                               + "\nFix only these problems, using figures exactly as the "
+                                 "tools returned them, and call submit_explanation again.")
+                else:
+                    content = "Explanation received."
+                    done = True
             else:
                 content = runner.run(block.name, dict(block.input))
             results.append({"type": "tool_result", "tool_use_id": block.id, "content": content})
-        if submitted is not None or not results:
+        if done or not results:
             break
         messages.append({"role": "user", "content": results})
 
-    # The variance line itself is a legitimate source: its ID and numbers came from code.
-    seen_ids = runner.seen_ids | {line["variance_id"]}
-    seen_numbers = runner.seen_numbers | {round(float(line[k]), 2)
-                                          for k in ("actual", "budget", "variance")}
     if submitted is None:
         issues = ["Agent stopped without submitting an explanation"]
         submitted = {"summary": "", "drivers": [], "nature": "unclear", "confidence": "low"}
-    else:
-        issues = validate(submitted, seen_ids, seen_numbers)
 
     return {
         "output_id": f"AGT|{line['variance_id']}",
@@ -169,6 +184,7 @@ def explain_variance(con: duckdb.DuckDBPyConnection, line: dict, client: Any = N
         "suggested_action": submitted.get("suggested_action", ""),
         "validation_status": "validated" if not issues else "rejected",
         "validation_issues": issues,
+        "repair_attempts": repairs,
         "tool_calls": runner.calls,
         "model": model,
         "prompt_version": PROMPT_VERSION,
@@ -207,17 +223,24 @@ def store_outputs(con: duckdb.DuckDBPyConnection, results: list[dict]) -> None:
             tool_calls_json VARCHAR, model VARCHAR, prompt_version VARCHAR,
             generated_at VARCHAR, review_status VARCHAR
         )""")
+    con.execute("ALTER TABLE agent.outputs ADD COLUMN IF NOT EXISTS suggested_action VARCHAR")
+    con.execute("ALTER TABLE agent.outputs ADD COLUMN IF NOT EXISTS repair_attempts_json VARCHAR")
     for r in results:
         review = "pending_review" if r["validation_status"] == "validated" else "blocked"
         con.execute("DELETE FROM agent.outputs WHERE output_id = ?", [r["output_id"]])
         con.execute(
-            "INSERT INTO agent.outputs VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, "
-            "?, ?, ?, ?)",
+            "INSERT INTO agent.outputs (output_id, variance_id, period, entity_code, "
+            "account_code, cost_center_code, actual, budget, variance, summary, drivers_json, "
+            "nature, confidence, validation_status, validation_issues_json, tool_calls_json, "
+            "model, prompt_version, generated_at, review_status, suggested_action, "
+            "repair_attempts_json) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             [r["output_id"], r["variance_id"], r["period"], r["entity_code"], r["account_code"],
              r["cost_center_code"], r["actual"], r["budget"], r["variance"], r["summary"],
              json.dumps(r["drivers"]), r["nature"], r["confidence"], r["validation_status"],
              json.dumps(r["validation_issues"]), json.dumps(r["tool_calls"]), r["model"],
-             r["prompt_version"], r["generated_at"], review],
+             r["prompt_version"], r["generated_at"], review, r.get("suggested_action", ""),
+             json.dumps(r.get("repair_attempts", []))],
         )
 
 
@@ -245,8 +268,9 @@ def main() -> None:
                 result, source = explain_variance(con, line), "claude"
                 save_cache(result)
             results.append(result)
+            fixed = " after 1 repair" if result.get("repair_attempts") else ""
             print(f"  {line['variance_id']:<30} {line['variance']:>12,.2f}  "
-                  f"{result['validation_status']:<9} ({source})")
+                  f"{result['validation_status']}{fixed} ({source})")
             for issue in result["validation_issues"]:
                 print(f"      ! {issue}")
 

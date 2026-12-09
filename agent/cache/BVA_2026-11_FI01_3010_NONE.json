@@ -11,17 +11,17 @@
   "variance": -16636.4,
   "variance_pct": -0.0296,
   "is_favourable": false,
-  "summary": "Usage revenue is 16.6k under budget because customer C025 (Keskinen Tmi) has not gone live. Its 27.9k of planned usage is missing. Higher usage at Konttinen (+18.7k) offsets part of the gap, and the other customers are small net negatives.",
+  "summary": "Usage revenue is 16.6k under budget. The main cause is that new customer Keskinen Tmi (C025) has not gone live. It was planned for September 2026 and is now expected in January 2027. This cost 27.9k of planned usage. Konttinen's higher usage offsets part of it.",
   "drivers": [
     {
-      "description": "Keskinen Tmi (C025) was planned to go live in 2026-09 but now goes live in 2027-01. It has zero usage against a plan of 27,932.57.",
+      "description": "Keskinen Tmi (C025) has not gone live. Go-live was planned for 2026-09 and is now 2027-01, so there is no usage revenue against 27,932.57 planned. This is a timing effect.",
       "amount": -27932.57,
       "source_ids": [
         "C025"
       ]
     },
     {
-      "description": "Konttinen (C007) usage stepped up from about 17k a month to about 36k from 2026-09 and has stayed there for three months. Plan was 17,792.23 against actual 36,482.00. This looks like a lasting level shift, so the budget is probably too low for this customer.",
+      "description": "Konttinen (C007) usage stepped up from about 17k a month (June to August) to about 36k from September and has stayed there (36,482.00 in November against a plan of 17,792.23). The level has held for three months, so it looks like a lasting change. It is not in the plan.",
       "amount": 18689.77,
       "source_ids": [
         "C007",
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "description": "Liimatainen Nyman Oy (C021) usage is below plan and has been falling for 3 months, from 49,975.59 in August to 40,192.74 in November.",
+      "description": "Liimatainen Nyman Oy (C021) usage is below plan and has trended down since August (49,975.59 to 40,192.74).",
       "amount": -6500.38,
       "source_ids": [
         "C021",
@@ -37,29 +37,34 @@
       ]
     },
     {
-      "description": "Other customers net out small: J\u00e4rvinen +4,151.18, Koponen Lindberg +1,854.31, Laine Virtanen +1,578.14, Karhunen Riikonen -2,344.84, Parkkinen -2,266.64, Korhonen Haataja -1,924.20, Alanen -1,424.06. Customers explain -16,657.09 of the variance. The 20.69 remainder is budget rounding.",
-      "amount": -16657.09,
+      "description": "J\u00e4rvinen (C006) usage jumped in November to 33,192.24 from 26,123.10 in October, above plan.",
+      "amount": 4151.18,
       "source_ids": [
         "C006",
-        "C010",
-        "C014",
+        "INV-FI01-00225"
+      ]
+    },
+    {
+      "description": "Smaller shortfalls at Karhunen Riikonen (C004), Parkkinen (C022), Korhonen Haataja (C019) and Alanen (C001) are partly offset by gains at Koponen Lindberg (C010) and Laine Virtanen (C014). Customers explain -16,657.09 of the -16,636.40 variance. The remaining 20.69 is budget rounding.",
+      "source_ids": [
         "C004",
         "C022",
         "C019",
         "C001",
-        "INV-FI01-00225",
-        "INV-FI01-00229",
-        "INV-FI01-00233",
+        "C010",
+        "C014",
         "INV-FI01-00223",
         "INV-FI01-00239",
         "INV-FI01-00236",
-        "INV-FI01-00221"
+        "INV-FI01-00221",
+        "INV-FI01-00229",
+        "INV-FI01-00233"
       ]
     }
   ],
   "nature": "timing",
   "confidence": "high",
-  "suggested_action": "Reforecast usage revenue with C025 going live in 2027-01 (it is 4 months late). Raise the Konttinen baseline to the new level of about 36k a month. Ask the account team why Liimatainen Nyman's usage keeps falling.",
+  "suggested_action": "Confirm the January 2027 go-live date for Keskinen Tmi and move the planned usage and subscription revenue to match. Check with Konttinen whether the higher usage will continue, and if so raise the forecast. Keep an eye on the decline at Liimatainen Nyman.",
   "validation_status": "validated",
   "validation_issues": [],
   "tool_calls": [
@@ -72,10 +77,10 @@
     }
   ],
   "model": "claude-sonnet-5-5",
-  "prompt_version": "variance-v1",
+  "prompt_version": "variance-v2",
   "tokens": {
-    "input": 6930,
-    "output": 958
+    "input": 7076,
+    "output": 1014
   },
-  "generated_at": "2026-12-09T10:00:25+00:00"
+  "generated_at": "2026-12-09T10:19:46+00:00"
 }

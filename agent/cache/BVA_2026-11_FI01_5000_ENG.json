@@ -11,10 +11,10 @@
   "variance": 25590.0,
   "variance_pct": 0.0644,
   "is_favourable": false,
-  "summary": "Engineering salaries are 25,590 EUR over budget. Four engineers started in October 2026, but the plan had them starting in January 2027. Their monthly salaries total 25,570 EUR, which accounts for almost all of the overrun.",
+  "summary": "Engineering salaries are 25,590 EUR over budget. Four engineers started in October 2026, but the budget had them starting in January 2027. Their salaries total 25,570 EUR a month.",
   "drivers": [
     {
-      "description": "Four engineers started in October 2026, three months before the planned January 2027 start. Their combined monthly salary is 25,570 EUR, which is almost the whole variance. About 20 EUR stays unexplained.",
+      "description": "Four engineers (E0127, E0128, E0129, E0130) started in 2026-10. The plan had them starting in 2027-01. Their combined monthly salary is 25,570 EUR (5,570 + 7,000 + 7,210 + 5,790). This explains almost all of the variance. Headcount is 62 in both October and November, and the November payroll run is 422,990 EUR.",
       "amount": 25570,
       "source_ids": [
         "E0127",
@@ -27,20 +27,17 @@
       ]
     },
     {
-      "description": "The other three October starters (E0123, E0124, E0125) joined as planned, with monthly salaries totalling 21,640 EUR. They do not add to the variance. Headcount is flat at 62 between the October and November payroll runs, so the overrun was already in place in October and is not growing.",
-      "amount": 21640,
+      "description": "Three other starters (E0123, E0124, E0125) began in 2026-10 as planned, with monthly salaries totalling 21,640 EUR. They add nothing to the variance.",
       "source_ids": [
         "E0123",
         "E0124",
-        "E0125",
-        "PR-2026-10-FI01",
-        "PR-2026-11-FI01"
+        "E0125"
       ]
     }
   ],
   "nature": "timing",
   "confidence": "high",
-  "suggested_action": "Treat this as a hiring-timing difference. The overrun should fall away once the budget for these four roles starts in January 2027, but the full-year cost will be higher because they started early. Confirm with Engineering that the early starts were approved, and consider whether the forecast should be updated. Employer social costs on these salaries (account 5100) are probably over budget for the same reason.",
+  "suggested_action": "Confirm that the four hires were brought forward on purpose. Expect the overspend to continue each month until January 2027, when the budget includes them. Their salaries are a permanent cost, so the full-year budget will be exceeded by the months of early start unless it is reforecast. About 20 EUR of the variance is not explained by the early starters.",
   "validation_status": "validated",
   "validation_issues": [],
   "tool_calls": [
@@ -63,10 +60,10 @@
     }
   ],
   "model": "claude-sonnet-5-5",
-  "prompt_version": "variance-v1",
+  "prompt_version": "variance-v2",
   "tokens": {
-    "input": 5592,
-    "output": 985
+    "input": 6060,
+    "output": 944
   },
-  "generated_at": "2026-12-09T09:50:38+00:00"
+  "generated_at": "2026-12-09T10:19:36+00:00"
 }

@@ -32,10 +32,16 @@ def _response(*blocks):
 
 
 class FakeClaude:
-    """Calls get_gl_detail, then submits an explanation built from its result."""
+    """Calls get_gl_detail, then submits an explanation built from its result.
 
-    def __init__(self, honest: bool = True):
+    honest=True: grounded answer. honest=False: invented source and amount.
+    fix_on_retry=True: invented first, then grounded once the validator objects.
+    """
+
+    def __init__(self, honest: bool = True, fix_on_retry: bool = False):
         self.honest = honest
+        self.fix_on_retry = fix_on_retry
+        self.gl_result: dict | None = None
         self.messages = self
 
     def create(self, *, messages, **_):
@@ -46,9 +52,12 @@ class FakeClaude:
             return _response(_block(type="tool_use", id="t1", name="get_gl_detail", input={
                 "account_code": account, "period": PERIOD, "entity_code": "FI01",
                 "cost_center_code": cost_center}))
-        result = json.loads(messages[-1]["content"][0]["content"])
-        top = result["rows"][0]
-        if self.honest:
+        last = messages[-1]["content"][0]["content"]
+        retry = last.startswith("The validator rejected")
+        if not retry:
+            self.gl_result = json.loads(last)
+        top = self.gl_result["rows"][0]
+        if self.honest or (retry and self.fix_on_retry):
             driver = {"description": f"{top['counterparty']} costs rose to "
                                      f"{top['amount']:,.2f} EUR.",
                       "amount": top["amount"], "source_ids": top["entry_ids"]}
@@ -87,6 +96,21 @@ def test_invented_sources_and_amounts_are_rejected(warehouse, cloud_line):
     issues = " ".join(result["validation_issues"])
     assert "JE-999999" in issues
     assert "12345" in issues.replace(",", "")
+
+
+def test_rejected_answer_gets_one_repair_attempt(warehouse, cloud_line):
+    result = explain_variance(warehouse, cloud_line,
+                              client=FakeClaude(honest=False, fix_on_retry=True), model="fake")
+    assert result["validation_status"] == "validated"
+    assert len(result["repair_attempts"]) == 1
+    assert any("JE-999999" in i for i in result["repair_attempts"][0])
+
+
+def test_repair_is_limited_to_one_attempt(warehouse, cloud_line):
+    result = explain_variance(warehouse, cloud_line, client=FakeClaude(honest=False),
+                              model="fake")
+    assert result["validation_status"] == "rejected"
+    assert len(result["repair_attempts"]) == 1
 
 
 # ---------------------------------------------------------------- validator

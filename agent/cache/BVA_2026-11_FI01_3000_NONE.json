@@ -11,10 +11,10 @@
   "variance": -31200.0,
   "variance_pct": -0.0464,
   "is_favourable": false,
-  "summary": "Subscription revenue is 31,200 EUR under budget because customer Keskinen Tmi (C025) has not gone live. It was planned for September 2026 and is now expected in January 2027.",
+  "summary": "Subscription revenue is 31,200 EUR under budget because customer Keskinen Tmi (C025) has not gone live. It was planned for September 2026 and is now expected in January 2027. Customers explain the whole variance.",
   "drivers": [
     {
-      "description": "Keskinen Tmi (C025) was planned to go live in 2026-09 with a monthly subscription fee of 31,200. It is not live, so there is no subscription revenue. Its go-live is now expected in 2027-01. This explains the whole account variance. All other customers are on plan for subscription.",
+      "description": "Keskinen Tmi (C025) was planned to go live in 2026-09 and has not. Its monthly subscription fee of 31,200 EUR is in the budget but nothing has been billed. The new go-live month is 2027-01. All other customers match plan on subscription. The same delay also removes 27,932.57 EUR of planned usage revenue in account 3010.",
       "amount": -31200.0,
       "source_ids": [
         "C025",
@@ -24,7 +24,7 @@
   ],
   "nature": "timing",
   "confidence": "high",
-  "suggested_action": "Confirm the January 2027 go-live date with Keskinen Tmi (C025). Update the forecast for the shortfall of 31,200 per month until then. The same customer also explains 27,932.57 of planned usage revenue (account 3010) that has not come in.",
+  "suggested_action": "Update the forecast so the 31,200 EUR monthly subscription for C025 starts in 2027-01. Expect the same shortfall in December. Confirm the January go-live date with Sales.",
   "validation_status": "validated",
   "validation_issues": [],
   "tool_calls": [
@@ -44,10 +44,10 @@
     }
   ],
   "model": "claude-sonnet-5-5",
-  "prompt_version": "variance-v1",
+  "prompt_version": "variance-v2",
   "tokens": {
-    "input": 10077,
-    "output": 593
+    "input": 10223,
+    "output": 603
   },
-  "generated_at": "2026-12-09T10:00:18+00:00"
+  "generated_at": "2026-12-09T10:19:28+00:00"
 }

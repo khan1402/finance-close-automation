@@ -11,18 +11,17 @@
   "variance": 62755.22,
   "variance_pct": 0.4451,
   "is_favourable": false,
-  "summary": "Cloud and GPU compute is 62,755.22 EUR over budget, almost entirely because spend with Nimbus Compute has stepped up. It was 167,721.39 EUR in November, against a 103,524.82 EUR baseline average.",
+  "summary": "Compute costs are over budget mainly because of Nimbus Compute (167,721.39 in November). Its monthly spend stepped up in September and has stayed high since. The data doesn't show why.",
   "drivers": [
     {
-      "description": "Nimbus Compute spend is 64,196.57 EUR above its Jun\u2013Aug baseline. It has been rising since September (152,531.62 EUR), then 149,974.41 EUR in October and 167,721.39 EUR in November. It was about 97\u2013112k EUR a month in June\u2013August. This looks like a lasting step-up in usage, not a one-off. The data does not say why usage grew.",
+      "description": "Nimbus Compute spend is 167,721.39 in November. That is 64,196.57 above its average for the first three months of the trend (103,524.82). Monthly spend: Jun 101.6k, Jul 112.1k, Aug 96.9k, then Sep 152.5k, Oct 150.0k, Nov 167.7k. This is a lasting step-up since September that is still rising, not a one-month spike.",
       "amount": 64196.57,
       "source_ids": [
-        "JE-001977",
-        "BVA|2026-11|FI01|4000|ENG"
+        "JE-001977"
       ]
     },
     {
-      "description": "Stratus GPU Cloud is stable at 36,033.83 EUR, only 585.48 EUR above baseline. It does not explain the variance.",
+      "description": "Stratus GPU Cloud is stable at 36,033.83 in November, in line with its recent range. It adds only 585.48 versus its early-trend average, so it is not a driver.",
       "amount": 585.48,
       "source_ids": [
         "JE-001979"
@@ -31,9 +30,14 @@
   ],
   "nature": "ongoing",
   "confidence": "medium",
-  "suggested_action": "Ask Engineering what is driving the higher Nimbus Compute usage since September, for example new workloads or a price change. Then decide whether to reforecast the budget upward or put in place cost controls. Expect the overspend to continue in December unless usage falls.",
+  "suggested_action": "Ask Engineering and Nimbus Compute what caused the increase from September (more usage, new workloads or a price change). Then decide whether to raise the compute budget or cap usage. If nothing changes, expect a similar overrun in the coming months.",
   "validation_status": "validated",
   "validation_issues": [],
+  "repair_attempts": [
+    [
+      "Number 100,000.00 in text does not appear in any tool result"
+    ]
+  ],
   "tool_calls": [
     {
       "tool": "get_gl_detail",
@@ -46,10 +50,10 @@
     }
   ],
   "model": "claude-sonnet-5-5",
-  "prompt_version": "variance-v1",
+  "prompt_version": "variance-v2",
   "tokens": {
-    "input": 4845,
-    "output": 765
+    "input": 8754,
+    "output": 1321
   },
-  "generated_at": "2026-12-09T09:50:25+00:00"
+  "generated_at": "2026-12-09T11:21:04+00:00"
 }

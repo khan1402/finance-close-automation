@@ -11,42 +11,24 @@
   "variance": 5098.0,
   "variance_pct": 0.0641,
   "is_favourable": false,
-  "summary": "Engineering employer social costs are over budget by 5,098 EUR. Four engineers started in October 2026, three months before the planned January 2027 start, so their costs arrived early.",
+  "summary": "Engineering employer social costs are 5,098 over budget. Four engineers started in October 2026, but the budget had them starting in January 2027. Their social costs are 5,114.",
   "drivers": [
     {
-      "description": "Four engineers (E0127, E0128, E0129, E0130) started in 2026-10 instead of the planned 2027-01. Their combined monthly salary is 25570 EUR. Their social costs are in the payroll but not in the budget until January.",
+      "description": "Four engineers started earlier than planned. They started in 2026-10 and the budget assumed 2027-01. Combined monthly salary is 25,570 and employer social cost is 5,114 per month. This is almost the whole variance. The 3 other October starters were on plan.",
+      "amount": 5114.0,
       "source_ids": [
         "E0127",
         "E0128",
         "E0129",
         "E0130",
-        "PR-2026-11-FI01"
-      ],
-      "amount": 25570
-    },
-    {
-      "description": "November employer social costs were 84598 EUR against a budget of 79500 EUR. Headcount is 62, and October's payroll run shows the same 84598 EUR, so the overrun has been there since the early starts.",
-      "source_ids": [
-        "JE-000067",
-        "PR-2026-10-FI01",
         "PR-2026-11-FI01",
-        "BVA|2026-11|FI01|5100|ENG"
-      ],
-      "amount": 84598
-    },
-    {
-      "description": "Three other October starters (E0123, E0124, E0125) began as planned and do not explain the variance.",
-      "source_ids": [
-        "E0123",
-        "E0124",
-        "E0125"
-      ],
-      "amount": 21640
+        "JE-000067"
+      ]
     }
   ],
   "nature": "timing",
-  "confidence": "medium",
-  "suggested_action": "Confirm that the budget for these four hires starts in January 2027. If it does, the variance should disappear then, and you can treat it as a timing difference. Expect a similar unfavourable variance in December.",
+  "confidence": "high",
+  "suggested_action": "No correction needed. Expect the same overspend each month until January 2027, when the budget catches up. Include these four hires in the forecast from October. Check that the earlier starts were approved.",
   "validation_status": "validated",
   "validation_issues": [],
   "tool_calls": [
@@ -69,10 +51,10 @@
     }
   ],
   "model": "claude-sonnet-5-5",
-  "prompt_version": "variance-v1",
+  "prompt_version": "variance-v2",
   "tokens": {
-    "input": 5596,
-    "output": 833
+    "input": 6064,
+    "output": 806
   },
-  "generated_at": "2026-12-09T09:50:54+00:00"
+  "generated_at": "2026-12-09T10:19:54+00:00"
 }

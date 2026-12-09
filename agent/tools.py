@@ -123,26 +123,32 @@ def get_payroll_detail(con: duckdb.DuckDBPyConnection, period: str, entity_code:
         order by cost_center_code, run_id
     """
     starters_sql = f"""
-        select employee_id, cost_center_code, round(monthly_salary, 2) as monthly_salary,
-               start_month, planned_start_month,
-               case when start_month < planned_start_month then 'earlier than plan'
-                    when start_month > planned_start_month then 'later than plan'
+        select e.employee_id, e.cost_center_code, round(e.monthly_salary, 2) as monthly_salary,
+               round(p.employer_social, 2) as employer_social_this_month,
+               e.start_month, e.planned_start_month,
+               case when e.start_month < e.planned_start_month then 'earlier than plan'
+                    when e.start_month > e.planned_start_month then 'later than plan'
                     else 'as planned' end as vs_plan
-        from staging.stg_employees
-        where entity_code = ? and (? is null or cost_center_code = ?)
-          and start_month <= ?
-          and start_month > strftime(cast(? || '-01' as date)
-                                     - interval {PRIOR_MONTHS} month, '%Y-%m')
-        order by start_month, employee_id
+        from staging.stg_employees e
+        left join staging.stg_payroll p
+               on p.employee_id = e.employee_id and p.period = ?
+        where e.entity_code = ? and (? is null or e.cost_center_code = ?)
+          and e.start_month <= ?
+          and e.start_month > strftime(cast(? || '-01' as date)
+                                       - interval {PRIOR_MONTHS} month, '%Y-%m')
+        order by e.start_month, e.employee_id
     """
     args = [entity_code, cost_center_code, cost_center_code, period, period]
-    starters = _rows(con, starters_sql, args)
+    starters = _rows(con, starters_sql, [period, *args])
     summary: dict[str, dict] = {}
     for st in starters:  # totals by plan status, so the agent never has to add up salaries
         g = summary.setdefault(st["vs_plan"], {"vs_plan": st["vs_plan"], "employees": 0,
-                                               "monthly_salary_total": 0.0})
+                                               "monthly_salary_total": 0.0,
+                                               "employer_social_total": 0.0})
         g["employees"] += 1
         g["monthly_salary_total"] = round(g["monthly_salary_total"] + st["monthly_salary"], 2)
+        g["employer_social_total"] = round(
+            g["employer_social_total"] + (st["employer_social_this_month"] or 0), 2)
     return {
         "period": period, "entity_code": entity_code,
         "headcount_by_run": _rows(con, headcount_sql, args),
