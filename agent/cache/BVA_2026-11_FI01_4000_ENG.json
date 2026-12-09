@@ -1,0 +1,55 @@
+{
+  "output_id": "AGT|BVA|2026-11|FI01|4000|ENG",
+  "variance_id": "BVA|2026-11|FI01|4000|ENG",
+  "period": "2026-11",
+  "entity_code": "FI01",
+  "account_code": "4000",
+  "account_name": "Cloud and GPU compute",
+  "cost_center_code": "ENG",
+  "actual": 203755.22,
+  "budget": 141000.0,
+  "variance": 62755.22,
+  "variance_pct": 0.4451,
+  "is_favourable": false,
+  "summary": "Cloud and GPU compute is 62,755.22 EUR over budget, almost entirely because spend with Nimbus Compute has stepped up. It was 167,721.39 EUR in November, against a 103,524.82 EUR baseline average.",
+  "drivers": [
+    {
+      "description": "Nimbus Compute spend is 64,196.57 EUR above its Jun\u2013Aug baseline. It has been rising since September (152,531.62 EUR), then 149,974.41 EUR in October and 167,721.39 EUR in November. It was about 97\u2013112k EUR a month in June\u2013August. This looks like a lasting step-up in usage, not a one-off. The data does not say why usage grew.",
+      "amount": 64196.57,
+      "source_ids": [
+        "JE-001977",
+        "BVA|2026-11|FI01|4000|ENG"
+      ]
+    },
+    {
+      "description": "Stratus GPU Cloud is stable at 36,033.83 EUR, only 585.48 EUR above baseline. It does not explain the variance.",
+      "amount": 585.48,
+      "source_ids": [
+        "JE-001979"
+      ]
+    }
+  ],
+  "nature": "ongoing",
+  "confidence": "medium",
+  "suggested_action": "Ask Engineering what is driving the higher Nimbus Compute usage since September, for example new workloads or a price change. Then decide whether to reforecast the budget upward or put in place cost controls. Expect the overspend to continue in December unless usage falls.",
+  "validation_status": "validated",
+  "validation_issues": [],
+  "tool_calls": [
+    {
+      "tool": "get_gl_detail",
+      "args": {
+        "account_code": "4000",
+        "period": "2026-11",
+        "entity_code": "FI01",
+        "cost_center_code": "ENG"
+      }
+    }
+  ],
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "variance-v1",
+  "tokens": {
+    "input": 4845,
+    "output": 765
+  },
+  "generated_at": "2026-12-09T09:50:25+00:00"
+}

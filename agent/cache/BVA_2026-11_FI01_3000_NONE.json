@@ -1,0 +1,53 @@
+{
+  "output_id": "AGT|BVA|2026-11|FI01|3000|NONE",
+  "variance_id": "BVA|2026-11|FI01|3000|NONE",
+  "period": "2026-11",
+  "entity_code": "FI01",
+  "account_code": "3000",
+  "account_name": "Subscription revenue",
+  "cost_center_code": "NONE",
+  "actual": 641000.0,
+  "budget": 672200.0,
+  "variance": -31200.0,
+  "variance_pct": -0.0464,
+  "is_favourable": false,
+  "summary": "Subscription revenue is 31,200 EUR under budget because customer Keskinen Tmi (C025) has not gone live. It was planned for September 2026 and is now expected in January 2027.",
+  "drivers": [
+    {
+      "description": "Keskinen Tmi (C025) was planned to go live in 2026-09 with a monthly subscription fee of 31,200. It is not live, so there is no subscription revenue. Its go-live is now expected in 2027-01. This explains the whole account variance. All other customers are on plan for subscription.",
+      "amount": -31200.0,
+      "source_ids": [
+        "C025",
+        "BVA|2026-11|FI01|3000|NONE"
+      ]
+    }
+  ],
+  "nature": "timing",
+  "confidence": "high",
+  "suggested_action": "Confirm the January 2027 go-live date with Keskinen Tmi (C025). Update the forecast for the shortfall of 31,200 per month until then. The same customer also explains 27,932.57 of planned usage revenue (account 3010) that has not come in.",
+  "validation_status": "validated",
+  "validation_issues": [],
+  "tool_calls": [
+    {
+      "tool": "get_revenue_detail",
+      "args": {
+        "period": "2026-11",
+        "entity_code": "FI01"
+      }
+    },
+    {
+      "tool": "get_variance_summary",
+      "args": {
+        "period": "2026-11",
+        "entity_code": "FI01"
+      }
+    }
+  ],
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "variance-v1",
+  "tokens": {
+    "input": 10077,
+    "output": 593
+  },
+  "generated_at": "2026-12-09T10:00:18+00:00"
+}

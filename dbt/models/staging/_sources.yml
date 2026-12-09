@@ -17,6 +17,8 @@ sources:
         description: Monthly platform usage per customer.
       - name: budget
         description: FY plan by entity, account, cost center and month.
+      - name: revenue_plan
+        description: Customer-level revenue plan behind the revenue budget.
       - name: accounts
       - name: cost_centers
       - name: entities

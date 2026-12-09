@@ -347,10 +347,14 @@ def simulate_bank_fees(books: Books, cfg: dict, months: list[str],
 
 
 def build_budget(cfg: dict, months: list[str], emps: pd.DataFrame,
-                 customers: pd.DataFrame) -> pd.DataFrame:
-    """The plan: planned hires and go-lives, base usage, average vendor spend, no surprises."""
+                 customers: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The plan: planned hires and go-lives, base usage, average vendor spend, no surprises.
+
+    Returns the account-level budget and the customer-level revenue plan behind it.
+    """
     pay, rev = cfg["payroll"], cfg["revenue"]
     budget: dict[tuple[str, str, str, str], float] = defaultdict(float)
+    revenue_plan: list[dict] = []
 
     for month in months:
         planned = emps[emps.planned_start_month <= month]
@@ -366,6 +370,10 @@ def build_budget(cfg: dict, months: list[str], emps: pd.DataFrame,
             units = c.base_units * (1 + rev["monthly_usage_growth"]) ** idx
             budget[(month, c.entity, "3000", "")] += c.subscription_fee
             budget[(month, c.entity, "3010", "")] += units * c.unit_price
+            revenue_plan.append({"period": month, "entity": c.entity,
+                                 "customer_id": c.customer_id,
+                                 "planned_subscription": c.subscription_fee,
+                                 "planned_usage": r2(units * c.unit_price)})
 
         for v in cfg["vendors"]:
             if v["frequency"] == "monthly":
@@ -384,7 +392,7 @@ def build_budget(cfg: dict, months: list[str], emps: pd.DataFrame,
         step = 10 if account == "6900" else 100   # plans are round numbers
         rows.append({"period": month, "entity": entity, "account": account,
                      "cost_center": cc, "amount": float(int(amount / step + 0.5) * step)})
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows), pd.DataFrame(revenue_plan)
 
 
 # ---------------------------------------------------------------- planted errors
@@ -515,7 +523,7 @@ def main() -> None:
     simulate_revenue(books, cfg, months, customers, rng)
     simulate_vendors(books, cfg, months, rng)
     simulate_bank_fees(books, cfg, months, rng)
-    budget = build_budget(cfg, months, employees, customers)
+    budget, revenue_plan = build_budget(cfg, months, employees, customers)
     manifest = plant_errors(books, cfg, months, rng)
 
     gl = gl_to_frame(books)
@@ -539,6 +547,7 @@ def main() -> None:
         "ar_invoices": pd.DataFrame(books.ar_invoices),
         "usage": pd.DataFrame(books.usage),
         "budget": budget,
+        "revenue_plan": revenue_plan,
         "errors_manifest": manifest,
     }
     for name, df in outputs.items():

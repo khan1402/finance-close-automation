@@ -1,0 +1,72 @@
+{
+  "output_id": "AGT|BVA|2026-11|FI01|5000|ENG",
+  "variance_id": "BVA|2026-11|FI01|5000|ENG",
+  "period": "2026-11",
+  "entity_code": "FI01",
+  "account_code": "5000",
+  "account_name": "Salaries",
+  "cost_center_code": "ENG",
+  "actual": 422990.0,
+  "budget": 397400.0,
+  "variance": 25590.0,
+  "variance_pct": 0.0644,
+  "is_favourable": false,
+  "summary": "Engineering salaries are 25,590 EUR over budget. Four engineers started in October 2026, but the plan had them starting in January 2027. Their monthly salaries total 25,570 EUR, which accounts for almost all of the overrun.",
+  "drivers": [
+    {
+      "description": "Four engineers started in October 2026, three months before the planned January 2027 start. Their combined monthly salary is 25,570 EUR, which is almost the whole variance. About 20 EUR stays unexplained.",
+      "amount": 25570,
+      "source_ids": [
+        "E0127",
+        "E0128",
+        "E0129",
+        "E0130",
+        "PR-2026-11-FI01",
+        "JE-000067",
+        "BVA|2026-11|FI01|5000|ENG"
+      ]
+    },
+    {
+      "description": "The other three October starters (E0123, E0124, E0125) joined as planned, with monthly salaries totalling 21,640 EUR. They do not add to the variance. Headcount is flat at 62 between the October and November payroll runs, so the overrun was already in place in October and is not growing.",
+      "amount": 21640,
+      "source_ids": [
+        "E0123",
+        "E0124",
+        "E0125",
+        "PR-2026-10-FI01",
+        "PR-2026-11-FI01"
+      ]
+    }
+  ],
+  "nature": "timing",
+  "confidence": "high",
+  "suggested_action": "Treat this as a hiring-timing difference. The overrun should fall away once the budget for these four roles starts in January 2027, but the full-year cost will be higher because they started early. Confirm with Engineering that the early starts were approved, and consider whether the forecast should be updated. Employer social costs on these salaries (account 5100) are probably over budget for the same reason.",
+  "validation_status": "validated",
+  "validation_issues": [],
+  "tool_calls": [
+    {
+      "tool": "get_payroll_detail",
+      "args": {
+        "period": "2026-11",
+        "entity_code": "FI01",
+        "cost_center_code": "ENG"
+      }
+    },
+    {
+      "tool": "get_gl_detail",
+      "args": {
+        "account_code": "5000",
+        "period": "2026-11",
+        "entity_code": "FI01",
+        "cost_center_code": "ENG"
+      }
+    }
+  ],
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "variance-v1",
+  "tokens": {
+    "input": 5592,
+    "output": 985
+  },
+  "generated_at": "2026-12-09T09:50:38+00:00"
+}

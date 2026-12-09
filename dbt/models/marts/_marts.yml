@@ -77,3 +77,14 @@ models:
 
   - name: fct_usage
     description: Monthly usage per customer.
+
+  - name: fct_revenue_by_customer
+    description: Revenue actual vs plan per customer and month (subscription and usage).
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_id
