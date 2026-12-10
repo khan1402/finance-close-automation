@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import sys
+import threading
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -81,19 +82,36 @@ def scalar(sql: str, params: list | None = None):
     return row[0] if row else None
 
 
-def ensure_warehouse() -> None:
-    """Build the warehouse on first start (e.g. on Streamlit Community Cloud)."""
-    ready = WAREHOUSE.exists()
-    if ready:
-        try:
-            scalar("SELECT count(*) FROM controls.review_items")
-        except duckdb.Error:
-            ready = False
-    if not ready:
-        from pipeline.run_close import run_close
+@st.cache_resource
+def _build_lock() -> threading.Lock:
+    """One lock per server process, shared by every session and rerun."""
+    return threading.Lock()
 
-        with st.spinner("Running the month-end close for the first time..."):
-            run_close(quiet=True)
+
+def _warehouse_ready() -> bool:
+    if not WAREHOUSE.exists():
+        return False
+    try:
+        scalar("SELECT count(*) FROM controls.review_items")
+        return True
+    except duckdb.Error:  # missing tables, or locked by a build in progress
+        return False
+
+
+def ensure_warehouse() -> None:
+    """Build the warehouse on first start (e.g. on Streamlit Community Cloud).
+
+    Only one build runs at a time: a rerun or a second visitor that arrives while the
+    close is running waits for it instead of starting a second, colliding build.
+    """
+    if _warehouse_ready():
+        return
+    from pipeline.run_close import run_close
+
+    with st.spinner("Running the month-end close for the first time (about a minute)..."):
+        with _build_lock():
+            if not _warehouse_ready():
+                run_close(quiet=True)
 
 
 # ---------------------------------------------------------------- formatting
