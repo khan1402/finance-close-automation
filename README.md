@@ -4,7 +4,7 @@
 
 Month-end close for a two-entity AI company, automated end to end: data pipeline, reconciliation, AI variance explanations that are checked before anyone sees them, a human approval gate, an append-only audit trail, and a CFO report in Power BI.
 
-**Live demo:** _link added after deployment_ · Runs on synthetic data for a fictional company (Aurora Demo Oy, Finland and Aurora Demo OÜ, Estonia).
+**Live demo:** [finance-close-automation.streamlit.app](https://finance-close-automation.streamlit.app) · Runs on synthetic data for a fictional company (Aurora Demo Oy, Finland and Aurora Demo OÜ, Estonia).
 
 ![Executive summary](bi/screenshots/01_executive_summary.png)
 
