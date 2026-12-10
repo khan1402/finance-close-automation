@@ -6,21 +6,22 @@ Power BI reads Parquet files exported by `python -m pipeline.export_parquet`
 
 | File | What it is |
 |---|---|
-| `power_query.m` | Loads all 14 tables in one paste |
+| `finance_close.pbix` | The report |
+| `measures.tmdl` | All measures with number formats (paste into TMDL view, Apply) |
+| `dax_measures.md` | The same measures, explained |
 | `theme.json` | Colours and fonts matching the Streamlit app |
-| `dax_measures.md` | Every measure used in the report |
-| `finance_close.pbix` | The report (saved here once built) |
-| `screenshots/` | One PNG per page, used in the main README |
+| `power_query.m` | Optional loader for the Parquet files instead of Excel |
+| `screenshots/` | One PNG per page |
 
 ## 1. Load the data
 
-1. Run the close in WSL so the exports are fresh: `python -m pipeline.run_close`.
-2. Power BI Desktop > **Transform data** (opens Power Query).
-3. Right-click the empty **Queries** pane > **Paste**, after copying the whole of `power_query.m`.
-   This creates the `ExportFolder` parameter and 14 queries.
-   If paste does nothing: Home > New source > Blank query > Advanced editor, and create each one by hand.
-4. If your WSL distro isn't called `Ubuntu`, check the name in File Explorer under `\\wsl$\` and edit the `ExportFolder` parameter.
-5. **Close & Apply**.
+1. Run the close in WSL: `python -m pipeline.run_close`. It writes `data/exports/finance_close.xlsx`
+   (one sheet per table) plus the same tables as Parquet.
+2. Copy `finance_close.xlsx` to a Windows folder (Power BI cannot always read `\\wsl$` paths).
+3. Power BI Desktop > Import data from Excel > tick all 14 sheets > Load.
+4. In Power Query, use "Use first row as headers" on `dim_entity` and `dim_cost_center` (all-text sheets).
+5. Set these columns to type Date: `dim_date[date_day]`, `period_start_date` in `fct_budget_vs_actual`,
+   `fct_headcount` and `fct_revenue_by_customer`, and `fct_gl_actuals[posting_date]`.
 
 ## 2. Model
 
@@ -44,7 +45,7 @@ Then:
 - Select `dim_account[pl_group]` > Column tools > Sort by column > `pl_sort`, so P&L lines appear in statement order.
 - Hide the key columns on the fact tables (right-click > Hide in report view).
 - View > Themes > Browse for themes > `theme.json`.
-- Add the measures from `dax_measures.md`.
+- Create an empty `_Measures` table (Enter data), then paste `measures.tmdl` into TMDL view and Apply.
 
 ## 3. Pages
 
@@ -77,4 +78,4 @@ Canvas 1280 × 720. Every page: title top-left (text box, Segoe UI Semibold 20),
 ## 4. Refresh after a review session
 
 Approvals in the Streamlit app change the `close_*` tables. To show them in Power BI:
-`python -m pipeline.export_parquet` in WSL, then **Refresh** in Power BI.
+`python -m pipeline.export_parquet` in WSL, copy `finance_close.xlsx` over the Windows copy, then **Refresh** in Power BI.

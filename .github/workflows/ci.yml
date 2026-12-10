@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  close:
+    name: Lint, run the close, test
+    runs-on: ubuntu-latest
+    env:
+      DO_NOT_TRACK: "1"   # no dbt telemetry
+      DEMO_MODE: "true"   # cached AI explanations, no API key needed
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements-dev.txt
+
+      - name: Lint (ruff)
+        run: ruff check .
+
+      - name: Run the month-end close (ingest, dbt build and tests, recon, agent, review queue, export)
+        run: python -m pipeline.run_close
+
+      - name: Unit and control tests (pytest)
+        run: pytest -q

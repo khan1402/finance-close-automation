@@ -20,7 +20,7 @@ import time
 import duckdb
 
 from pipeline.ingest import ingest
-from pipeline.paths import DBT_DIR, WAREHOUSE
+from pipeline.paths import DBT_DIR, WAREHOUSE, dbt_command
 
 CLOSE_PERIOD = "2026-11"
 
@@ -67,7 +67,7 @@ def run_close(live: bool = False, reset_reviews: bool = False, quiet: bool = Fal
     ingest()
 
     _step("Build and test the star schema (dbt)")
-    cmd = ["dbt", "build", "--profiles-dir", "."] + (["--quiet"] if quiet else [])
+    cmd = [*dbt_command(), "build", "--profiles-dir", "."] + (["--quiet"] if quiet else [])
     subprocess.run(cmd, cwd=DBT_DIR, check=True, stdout=sys.stdout if not quiet else None)
 
     with duckdb.connect(str(WAREHOUSE)) as con:
